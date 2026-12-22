@@ -55,3 +55,16 @@ Code: MIT. Paper and derived data tables: CC BY 4.0. See `LICENSE` and `CITATION
 AI assistance: data assembly, statistical analysis, charts and first drafts were done with Claude (Anthropic). The author directed the work, reviewed the results and is responsible for the content.
 
 Contact: hello@fish4cast.net
+
+## Deployment
+
+Hosted on Cloudflare Pages (project `salmon-survival-study`, build output directory `site`, no build command).
+
+| Branch | Address | Use |
+|---|---|---|
+| `main` | https://salmon.rifflecompass.com (also salmon-survival-study.pages.dev) | production |
+| `dev` | https://dev.salmon-survival-study.pages.dev | QA before merging to `main` |
+
+Every push publishes automatically. Work on `dev`, check the preview, then merge to `main`.
+The daily input refresh (`.github/workflows/update-data.yml`) commits `site/data/current.json` to `main` at about 6:17 am Mountain.
+The redirect rule on rifflecompass.com that sends the domain to fish4cast.net excludes `salmon.rifflecompass.com`.
