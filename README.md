@@ -20,6 +20,7 @@ Wild Snake River spring/summer Chinook (1994–2023) and steelhead (1997–2023)
 |---|---|
 | `site/paper/` | The paper as PDF (for citing) and Word (for reviewer comments) |
 | `site/data/appendix-c/` | Appendix C tables C.1–C.5 as CSV |
+| `site/data/appendix-d/` | Appendix D validation tables D.1–D.5 as CSV (app vs. historical outcomes) |
 | `site/data/model.json` | The fitted models the app uses, exported from the analysis outputs |
 | `site/data/current.json` | Today's inputs, each with its source, posting date and status, refreshed daily |
 | `site/app/` | The forecast and operations app (static HTML/JS; `model.js` holds the model math) |
@@ -37,6 +38,8 @@ python3 -I mgmt_model.py         # Model B stage fits and multipliers
 python3 -I combo.py              # Model A x Model B by year
 python3 -I math2.py              # selection-inclusive leave-one-out, median vs mean check
 python3 -I decision_test.py      # April-May decision test with archived NWRFC forecasts
+cd .. && node pipeline/validate_app.js && python3 -I analysis/validate_history.py   # Appendix D validation
+cd analysis
 cd .. && python3 -I pipeline/build_model.py && node pipeline/test_model.js
 ```
 

@@ -87,6 +87,7 @@
         <dt>Model B, this mode</dt><dd>${A ? pct(A.median * m[mode].mult) : '—'}</dd>
         <dt>Median year</dt><dd>${pct(M.species[sp].median_sar)}</dd>
       </dl>
+      ${mode === 'inriver' && sp === 'Chinook' ? '<div class="note">Measured history: in cool, high-flow springs, barged and in-river Chinook returned at about the same rate (ratio 0.96 over 10 years). Keeping fish in the river is the lower-cost choice, but its gain is unproven.</div>' : ''}
       ${firm ? '' : '<div class="note">Borderline spring: the two modes are close or the inputs are still uncertain. Confirm with late-May temperatures before committing.</div>'}
     </div>`;
   }
