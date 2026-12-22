@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,2.80767430978007,2.3124201137941,3.30292850576603,139,4274,140,0.252680712237736,86,182,120,117,164,0,72,46,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2003,1.24642949883147,0.896017011107672,1.59684198655527,146,3851,150,0.178781881491735,86,181,48,121,161,0,22,26,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2004,NA,NA,NA,142,240,141,NA,111,175,4,121,162,0,1,3,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2005,NA,NA,NA,143,206,143,NA,117,169,0,131,158,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2006,1.20177103099304,0.664645765069735,1.73889629691635,130,1581,131,0.274043503022095,105,177,19,114,148,0,9,10,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2007,2.8391167192429,2.09268830071282,3.58554513777299,139,1902,137,0.380830825780657,106,190,54,124,162,0,30,24,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2008,6.46669263731983,5.51528333715227,7.41810193748739,141,2567,138,0.485412908248754,111,185,166,127,164,0,95,69,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2009,3.54048964218456,2.83753387346677,4.24344541090234,138,2655,139,0.358650902407032,98,312,94,118,160,0,39,55,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2010,3.1445349498011,2.67375222440291,3.61531767519928,139,5279,138,0.240195268060298,117,190,166,125,157,0,83,83,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2011,1.34158926728586,0.617201632960898,2.06597690161082,133,969,132,0.369585527716818,97,208,13,111,166,0,8,5,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2012,3.09614340032591,2.30489974344164,3.88738705721018,139,1841,140,0.403695743308301,105,188,57,116,160,0,26,31,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2013,3.54578096947935,2.77786262039701,4.31369931856169,138,2228,138,0.391795076062419,102,237,79,114,164,0,33,46,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2014,1.96078431372549,1.34348753443219,2.57808109301879,138,1938,140,0.314947336374135,86,290,38,117,163,0,20,18,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2015,0.284810126582278,0.0989993477314043,0.470620905433153,141,3160,143,0.0948014177810582,102,177,9,127,153,0,4,5,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2016,1.43993937097385,0.985413130828039,1.89446561111967,131,2639,129,0.231901142931538,97,187,38,113,151,0,26,12,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2017,0.810263335584065,0.353674798065301,1.26685187310283,139,1481,139,0.232953335468757,91,202,12,114,167,0,7,5,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2018,1.96945337620579,1.42346367921462,2.51544307319696,137,2488,136,0.27856617193427,97,181,49,114,160,0,14,35,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2019,0.350765306122449,0.143840125120896,0.557690487124002,134,3136,134,0.105574071939568,103,185,11,114,157,0,2,9,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2020,3.30288123682361,2.3743278740361,4.23143459961112,134,1423,131,0.473751715707913,102,184,47,121,152,0,15,32,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2021,1.32636655948553,0.876831854786084,1.77590126418498,139,2488,137,0.229354441173187,108,184,33,121,159,0,9,24,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2022,4.17376490630324,3.02975910384568,5.31777070876079,144,1174,143,0.583676429825285,95,177,49,131,162,0,14,34,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2023,1.96078431372549,1.30818539353422,2.61338323391676,139,1734,139,0.332958632750649,108,228,34,123,158,0,4,30,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2024,3.18275154004107,2.08031314713638,4.28518993294575,138,974,141,0.562468567808513,80,186,31,118,164,0,22,9,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2025,NA,NA,NA,131,799,131,NA,92,179,1,108,152,0,1,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2026,NA,NA,NA,129,807,128,NA,84,187,0,111,155,0,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Snake River Steelhead DPS (Wild)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:59:23 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

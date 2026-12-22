@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,2.17917675544794,1.1834780710199,3.17487543987598,148,826,150,0.508009532871449,97,295,18,130,165,0,8,10,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2003,1.8213356461405,1.04946420738138,2.59320708489963,152,1153,153,0.393811958550575,85,207,21,130,165,0,11,10,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2004,NA,NA,NA,143,185,140,NA,122,184,6,132,162,0,2,4,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2005,NA,NA,NA,143,120,143,NA,105,176,1,130,158,0,1,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2006,6.80728667305848,5.27869350030036,8.33587984581661,133,1043,132,0.779894475897001,114,182,71,120,152,1,61,9,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2007,5.63492063492064,4.36165107841987,6.9081901914214,136,1260,133,0.649627324745289,112,197,71,122,158,0,53,18,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2008,5.17697443002897,4.68959400249184,5.6643548575661,134,7939,133,0.248663483437313,118,204,411,126,148,0,234,173,4,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2009,2.71493212669683,2.36267348677443,3.06719076661924,130,8177,129,0.179723795878778,108,196,222,119,147,0,72,145,5,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2010,2.61737722611981,2.36036885958953,2.87438559265008,134,14824,131,0.131126717617487,116,192,388,125,152,0,177,209,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2011,1.42140468227425,0.947025450681555,1.89578391386694,129,2392,129,0.242030220200353,98,203,34,106,154,0,9,25,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2012,3.27520204168439,2.55572370754857,3.99468037582021,136,2351,136,0.36708078272236,105,193,77,115,161,0,32,44,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2013,1.78641539065567,1.42266488307116,2.15016589824019,132,5094,132,0.185586993665569,104,198,91,117,158,0,34,57,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2014,2.63718700053276,2.12459012239964,3.14978387866589,133,3754,130,0.261529019455676,94,212,99,121,155,0,38,61,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2015,0.431753507997252,0.304454201588786,0.559052814405719,135,10191,134,0.0649486257186054,104,206,44,121,151,0,18,26,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2016,1.5177304964539,1.23234107744334,1.80311991546446,129,7050,125,0.145606846433961,102,213,107,117,150,0,58,49,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2017,0.33003300330033,0.101709506765645,0.558356499835016,127,2424,125,0.116491579864635,90,199,8,106,152,0,6,2,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2018,1.06988390621443,0.765649689794657,1.37411812263421,124,4393,120,0.155221538989681,101,203,47,106,155,0,14,32,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2019,0.3750493485985,0.206723138220878,0.543375558976121,127,5066,126,0.0858807195804191,105,213,19,109,149,0,6,12,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2020,2.37709346299298,2.03009954546767,2.72408738051828,129,7404,127,0.177037713023114,110,198,176,120,150,0,40,134,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2021,1.01869251310454,0.822962616596884,1.2144224096122,130,10111,132,0.0998621920957427,105,221,103,117,150,0,20,83,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2022,3.78221113881962,3.01994113402166,4.54448114361758,138,2406,135,0.388913267754061,86,181,91,128,156,0,25,66,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2023,1.37232845894263,1.03031073411835,1.71434618376692,133,4445,130,0.174498839196064,115,241,61,123,152,0,9,52,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2024,1.94489465153971,1.40005759251004,2.48973171056938,130,2468,126,0.277978091341669,107,243,48,119,148,1,26,21,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2025,NA,NA,NA,130,2377,127,NA,87,190,0,124,152,0,0,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2026,NA,NA,NA,127,2363,126,NA,95,195,0,121,139,0,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Snake River Steelhead DPS (Hatchery)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 17:00:06 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this study, its data or code, please cite it as below."
+title: "Forecasting Salmon and Steelhead Survival and How Better Management Can Change Outcomes"
+type: report
+authors:
+  - family-names: Stein
+    given-names: Adam
+    affiliation: "Fish4Cast (Caddis Holding Company, LLC)"
+    email: hello@fish4cast.net
+date-released: 2026-12-22
+version: "1.0-review"
+url: "https://salmon.rifflecompass.com"
+repository-code: "https://github.com/Fish4Cast/salmon-survival-study"
+license: ["MIT", "CC-BY-4.0"]
+keywords: [salmon, steelhead, Snake River, Columbia River, smolt-to-adult return, juvenile transportation, spill, forecasting]

@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,156,125,157,NA,105,181,1,147,170,0,1,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2003,NA,NA,NA,158,268,158,NA,145,174,0,151,167,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2004,NA,NA,NA,151,9,154,NA,134,165,0,134,165,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2005,NA,NA,NA,151,5,150,NA,149,154,0,149,154,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2006,NA,NA,NA,147,157,146,NA,138,183,1,140,158,0,0,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2007,4.14201183431953,1.13778624020517,7.14623742843388,148,169,147,1.53276816026242,132,174,7,141,163,0,3,4,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2008,NA,NA,NA,153,187,150,NA,143,183,3,144,175,0,0,2,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2009,3.73781148429036,2.87249139665269,4.60313157192802,147,1846,147,0.441489840631461,142,188,69,144,157,0,2,65,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2010,2.89226319595083,2.00899864005209,3.77552775184957,149,1383,148,0.45064518158099,122,185,40,145,159,0,10,29,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2011,0.968523002421308,0.300628842953591,1.63641716188902,154,826,153,0.340762326259039,144,193,8,147,166,0,2,5,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2012,2.32558139534884,1.55301008819594,3.09815270250173,152,1462,151,0.394169034261682,129,181,34,144,167,0,9,24,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2013,3.03448275862069,2.15155927817661,3.91740623906477,145,1450,144,0.450471163491878,135,170,44,141,152,0,5,36,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2014,1.32641291810842,0.787930714961382,1.86489512125546,145,1734,145,0.274735817932162,142,206,23,143,151,0,1,20,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2015,0.512820512820513,0.269666994166347,0.755974031474678,143,3315,143,0.124057917680697,132,162,17,141,147,0,0,16,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2016,NA,NA,NA,146,283,148,NA,123,167,3,132,156,0,0,2,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2017,NA,NA,NA,144,256,143,NA,132,177,0,136,157,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2018,NA,NA,NA,145,2384,144,NA,134,174,1,141,153,0,0,0,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2019,0.483091787439614,0.27187950704862,0.694304067830607,144,4140,144,0.107761367546425,136,175,20,141,150,0,0,19,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2020,0.989632422243167,0.568459273529097,1.41080557095724,142,2122,142,0.214884259547995,139,176,21,140,146,0,0,19,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2021,1.39644970414201,1.04261401111679,1.75028539716723,138,4225,138,0.180528414808787,134,167,59,136,142,0,2,56,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2022,1.13230035756853,0.626046751066317,1.63855396407075,143,1678,143,0.258292656378682,139,180,19,141,146,0,3,16,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2023,0.757575757575758,0.442206408321886,1.07294510682963,140,2904,140,0.160902729211159,119,178,22,139,144,0,1,21,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2024,0.482509047044632,0.148954974440479,0.816063119648785,143,1658,143,0.170180649287833,143,167,8,143,145,0,1,7,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2025,NA,NA,NA,142,262,141,NA,138,179,0,139,149,0,0,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2026,NA,NA,NA,151,2,151.5,NA,151,152,0,151,152,0,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Sockeye ESU (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Snake River Sockeye ESU (All)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 17:03:54 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

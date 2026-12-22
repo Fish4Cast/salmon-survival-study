@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,152,171,152,NA,99,194,1,142,168,0,1,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2003,NA,NA,NA,155,372,155,NA,139,196,0,146,166,0,0,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2004,NA,NA,NA,147,28,150,NA,116,168,0,116,164,0,0,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2005,NA,NA,NA,154,80,153,NA,138,179,0,143,174,0,0,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2006,NA,NA,NA,146,229,145,NA,116,188,0,137,160,0,0,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2007,NA,NA,NA,146,318,144,NA,124,190,2,133,163,0,0,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2008,NA,NA,NA,157,217,157,NA,141,186,5,144,176,0,0,4,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2009,0.718046912398277,0.355972014453907,1.08012181034265,146,2089,145,0.184732090787944,138,183,15,141,156,0,0,15,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2010,1.05342362678706,0.504520766077196,1.60232648749692,148,1329,146,0.280052479954011,140,192,14,142,159,0,2,11,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2011,0.288808664259928,0.0889636820091947,0.488653646510661,152,2770,152,0.101961725638129,141,263,8,145,164,0,0,7,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2012,NA,NA,NA,151,2497,151,NA,120,202,5,143,164,0,0,5,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2013,NA,NA,NA,144,1213,143,NA,133,172,3,139,153,0,0,3,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2014,0.676378772112383,0.309940660239479,1.04281688398529,143,1922,143,0.186958220343318,140,197,13,141,150,0,0,13,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2015,NA,NA,NA,141,1715,140,NA,127,160,2,138,147,0,0,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2016,NA,NA,NA,146,1099,147,NA,119,168,1,131,155,0,0,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2017,NA,NA,NA,145,280,145,NA,133,168,0,135,158,0,0,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2018,NA,NA,NA,145,483,145,NA,137,165,0,139,156,0,0,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2019,NA,NA,NA,144,1167,143,NA,132,169,3,139,151,0,0,3,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2020,NA,NA,NA,141,433,141,NA,136,170,1,138,149,0,0,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2021,NA,NA,NA,136,445,137,NA,130,159,2,133,143,0,0,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2022,NA,NA,NA,143,392,143,NA,138,163,0,140,149,0,0,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2023,NA,NA,NA,138,789,139,NA,92,151,5,137,142,0,0,5,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2024,NA,NA,NA,145,75,144,NA,143,161,0,143,152,0,0,0,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2025,NA,NA,NA,141,719,142,NA,136,159,0,137,149,0,0,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+2026,NA,NA,NA,154,1,154,NA,154,154,0,154,154,0,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Sockeye ESU (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival McNary (Juvenile) to McNary (Adult)
+PIT-Tagged Snake River Sockeye ESU (All)
+In-River Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 17:04:28 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

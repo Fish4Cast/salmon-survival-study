@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2003,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2004,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2005,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2006,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2007,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2008,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2009,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2010,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2011,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2012,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2013,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2014,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2015,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2016,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2017,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2018,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2019,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2020,0.975210302985186,0.857700074426242,1.09272053154413,129,26866,132,0.0599541982443588,94,200,262,113,145,22,59,171,10,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2021,0.563222838471129,0.495214963827733,0.631230713114526,131,46518,132,0.0346978952262225,93,187,262,117,146,0,74,177,11,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2022,0.509009149673672,0.431065679705268,0.586952619642076,131,32023,130,0.0397670765144917,93,320,163,118,148,1,33,116,13,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2023,0.552253116011505,0.46230118841818,0.642205043604831,130,26075,128,0.0458938406088396,92,203,144,117,150,3,33,97,11,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2024,0.353372696367865,0.27558573298317,0.431159659752561,127,22356,130,0.0396872262166812,87,282,79,104,139,0,30,49,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2025,0.0772146567457532,0.031601330883009,0.122827982608497,126,14246,126,0.0232721050320123,61,185,11,108,149,0,11,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2026,NA,NA,NA,124,17897,127,NA,81,202,1,100,138,1,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Lower Granite (Juvenile) to Lower Granite (Adult)
+PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+Spillway Route Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 14:32:58 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

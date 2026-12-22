@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snake River salmon survival study</title>
+<meta name="description" content="Forecasting wild Snake River Chinook and steelhead survival from ocean and river conditions, and how barging and spill decisions change it. Paper, data, code and a live forecast app.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./">Snake River Salmon Survival Study<small>Fish4Cast · independent research</small></a>
+  <nav class="links"><a href="./" aria-current="page">Study</a><a href="app/">Forecast app</a><a href="#data">Data</a><a href="#method">Method</a></nav>
+</div></header>
+<main class="wrap">
+  <h1>Forecasting salmon and steelhead survival, and how better management can change it</h1>
+  <p class="lede">An independent study of wild Snake River spring/summer Chinook and steelhead, measured as smolt-to-adult return (SAR) at Lower Granite Dam, 1994–2023. It builds two forecasts: one from natural ocean and river conditions, and one that adds the best barging and spill choice for each spring. The gap between them is what dam operations can add.</p>
+  <p class="small muted">Prepared by Adam Stein, Fish4Cast · Draft for peer review, December 2026 · Not yet peer reviewed</p>
+
+  <div class="grid3" style="margin-top:18px">
+    <div class="card"><div class="big">16× / 32×</div><p class="small" style="margin:6px 0 0">How much survival swings between the best and worst years, for Chinook and steelhead. The ocean drives most of it.</p></div>
+    <div class="card"><div class="big">+13% / +21%</div><p class="small" style="margin:6px 0 0">Median gain from the best operating choice over average operations, Chinook and steelhead (up to +30% and +32% in hot, low-water springs).</p></div>
+    <div class="card"><div class="big">1.5× / 3.5×</div><p class="small" style="margin:6px 0 0">Survival under the best operations compared with poor operations in a typical year (2.6× and 5.3× in 2015).</p></div>
+  </div>
+
+  <h2>Read the study</h2>
+  <div class="card doclist">
+    <a href="paper/Fish4Cast-Salmon-Survival-Study.pdf"><strong>Paper (PDF)</strong><span>read-only copy for citing pages</span></a>
+    <a href="paper/Fish4Cast-Salmon-Survival-Study.docx"><strong>Paper (Word)</strong><span>for reviewer comments and tracked changes</span></a>
+    <a href="app/"><strong>Live forecast and operating recommendation</strong><span>updates daily from public sources</span></a>
+  </div>
+
+  <h2>Key findings</h2>
+  <div class="card">
+    <ul style="margin:0;padding-left:18px">
+      <li><strong>Nature sets the range.</strong> Ocean food (warm-water copepods off Newport), NOAA’s June juvenile salmon catch and the winter PDO are the strongest signals; spring river temperature matters most for steelhead. Out of sample, the models explain about 20–30% of the year-to-year swing for Chinook and 40–50% for steelhead.</li>
+      <li><strong>Management moves survival within a year.</strong> Using the Comparative Survival Study’s life-stage split, barging and spill change survival through the dams while ocean survival cancels out.</li>
+      <li><strong>Which mode wins.</strong> For Chinook, barging wins when spring flow at Lower Granite is below about 105 kcfs or the water is above about 12°C; a highly spilled river wins in cool, high-flow springs. For steelhead, barging won in every year modeled.</li>
+      <li><strong>When to decide.</strong> Between late April and mid-May. Using NOAA’s water-supply forecast issued by May 15 and the spring-to-date temperature, the rule matched the full-season answer in 20 of 21 years (2005–2026).</li>
+      <li><strong>Limits.</strong> The post-release survival of barged fish (D) varies widely and can’t be predicted, so any one year’s barging gain is uncertain. Spill above 40% is extrapolated.</li>
+    </ul>
+  </div>
+
+  <h2 id="data">Data and code</h2>
+  <div class="card doclist">
+    <a href="data/appendix-c/Fish4Cast-Appendix-C1_inputs_by_year.csv"><strong>C.1 Survival and environmental inputs by smolt year</strong><span>CSV</span></a>
+    <a href="data/appendix-c/Fish4Cast-Appendix-C2_css_stage_survival.csv"><strong>C.2 CSS life-stage survival used by Model B</strong><span>CSV</span></a>
+    <a href="data/appendix-c/Fish4Cast-Appendix-C3_model_A.csv"><strong>C.3 Model A coefficients with standard errors</strong><span>CSV</span></a>
+    <a href="data/appendix-c/Fish4Cast-Appendix-C4_model_B_stages.csv"><strong>C.4 Model B stage models</strong><span>CSV</span></a>
+    <a href="data/appendix-c/Fish4Cast-Appendix-C5_model_B_multipliers.csv"><strong>C.5 Model B multipliers by year</strong><span>CSV</span></a>
+    <a href="data/model.json"><strong>Fitted models used by the app</strong><span>JSON</span></a>
+    <a href="data/current.json"><strong>Today’s inputs, with source and posting date</strong><span>JSON, refreshed daily</span></a>
+    <a href="https://github.com/Fish4Cast/salmon-survival-study"><strong>Code and raw inputs (GitHub)</strong><span>analysis scripts, data pipeline, app</span></a>
+  </div>
+  <p class="small muted">Archived release with a permanent DOI: assigned at the first Zenodo release. Cite the study as: Stein, A. (2026). <em>Forecasting Salmon and Steelhead Survival and How Better Management Can Change Outcomes.</em> Fish4Cast. Draft for review.</p>
+
+  <h2 id="method">Method in brief</h2>
+  <div class="grid2">
+    <div class="card small"><h3>Model A: natural conditions</h3>Ordinary least squares on ln(SAR), at most two inputs per model, run in tiers as data post: April (winter PDO), mid-June (Lower Granite spring temperature, steelhead), July (June juvenile catch, Chinook) and winter (southern copepods). Forecasts are medians; the ±1 SD range has covered about two years in three, in the fit and in leave-one-year-out tests.</div>
+    <div class="card small"><h3>Model B: managed operations</h3>System survival S = pT × 0.98 × D + (1 − pT) × SR, from CSS Tables B.126–B.127 (1994–2018). In-river survival (SR) depends on temperature, spill and, for steelhead, flow; D on flow for Chinook. The management multiplier is S under a chosen mode divided by S under average operations; ocean survival cancels.</div>
+  </div>
+  <p class="small muted">Sources: Fish Passage Center Comparative Survival Study; Columbia Basin Research DART; NOAA NCEI (PDO); NOAA CCIEA (copepods, June juvenile survey, habitat, marine heatwaves); NOAA Northwest River Forecast Center (water-supply forecasts). Full list in Appendix A of the paper.</p>
+  <p class="small muted">AI assistance: data assembly, statistical analysis, charts and first drafts were done with Claude (Anthropic). The author directed the work, reviewed the results and is responsible for the content.</p>
+</main>
+<footer><div class="wrap">Contact: <a href="mailto:hello@fish4cast.net">hello@fish4cast.net</a> · Fish4Cast, a Caddis Holding Company, LLC brand · Paper and data under CC BY 4.0; code under the MIT License.</div></footer>
+</body>
+</html>

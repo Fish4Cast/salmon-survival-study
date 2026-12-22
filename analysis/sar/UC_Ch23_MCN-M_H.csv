@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,ocean4Count,ocean5Count,juvLoc,adultLoc,reachName,srrtName
+2002,0.452488687782805,0.377163632681249,0.527813742884362,169,30498,180,0.0384311505620184,106,241,138,125,200,2,18,60,41,17,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2003,0.753690753690754,0.686866276136021,0.820515231245486,167,64350,174,0.0340941212013942,110,273,485,128,198,58,68,166,174,18,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2004,0.468616478760647,0.398336893892461,0.538896063628834,147,36277,147,0.0358569310551971,94,317,170,128,176,15,6,42,95,12,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2005,0.265839610101905,0.179114176425182,0.352565043778629,142,13542,140,0.0442476702432262,88,203,36,128,174,5,7,11,12,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2006,0.759089093088294,0.41905896960193,1.09911921657466,164,2503,168,0.173484756880798,82,217,19,141,185,0,4,9,5,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2007,NA,NA,NA,164,3268,161,NA,123,234,2,141,192,0,0,0,2,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2008,1.31211013121101,0.985000467767641,1.63921979465439,165,4649,168,0.166892685430292,105,234,61,137,192,5,11,22,21,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2009,1.03284795123603,0.774994420394549,1.29070148207751,143,5906,141,0.131557923898716,103,337,61,108,188,13,12,12,22,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2010,2.54872563718141,2.27433350209239,2.82311777227043,151,12673,152,0.139995987290318,119,246,323,127,183,89,62,86,81,5,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2011,1.40344944200203,1.19145246888432,1.61544641511974,144,11828,138,0.108161720978423,99,306,166,125,184,60,10,37,50,9,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2012,1.11531986531987,0.904181534979905,1.32645819565983,155,9504,168,0.107723637928551,106,247,106,109,192,13,7,35,47,4,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2013,1.68483647175421,1.46458037299006,1.90509257051836,161,13117,167,0.112375560593953,89,263,221,100,189,10,31,122,49,9,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2014,0.502898056597341,0.374896503701365,0.630899609493316,164,11732,175,0.0653069147428446,87,235,59,127,190,4,6,25,24,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2015,0.32186682760008,0.164406102366582,0.479327552833579,165,4971,175,0.0803371047109685,117,261,16,130,190,2,0,4,9,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2016,0.906772456786625,0.750395991032426,1.06314892254082,146,14116,139,0.079783911099081,90,319,128,120,183,22,4,54,48,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2017,0.821949525353091,0.631543876086605,1.01235517461958,153,8638,157,0.0971457394216767,111,351,71,121,183,2,2,32,35,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2018,1.27244618860744,1.03288150453972,1.51201087267517,150,8409,142,0.12222687962639,94,314,107,123,190,16,3,43,44,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2019,1.49933065595716,1.10958698667566,1.88907432523866,150,3735,143,0.198848810857909,115,223,56,123,186,14,6,21,15,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2020,2.8139039962166,2.31548574705045,3.31232224538275,142,4229,139,0.254295025084772,113,321,119,126,169,51,0,28,36,3,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2021,0.773275595422208,0.471325828588543,1.07522536225587,153,3233,157,0.154056003486564,112,211,25,116,181,1,1,6,15,1,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2022,0.568462679189323,0.336799939548901,0.800125418829745,170,4046,170,0.118195275326746,54,250,23,138,194,0,1,11,11,0,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2023,0.947402809539366,0.604220672443976,1.29058494663476,144,3061,138,0.175092927089485,88,197,29,97,187,2,3,13,11,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2024,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2025,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2026,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival McNary (Juvenile) to McNary (Adult)
+PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+In-River Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:51:03 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

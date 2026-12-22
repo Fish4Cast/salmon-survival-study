@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,1.82051282051282,1.57825913605842,2.06276650496722,146,11700,147,0.123598818599183,110,213,213,131,164,14,30,155,14,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2003,0.889103315183679,0.736355801978379,1.04185082838898,142,14509,142,0.0779324046965818,91,197,129,125,160,13,34,65,17,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2004,0.674346726608598,0.40546306151534,0.943230391701855,141,3559,140,0.137185543414927,112,192,24,127,164,0,1,17,6,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2005,0.362116991643454,0.16562468780035,0.558609295486558,142,3590,140,0.100251175430155,119,211,13,133,160,0,1,9,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2006,2.47426104284291,2.0819160818359,2.86660600384992,136,6022,135,0.200176000513783,110,196,149,124,153,51,15,70,13,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2007,2.04847378562012,1.76888715461362,2.32806041662662,135,9861,134,0.142646240309439,116,219,202,125,150,29,53,112,8,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2008,6.86052585756573,6.20674491520447,7.514306799927,145,5743,142,0.33356170528636,119,208,394,132,170,124,97,150,23,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2009,3.29071265734959,2.94260699900949,3.63881831568968,140,10089,140,0.177604927724539,113,198,332,127,154,101,29,173,29,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2010,2.23345288555592,2.01994835531606,2.44695741579578,140,18402,142,0.108930882775439,113,203,411,127,155,89,123,175,24,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2011,1.17782246480896,0.819419836318599,1.53622509329933,132,3481,131,0.182858483923655,108,210,41,120,152,16,4,19,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2012,2.38838084991931,2.07797212284127,2.69878957699735,137,9295,136,0.158371799529611,111,208,222,124,156,58,43,115,6,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2013,2.85910338517841,2.5097885899202,3.20841818043661,137,8744,136,0.178221834315412,111,209,250,127,157,59,54,118,19,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2014,0.929965556831229,0.728383634332138,1.13154747933032,136,8710,136,0.102847919642393,111,271,81,121,155,13,18,41,9,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2015,0.539603006359607,0.398654164191034,0.68055184852818,136,10378,137,0.0719126745758023,111,183,56,124,147,11,11,31,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2016,1.17999625398015,0.9751755472169,1.38481696074339,130,10678,130,0.104500360593493,108,182,126,118,144,40,31,53,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2017,0.758725341426404,0.54921675540722,0.968233927445587,132,6590,132,0.106892135724073,99,194,50,117,150,17,9,21,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2018,0.915213261958211,0.66994354454322,1.1604829793732,134,5791,134,0.125137610926016,108,197,53,118,153,16,6,31,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2019,1.04610616040294,0.819482230858149,1.27273008994774,138,7743,140,0.115624453849386,107,197,81,123,153,15,6,53,7,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2020,2.62747717657537,2.29668347392498,2.95827087922576,140,8982,141,0.168772297270606,107,201,236,124,156,90,21,115,10,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2021,1.67872379892413,1.43621930848892,1.92122828935934,140,10782,140,0.123726780834291,106,185,181,130,152,29,47,97,8,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2022,1.08282941920968,0.8422787341979,1.32338010422145,142,7111,143,0.122729941332538,119,202,77,129,157,22,13,38,4,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2023,1.48690634709277,1.23702475386992,1.73678794031561,140,9012,140,0.127490608787168,120,193,134,128,152,36,27,68,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2024,1.22770741793745,0.982345749744431,1.47306908613047,137,7738,140,0.125184524588276,109,221,95,120,145,8,26,61,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2025,0.312199807877041,0.142751189174504,0.481648426579579,132,4164,133,0.0864533768890498,108,184,13,117,144,4,9,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+2026,0.288461538461538,0.125484631139644,0.451438445783433,129,4160,133,0.0831514833274972,105,193,12,113,139,12,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Snake River Spring/Summer Chinook ESU (All)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:56:42 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

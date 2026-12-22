@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,128,17,127,NA,103,169,3,103,169,0,0,3,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2003,3.43642611683849,1.34342361324625,5.52942862043073,137,291,135,1.06785842020012,101,170,10,115,162,0,0,10,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2004,NA,NA,NA,130,118,129,NA,90,296,0,101,155,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2005,NA,NA,NA,134,353,132,NA,99,171,4,114,159,0,1,3,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2006,1.18953211736717,0.591136929782458,1.78792730495188,160,1261,161,0.305303667135056,95,318,15,126,189,0,3,10,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2007,4.04312668463612,3.0409695105402,5.04528385873204,143,1484,146,0.511304680661183,86,182,60,117,164,1,8,45,6,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2008,6.9376026272578,5.92856059413668,7.94664466037892,132,2436,131,0.514817363837306,99,336,169,120,151,0,38,105,26,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2009,3.74909877433309,2.74936656500461,4.74883098366158,147,1387,146,0.510067453739022,104,194,52,125,172,0,2,46,4,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2010,5.23756079311635,4.39298380155669,6.08213778467601,142,2673,143,0.430906628346766,90,188,140,125,156,0,12,115,13,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2011,2.04460966542751,0.848738737803656,3.24048059305136,140,538,136,0.610138228379517,110,185,11,125,171,0,0,10,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2012,2.63959390862944,1.63844724779118,3.6407405694677,144,985,140,0.510789112672581,95,308,26,130,167,0,4,21,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2013,2.94565769426105,2.1988103561111,3.69250503241099,140,1969,141,0.381044560280584,96,343,58,118,165,0,7,42,9,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2014,3.54090354090354,2.64589379286667,4.43591328894041,139,1638,137,0.456637626549423,63,297,58,120,164,0,11,45,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2015,1.1116186995584,0.85803395738244,1.36520344173436,135,6567,135,0.129379970497938,88,339,73,121,151,1,3,56,13,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2016,2.25593154414625,1.85005103206013,2.66181205623237,136,5142,136,0.207081893921489,53,291,116,124,156,3,17,90,6,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2017,1.04166666666667,0.399406445610648,1.68392688772269,136,960,127,0.327683786253071,98,335,10,123,163,0,1,6,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2018,1.56037991858887,0.927665880501502,2.19309395667625,139,1474,140,0.322813284738455,53,196,23,123,160,0,1,22,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2019,0.642722117202268,0.338174856214611,0.947269378189926,138,2645,140,0.155381255605948,80,203,17,125,153,0,0,14,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2020,2.81188118811881,2.16707313734585,3.45668923889177,135,2525,131,0.32898369937396,84,180,71,120,153,2,3,58,8,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2021,1.68612191958495,1.23170887745767,2.14053496171224,137,3084,139,0.23184338884045,97,346,52,124,155,0,1,44,7,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2022,5.22388059701492,1.45641101741041,8.99135017661944,138,134,139,1.92217835694108,94,185,7,116,158,0,1,6,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2023,1.93905817174515,0.516578988731819,3.36153735475849,146,361,147,0.725754685210884,110,309,7,129,167,0,1,6,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2024,4.85436893203883,2.77912917643237,6.9296086876453,135,412,137,1.05879579367677,98,173,20,117,152,0,4,16,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2025,NA,NA,NA,137,639,137,NA,89,353,2,114,156,1,1,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+2026,NA,NA,NA,131,217,134,NA,56,298,0,96,152,0,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Lower Columbia River Steelhead DPS released above BON (All)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:54:34 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

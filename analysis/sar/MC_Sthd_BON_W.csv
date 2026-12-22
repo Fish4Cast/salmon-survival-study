@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,10.989010989011,4.56307356127204,17.4149484167499,130,91,133,3.27853950394844,92,157,10,104,154,0,7,3,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2003,4.95495495495495,2.10023060202881,7.80967930788111,131,222,135,1.45649201679906,81,168,11,101,151,0,7,4,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2004,NA,NA,NA,137,194,139,NA,91,169,6,111,150,0,3,3,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2005,3.48101265822785,1.45998754688097,5.50203776957473,126,316,124.5,1.03113526089127,91,154,11,117,139,0,6,5,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2006,5.98669623059867,3.79714017137832,8.17625228981902,133,451,135,1.11712043837773,90,173,27,114,155,0,16,11,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2007,10.3368176538908,8.30326698636571,12.3703683214159,137,861,136,1.03752585077812,80,189,89,117,156,0,61,28,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2008,10.2099236641221,8.37676165628543,12.0430856719588,135,1048,134,0.935286738692197,103,185,107,119,152,0,70,37,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2009,7.85007072135785,6.44817518027319,9.25196626244252,134,1414,135,0.715252827084013,93,176,111,115,155,0,52,59,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2010,5.3795740032769,4.6488333081858,6.110314698368,136,3662,136,0.372826885250562,88,179,197,118,155,1,119,77,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2011,2.91970802919708,1.85413795100878,3.98527810738538,131,959,131,0.543658203157295,95,199,28,113,157,0,14,14,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2012,4.54545454545455,3.33839130104275,5.75251778986634,138,1144,139,0.615848594087653,83,177,52,114,162,0,24,27,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2013,5.58882235528942,4.58309775565855,6.5945469549203,131,2004,133,0.513124795730038,81,182,112,107,157,0,54,58,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2014,4.61285008237232,3.43286549571742,5.79283466902722,134,1214,138,0.602032952374948,88,182,56,105,158,0,30,25,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2015,1.56957440386357,1.1463204841547,1.99282832357243,133,3313,135,0.215945877402481,86,178,52,114,149,0,33,19,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2016,3.78956754346857,2.9993487684023,4.57978631853484,129,2243,131,0.403172844421568,72,187,85,105,150,3,60,22,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2017,1.99857244825125,1.2657257210015,2.731419175501,133,1401,132,0.373901391453955,63,177,28,115,155,0,17,11,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2018,3.34128878281623,2.57173041618672,4.11084714944574,130,2095,130,0.392631819708932,86,182,70,108,153,0,35,34,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2019,0.496483243690525,0.216269611791885,0.776696875589166,135,2417,136,0.142966138723796,62,179,12,116,155,0,6,6,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2020,3.15695864828813,2.43430533157288,3.87961196500338,132,2249,136,0.368700671793495,53,173,71,111,150,0,37,34,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2021,2.31196054254007,1.79479860443437,2.82912248064578,137,3244,139,0.263858131686584,90,181,75,118,156,1,34,40,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2022,6.17283950617284,4.86257085625339,7.48310815609229,138,1296,139,0.668504413224209,96,187,80,113,156,1,34,45,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2023,1.72802404207363,1.02792936098618,2.42811872316108,138,1331,139,0.357191163820129,100,176,23,118,156,0,5,18,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2024,5.26315789473684,4.15435335270208,6.37196243677161,137,1558,137,0.565716603078962,84,177,82,111,160,0,50,32,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2025,0.482425913163336,0.125902899174047,0.838948927152624,134,1451,133,0.18189949693331,79,229,7,108,154,0,7,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+2026,NA,NA,NA,125,1684,128,NA,57,179,0,97,151,0,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Middle Columbia River Steelhead DPS (Wild)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:53:31 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

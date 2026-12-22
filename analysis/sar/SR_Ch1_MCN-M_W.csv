@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,ocean4Count,juvLoc,adultLoc,reachName,srrtName
+2002,1.34787529581233,1.11861789797919,1.57713269364546,135,9719,132,0.116968060118947,101,261,131,121,158,0,12,105,14,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2003,0.18452616317385,0.116239806258227,0.252812520089473,134,15174,130,0.0348399780181752,94,228,28,116,163,0,0,22,6,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2004,0.446972775294596,0.294810354765264,0.599135195823927,134,7383,130,0.0776338880251692,109,214,33,116,164,0,1,20,12,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2005,0.16938712657838,0.069370546982411,0.269403706174349,144,6494,137,0.0510288671408005,89,198,11,127,179,0,0,8,3,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2006,0.895856662933931,0.677357127275167,1.11435619859269,129,7144,127,0.111479354927941,103,205,64,114,152,0,6,47,11,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2007,1.00994284819541,0.8365409681563,1.18334472823452,129,12773,126,0.0884703469587308,104,203,129,116,154,0,17,97,15,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2008,3.45672291780076,3.03902260520104,3.87442323040048,139,7348,136,0.213112404387611,112,194,254,126,162,1,34,175,44,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2009,1.79913009094504,1.58763758523872,2.01062259665135,132,15174,132,0.107904339646079,106,210,273,121,148,0,25,187,61,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2010,0.794718964301737,0.655394878732635,0.934043049870839,135,15603,135,0.0710837171270929,113,321,124,122,155,0,21,78,25,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2011,0.529061102831595,0.406322595179922,0.651799610483267,126,13420,126,0.0626216875773841,98,209,71,113,148,0,6,58,7,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2012,1.15686690723838,0.940943625663802,1.37279018881295,132,9422,130,0.110164939578865,101,208,109,116,156,0,23,75,10,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2013,1.24714394516375,1.03491147027,1.4593764200575,134,10504,129,0.108281874945792,99,206,131,118,162,0,14,98,19,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2014,0.723221266614543,0.559035600880521,0.887406932348564,125,10232,122,0.0837681968030724,102,210,74,111,151,0,8,48,18,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2015,0.272003108606955,0.12971307925769,0.414293137956221,129,5147,126,0.0725969537496252,100,214,14,114,150,0,0,14,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2016,0.379746835443038,0.265116540427536,0.49437713045854,125,11060,123,0.0584848443956643,101,196,42,111,147,0,9,32,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2017,NA,NA,NA,122,4862,118,NA,95,194,5,107,149,0,0,5,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2018,0.616979269496545,0.375870650540077,0.858087888453013,124,4052,122,0.123014601508402,103,198,25,110,147,0,3,21,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2019,0.694444444444444,0.344229461315703,1.04465942757319,127,2160,126.5,0.178681113841195,102,196,15,109,153,0,2,12,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2020,1.77261613691932,1.13319342265898,2.41203885117965,129,1636,127,0.326236078704254,105,209,29,119,151,0,2,26,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2021,0.793201133144476,0.379348142744326,1.20705412354463,134,1765,132,0.211149484898036,113,180,14,121,152,0,1,12,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2022,1.32231404958678,0.41207561729153,2.23255248188202,145,605,142,0.464407363415942,96,203,8,123,171,0,0,7,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2023,1.43472022955524,0.551873580908164,2.31756687820231,136,697,135,0.450431963595445,106,195,10,119,178,0,3,5,2,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2024,0.534441805225653,0.186207460749546,0.882676149701761,121,1684,117,0.177670583916381,95,178,9,110,143,0,1,8,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2025,NA,NA,NA,122,1172,121,NA,83,177,1,108,145,0,1,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2026,NA,NA,NA,111,946,109,NA,92,176,0,99,128,0,NA,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival McNary (Juvenile) to McNary (Adult)
+PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+In-River Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:57:39 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

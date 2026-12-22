@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Survival forecast and operations</title>
+<meta name="description" content="Live forecast of Snake River wild spring/summer Chinook and steelhead survival, with the barging and spill recommendation for the coming spring, from the Fish4Cast survival study.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../">Snake River Salmon Survival Study<small>Fish4Cast · independent research</small></a>
+  <nav class="links"><a href="../">Study</a><a href="./" aria-current="page">Forecast app</a><a href="../#data">Data</a><a href="../#method">Method</a></nav>
+</div></header>
+<main class="wrap">
+  <h1>Survival forecast and operating recommendation</h1>
+  <p class="lede">Wild Snake River spring/summer Chinook and steelhead, measured as smolt-to-adult return at Lower Granite Dam. Inputs fill in from their public sources as they post; you can enter your own flow and temperature. Model A forecasts survival from natural conditions; Model B adds the best barging and spill choice for that spring.</p>
+  <div class="tabs" id="years" role="group" aria-label="Smolt year"></div>
+  <div id="status" class="small muted"></div>
+
+  <h2>Recommendation</h2>
+  <div class="grid2" id="recs"></div>
+  <div id="recnote"></div>
+
+  <h2>Inputs</h2>
+  <div class="card scroll"><table id="inputs"><thead><tr><th>Input</th><th>Value</th><th>Status</th><th>Source and date</th><th>Your value</th></tr></thead><tbody></tbody></table>
+    <p class="small muted" style="margin:10px 0 0">Flow and temperature are Lower Granite means for April 15–June 15. Before the season ends they are projections: flow from NOAA’s Northwest River Forecast Center water-supply forecast, calibrated against 2005–2026; temperature from the season-to-date mean plus the average rise to the full window. Entering your own value replaces the projection everywhere on this page.</p>
+  </div>
+
+  <h2>Forecast detail</h2>
+  <div class="grid2" id="detail"></div>
+
+  <h2>Try an operating plan</h2>
+  <div class="card">
+    <div class="grid2">
+      <label class="small">Share of smolts barged: <strong id="pTv"></strong><input type="range" id="pT" min="0" max="0.95" step="0.05" value="0.56"></label>
+      <label class="small">Spill at Lower Granite: <strong id="spv"></strong><input type="range" id="spill" min="0" max="60" step="1" value="29"></label>
+    </div>
+    <div class="grid2" id="plan" style="margin-top:12px"></div>
+    <p class="small muted" style="margin:8px 0 0">Spill above 40% is beyond the 1994–2018 data the model was fit on and is extrapolated. More spill sends fewer fish to the collection systems, so a high barging share and high spill can’t both be achieved in practice.</p>
+  </div>
+
+  <h2 id="lwg-h">Lower Granite this spring</h2>
+  <div class="card" id="lwg"></div>
+
+  <h2>How to read this</h2>
+  <div class="card small">
+    <ul style="margin:0;padding-left:18px">
+      <li>Forecasts are medians (half of outcomes above, half below). The range is ±1 standard deviation on the log scale and has covered about two years in three, in the fit and when each year was held out.</li>
+      <li>Out-of-sample skill: about 0.2–0.3 for Chinook and 0.4–0.5 for steelhead. Read the forecast as above, near or below the median, not as an exact number.</li>
+      <li>The model uses the highest tier whose inputs have posted: April (winter PDO), mid-June (spring river temperature, steelhead), July (June juvenile catch, Chinook) and winter (ocean copepods).</li>
+      <li>Model B’s barging gains rest on the average post-release survival of barged fish (D), which swings widely from year to year and can’t be predicted. Treat the management gain as direction and rough size.</li>
+      <li>Decision timing: choose the mode between late April and mid-May. With the NOAA forecast issued by May 15, the rule matched the full-season answer in 20 of 21 years (2005–2026).</li>
+    </ul>
+  </div>
+</main>
+<footer><div class="wrap">Model and data: <a href="../">Fish4Cast survival study</a>. Inputs from NOAA NCEI, NOAA NWRFC, NOAA CCIEA and Columbia Basin Research (DART). This page makes forecasts; it does not direct dam operations. <span id="gen"></span></div></footer>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

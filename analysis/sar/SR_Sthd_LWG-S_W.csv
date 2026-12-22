@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2003,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2004,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2005,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2006,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2007,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2008,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2009,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2010,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2011,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2012,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2013,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2014,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2015,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2016,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2017,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2018,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2019,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2020,1.49317406143345,1.14599729718149,1.8403508256854,125,4688,123,0.177131002169365,93,185,70,108,145,0,24,45,1,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2021,0.535185606923252,0.382588497930501,0.687782715916003,132,8782,132,0.0778556678534445,87,188,47,111,158,0,16,31,0,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2022,2.02564102564103,1.5834995816156,2.46778246966645,132,3900,129,0.225582369400729,67,320,79,112,150,2,33,42,2,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2023,1.39603232916973,0.955267488414932,1.83679716992452,127,2722,123,0.224880020793263,80,183,38,105,159,0,5,31,2,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2024,1.01010101010101,0.694684796625415,1.32551722357661,132,3861,135,0.160926639528365,81,297,39,105,157,0,30,9,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2025,NA,NA,NA,129,3732,127,NA,71,187,0,103,160,0,0,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+2026,NA,NA,NA,127,4768,128,NA,75,187,0,100,154,0,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (Wild)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Lower Granite (Juvenile) to Lower Granite (Adult)
+PIT-Tagged Snake River Steelhead DPS (Wild)
+Spillway Route Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 14:42:44 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,0.875364735306378,0.660153151032855,1.0905763195799,126,7197,126,0.109801828710981,85,182,63,105,151,0,28,35,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2003,0.451612903225806,0.284711298837733,0.61851450761388,129,6200,133,0.0851538797898333,84,195,28,106,148,0,14,13,1,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2004,0.109493047191503,0.0615318821135791,0.157454212269428,132,18266,130,0.0244699821826144,85,207,20,117,150,0,6,14,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2005,0.181804408756912,0.109133646000627,0.254475171513198,128,13201,128,0.037076919773615,89,181,24,113,151,0,15,9,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2006,0.969827586206897,0.687841217271234,1.25181395514256,120,4640,121,0.143870596395746,87,176,45,100,141,0,20,25,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2007,1.16189000774593,0.824387466429026,1.49939254906284,126,3873,125,0.172195174141279,84,174,45,108,143,0,23,22,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2008,1.86305732484076,1.62657939075425,2.09953525892728,126,12560,125,0.120652007186997,96,326,234,110,142,0,99,130,5,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2009,1.14868194136487,1.03277947407063,1.26458440865911,117,32472,114,0.0591339118848173,84,200,373,109,139,0,94,268,11,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2010,0.935118910182406,0.732425204460356,1.13781261590446,129,8662,127,0.103415155980638,92,189,81,113,155,0,34,46,1,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2011,0.413261089172559,0.328057068679462,0.498465109665657,118,21778,117,0.0434714390270905,82,279,90,91,147,0,28,57,5,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2012,1.58763100549964,1.41116145758176,1.76410055341751,117,19274,116,0.0900354836315692,82,351,306,102,141,0,113,184,9,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2013,0.852350838603244,0.679856756277957,1.02484492092853,121,10911,124,0.0880071848598406,79,292,93,101,140,0,36,54,3,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2014,1.12230410384693,0.952533791705597,1.29207441598827,122,14791,119,0.0866175061945597,79,304,166,103,145,0,52,111,3,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2015,0.272373540856031,0.129889995934172,0.41485708577789,119,5140,117,0.072695686184622,77,211,14,100,143,0,6,8,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2016,0.678023086405917,0.557621961245043,0.798424211566792,117,17846,115,0.0614291454902422,81,220,121,103,138,1,62,55,3,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2017,0.203450520833333,0.123779086517085,0.283121955149581,111,12288,112,0.0406486909776776,79,198,25,84,145,0,10,13,2,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2018,0.549115314215985,0.422624873882525,0.675605754549446,117,13112,120,0.0645359389456432,88,190,72,97,144,0,17,51,4,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2019,0.17746812146707,0.110586186067791,0.244350056866349,109,15214,105,0.0341234364282034,77,322,27,98,138,0,6,21,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2020,1.31801284217641,1.18103790871669,1.45498777563613,118,26631,115,0.0698851701325086,55,204,351,104,143,0,96,246,9,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2021,0.471756982752165,0.404657885822196,0.538856079682135,121,40063,122,0.0342342331275354,60,236,189,101,153,0,43,146,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2022,1.27753303964758,1.12353472850835,1.4315313507868,122,20430,118,0.0785705669077668,62,320,261,110,148,2,54,198,7,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2023,0.609243697478992,0.510380167512171,0.708107227445813,122,23800,119,0.0504405765136842,80,321,145,108,146,0,19,123,3,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2024,0.609756097560976,0.47217667897094,0.747335516151011,121,12300,116,0.0701935809132833,81,337,75,106,152,0,45,30,NA,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2025,NA,NA,NA,120,19368,116,NA,67,361,0,110,149,0,0,NA,NA,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+2026,NA,NA,NA,120,20161,115,NA,71,187,0,108,148,0,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Steelhead DPS (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Lower Granite (Juvenile) to Lower Granite (Adult)
+PIT-Tagged Snake River Steelhead DPS (All)
+In-River Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 14:39:53 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

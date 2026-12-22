@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,ocean4Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2003,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2004,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2005,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2006,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2007,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2008,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2009,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2010,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2011,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2012,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2013,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2014,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2015,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2016,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2017,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2018,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2019,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2020,1.91780821917808,0.510765419764423,3.32485101859174,232,365,215,0.717878979292683,94,317,7,181,306,0,1,3,3,0,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2021,NA,NA,NA,177,530,175,NA,96,313,3,110,231,1,1,0,1,0,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2022,NA,NA,NA,230,612,207,NA,79,321,5,173,319,0,0,3,0,2,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2023,NA,NA,NA,190,481,190,NA,99,316,1,163,225,0,0,1,0,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2024,NA,NA,NA,194,638,179,NA,94,318,0,151,288,0,0,0,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2025,NA,NA,NA,183,475,176,NA,83,316,0,151,266,0,0,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+2026,NA,NA,NA,175,462,176,NA,88,313,0,142,215,0,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (Wild)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Lower Granite (Juvenile) to Lower Granite (Adult)
+PIT-Tagged Snake River Fall Chinook ESU (Wild)
+Spillway Route Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 14:37:32 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

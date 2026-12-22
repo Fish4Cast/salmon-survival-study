@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2003,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2004,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2005,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2006,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2007,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2008,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2009,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2010,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2011,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2012,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2013,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2014,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2015,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2016,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2017,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2018,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2019,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2020,NA,NA,NA,143,46,143.5,NA,129,163,0,131,159,0,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2021,NA,NA,NA,154,23,157,NA,143,167,0,143,165,0,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2022,NA,NA,NA,155,11,152,NA,152,168,0,152,168,0,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2023,NA,NA,NA,150,8,149.5,NA,143,170,0,143,170,0,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2024,NA,NA,NA,145,4,145,NA,141,150,0,141,150,0,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2025,NA,NA,NA,136,1,136,NA,136,136,0,136,136,0,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+2026,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Spillway Route) to Lower Granite Adult,PIT-Tagged Snake River Sockeye ESU (Wild)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Lower Granite (Juvenile) to Lower Granite (Adult)
+PIT-Tagged Snake River Sockeye ESU (Wild)
+Spillway Route Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 14:44:50 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

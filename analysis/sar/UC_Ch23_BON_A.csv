@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,ocean4Count,ocean5Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,183,10,192,NA,103,200,0,103,200,0,0,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2003,NA,NA,NA,182,96,182,NA,157,206,1,161,197,0,0,0,0,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2004,NA,NA,NA,182,58,183,NA,151,202,0,167,193,0,0,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2005,NA,NA,NA,186,174,188,NA,146,214,0,173,200,0,0,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2006,NA,NA,NA,163,2,163,NA,147,179,0,147,179,0,0,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2007,NA,NA,NA,195,470,193,NA,168,346,2,184,205,0,0,0,2,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2008,4,1.86950753255353,6.13049246744647,192,325,195,1.08698595277881,117,234,13,157,207,0,1,3,8,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2009,NA,NA,NA,192,218,195,NA,131,211,4,175,206,0,2,1,1,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2010,NA,NA,NA,185,205,185,NA,152,339,5,156,201,0,1,0,3,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2011,5.56844547563805,3.40351979769581,7.7333711535803,208,431,206,1.10455391731747,129,305,24,194,242,0,2,8,7,6,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2012,1.63934426229508,0.512686662537851,2.76600186205231,208,488,207,0.574825305998587,45,313,8,179,239,0,0,1,4,3,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2013,4.22535211267606,2.13269232119923,6.31801190415288,212,355,211,1.06768356708001,102,350,15,177,252,0,1,7,3,4,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2014,NA,NA,NA,194,430,191,NA,123,359,6,170,232,0,2,1,2,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2015,NA,NA,NA,181,46,186,NA,127,216,0,136,209,0,0,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2016,NA,NA,NA,179,119,180,NA,14,222,1,172,198,0,0,0,1,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2017,1.54083204930663,0.593200622050636,2.48846347656262,192,649,190,0.483485422069382,122,354,10,175,211,0,1,1,7,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2018,4.06091370558376,1.3045747205999,6.81725269056761,198,197,197,1.40629540050197,170,322,8,181,216,0,0,0,7,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2019,3.6734693877551,1.31796346263725,6.02897531287295,199,245,203,1.20178873730503,40,240,9,172,225,0,0,1,7,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2020,NA,NA,NA,204,140,211,NA,142,236,2,153,228,0,0,0,1,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2021,NA,NA,NA,186,209,186,NA,139,344,2,162,208,0,0,2,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2022,NA,NA,NA,200,192,197,NA,155,239,3,176,228,0,0,0,3,0,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2023,NA,NA,NA,180,60,190,NA,120,242,1,144,219,0,0,0,1,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2024,NA,NA,NA,182,49,187,NA,102,198,0,166,195,0,0,0,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2025,NA,NA,NA,186,3,187,NA,181,190,0,181,190,0,0,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+2026,NA,NA,NA,168,57,169,NA,126,227,0,159,183,0,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (All)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:49:51 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

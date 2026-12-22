@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,135,189,136,NA,116,155,2,122,150,0,0,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2003,2.01769111570248,1.86110812673029,2.17427410467467,140,30976,143,0.0798892800878522,103,204,625,113,161,0,271,353,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2004,1.80183420248157,1.64548210101212,1.95818630395101,130,27805,134,0.0797714803415539,94,333,501,111,155,0,250,250,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2005,2.00715463873359,1.87993203093305,2.13437724653412,129,46683,132,0.064909493775783,89,194,937,107,149,0,820,116,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2006,1.69921379660157,1.2958051604909,2.10262243271224,143,3943,143,0.205820732709524,98,293,67,127,167,0,37,30,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2007,1.33473832103969,0.913194683723106,1.75628195835628,143,2847,142,0.215073284345196,67,190,38,129,163,0,15,23,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2008,4.71318962367556,3.91924077380369,5.50713847354743,144,2737,144,0.405075943812179,117,202,129,134,162,0,73,56,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2009,2.0414201183432,1.56467620540601,2.51816403128038,142,3380,142,0.243236690274075,92,187,69,125,160,0,31,38,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2010,1.69290169290169,1.25714624896723,2.12865713683616,143,3367,145,0.222324206089012,113,187,57,124,165,0,33,24,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2011,0.936329588014981,0.647519718377819,1.22513945765214,138,4272,137,0.147351974304674,97,214,40,124,158,0,25,15,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2012,1.68561348490788,1.18605265627291,2.18517431354285,133,2551,131,0.25487797379335,111,218,43,121,154,0,21,21,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2013,1.90201729106628,1.25926504863931,2.54476953349325,139,1735,138,0.327934817564782,97,182,33,123,162,0,15,18,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2014,1.5370705244123,1.02439004277883,2.04975100604576,134,2212,132,0.261571674302789,108,180,34,121,150,0,21,13,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2015,NA,NA,NA,141,1932,141,NA,89,301,0,126,158,0,0,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2016,0.681198910081744,0.456287376010042,0.906110444153446,127,5138,127,0.114750782689644,100,170,35,108,143,1,26,8,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2017,0.515685431886549,0.224662228297111,0.806708635475988,130,2327,133,0.148481226321142,107,182,12,111,153,0,7,5,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2018,0.799200799200799,0.409160415457636,1.18924118294396,131,2002,130,0.199000195787328,99,183,16,106,155,0,2,14,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2019,NA,NA,NA,137,1259,138,NA,98,179,0,123,153,0,0,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2020,NA,NA,NA,139,573,137,NA,87,200,3,126,163,0,1,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2021,NA,NA,NA,142,624,142,NA,117,183,1,123,160,0,1,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2022,NA,NA,NA,138,459,140,NA,59,331,1,94,170,0,1,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2023,NA,NA,NA,139,695,138,NA,113,193,2,128,164,0,1,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2024,NA,NA,NA,140,313,142,NA,100,197,1,119,154,0,0,1,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2025,NA,NA,NA,139,357,139,NA,92,179,0,122,154,0,0,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+2026,NA,NA,NA,125,164,127,NA,92,178,0,99,149,0,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Steelhead DPS (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival McNary (Juvenile) to McNary (Adult)
+PIT-Tagged Upper Columbia River Steelhead DPS (All)
+In-River Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:52:47 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

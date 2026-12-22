@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,ocean4Count,ocean5Count,juvLoc,adultLoc,reachName,srrtName
+2002,1.0341833109655,0.858001708790675,1.21036491314033,201,12667,199,0.0898885725381765,101,304,131,180,248,0,36,62,24,9,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2003,0.0965717044905842,0.0542677305267516,0.138875678454417,168,20710,171,0.0215836601856289,103,296,20,157,182,0,7,12,0,1,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2004,NA,NA,NA,164,550,166,NA,102,301,1,107,201,0,1,0,0,0,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2005,1.50720838794233,0.895889690280276,2.11852708560439,209,1526,176,0.311897294725539,101,304,23,112,301,0,9,9,3,2,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2006,0.700901158632528,0.56261698937548,0.839185327889575,169,13982,155,0.0705531475801261,111,303,98,147,271,0,32,37,26,3,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2007,NA,NA,NA,173,284,157,NA,101,304,0,126,296,0,0,0,0,0,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2008,1.9409997689286,1.70368486423673,2.17831467362046,172,12983,162,0.121079033006053,110,306,252,123,275,13,98,109,29,3,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2009,0.634814567323755,0.492544583214765,0.777084551432746,158,11972,152,0.0725867265862196,98,304,76,122,279,3,30,33,9,1,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2010,1.93116337019156,1.73682026911781,2.12550647126531,164,19263,155,0.0991546434049732,110,304,372,113,279,30,133,149,53,6,1,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2011,1.20631541600142,1.04177732393065,1.37085350807218,168,16911,160,0.0839480061585534,95,305,204,124,255,2,47,90,57,8,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2012,1.10480187631157,0.943847955150571,1.26575579747256,174,16202,160,0.08211934753112,101,305,179,135,281,1,30,72,63,12,1,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2013,NA,NA,NA,154,107,155,NA,117,291,1,119,185,0,0,1,0,0,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2014,NA,NA,NA,177,143,176,NA,121,301,1,147,206,0,0,0,1,0,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2015,0.428535417191833,0.225259570280771,0.631811264102894,149,3967,149,0.103712166791358,104,216,17,142,156,0,7,7,3,0,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2016,0.478714310138485,0.301820981335217,0.655607638941753,156,5849,155,0.0902516983690144,124,304,28,147,167,0,2,17,9,0,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2017,0.142592328532725,0.0542757214390381,0.230908935626412,151,7013,149,0.0450594934151464,121,211,10,145,175,0,1,9,0,0,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2018,0.715619166148102,0.509556371734396,0.921681960561807,149,6428,146,0.105134078782503,100,304,46,144,162,0,6,19,20,1,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2019,0.61406773353182,0.405196882074579,0.822938584989061,146,5374,144,0.106566760947572,99,305,33,135,159,0,3,22,7,1,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2020,2.8281363306744,1.95316388862584,3.70310877272297,149,1379,150,0.446414511249268,129,303,39,136,161,0,1,17,19,2,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2021,2.74079874706343,1.84530090104774,3.63629659307912,159,1277,156,0.456886656130456,125,304,35,141,194,0,1,8,21,5,0,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2022,0.751227968795146,0.463551912051001,1.03890402553929,152,3461,153,0.146773498338849,114,305,26,136,165,0,3,16,7,0,NA,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2023,0.906862745098039,0.615979598553894,1.19774589164219,140,4080,140,0.148409768644972,116,302,37,130,153,0,6,17,14,NA,NA,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2024,NA,NA,NA,150,1137,140,NA,116,305,6,136,216,0,0,6,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2025,NA,NA,NA,145,1423,141,NA,119,303,1,131,219,0,1,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2026,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (Transport Only) to Lower Granite Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Lower Granite (Juvenile) to Lower Granite (Adult)
+PIT-Tagged Snake River Fall Chinook ESU (All)
+Transport Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 14:35:56 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

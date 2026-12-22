@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,1.72910662824208,0.937236342941962,2.52097691354219,140,1041,140,0.404015451683731,119,170,18,129,152,4,1,13,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2003,0.812207728279596,0.536216467207209,1.08819898935198,146,4063,146,0.140811867894075,121,184,33,129,165,5,13,13,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2004,0.707130229817325,0.308450749476715,1.10580971015793,145,1697,145,0.203407898132964,122,172,12,135,158,0,6,6,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2005,NA,NA,NA,138,212,137,NA,128,167,2,130,154,0,0,2,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2006,NA,NA,NA,138,626,137,NA,120,336,4,127,149,1,0,3,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2007,0.999231360491929,0.458763673087431,1.53969904789643,145,1301,145,0.275748820104336,47,201,13,129,162,0,3,10,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2008,2.65060240963855,1.75830357854525,3.54290124073186,150,1245,149,0.455254505659849,56,212,33,132,175,0,3,22,8,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2009,2.78657378087397,1.97474694281416,3.59840061893378,149,1579,147,0.414197366357047,109,347,44,133,176,5,3,33,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2010,3.44262295081967,2.93107821465014,3.9541676869892,146,4880,145,0.260992212331392,89,224,168,130,163,34,69,55,10,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2011,1.61550888529887,0.622327104488187,2.60869066610955,139,619,136,0.506725398372797,100,206,10,129,161,4,0,5,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2012,2.35342691990091,1.74968982102114,2.95716401878067,144,2422,144,0.308029132081513,120,187,57,132,157,8,7,42,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2013,2.46808510638298,1.84078468195594,3.09538553081002,141,2350,139,0.320051236952572,112,332,58,130,158,7,15,32,4,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2014,1.04468949506674,0.564595140197823,1.52478384993566,141,1723,142,0.244946099422919,110,200,18,128,157,0,6,11,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2015,1.23279816513761,0.866596598530811,1.59899973174442,140,3488,140,0.186837533983063,111,183,43,130,152,0,11,31,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2016,1.17083555082491,0.82690702701289,1.51476407463692,132,3758,132,0.175473736638784,112,355,44,122,143,10,8,25,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2017,1.47009689274975,1.03891578829348,1.90127799720602,139,2993,140,0.219990359416465,112,189,44,126,152,1,13,28,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2018,1.00622903689506,0.578028503724597,1.43442957006553,136,2087,135,0.218469659780851,113,183,21,126,151,6,3,11,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2019,1.23820754716981,0.866056406308638,1.61035868803098,141,3392,141,0.189873031051619,120,202,42,128,160,12,4,24,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2020,3.11394196744515,2.47353522887327,3.75434870601704,137,2826,138,0.326738131924432,115,195,88,126,150,32,15,41,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2021,2.02741290691034,1.56062306974457,2.4942027440761,139,3502,138,0.238158080186616,50,345,71,127,155,16,14,40,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2022,1.7329255861366,1.15549399532049,2.3103571769527,142,1962,143,0.294607954498012,47,192,34,131,156,8,8,15,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2023,2.00777202072539,1.51303952135125,2.50250452009953,139,3088,137,0.252414540497011,121,189,62,131,154,16,14,31,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2024,1.58052114480991,1.07528309488071,2.08575919473911,141,2341,141,0.257774515269998,53,188,37,129,157,8,13,16,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2025,0.92539039907461,0.474052031015139,1.37672876713408,132,1729,130,0.230274677581362,112,167,16,123,154,8,8,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2026,0.530973451327434,0.184993002756805,0.876953899898062,128,1695,127,0.176520637025831,49,158,9,118,140,9,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:48:03 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

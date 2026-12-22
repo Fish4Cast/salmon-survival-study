@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,0.731261425959781,0.226379301647145,1.23614355027242,141,1094,142,0.257592920567671,99,193,8,124,157,0,5,3,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2003,1.07361963190184,0.282552108879857,1.86468715492382,145,652,147,0.403605879092849,94,196,7,124,159,0,3,4,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2004,0.711743772241993,0.220288843057267,1.20319870142672,142,1124,139,0.250742310808534,114,223,8,127,160,0,3,5,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2005,0.502152080344333,0.131087790376769,0.873216370311897,138,1394,138,0.189318515289573,110,180,7,128,149,0,5,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2006,4.74217311233886,3.84832197378918,5.63602425088854,129,2172,128,0.456046499260039,110,182,103,116,146,1,80,22,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2007,3.04471931493815,2.005962039779,4.0834765900973,129,1051,129,0.529978201611811,104,169,32,115,149,0,25,7,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2008,2.81858558250769,2.3946138193617,3.24255734565368,132,5854,131,0.216312124054076,108,185,165,122,147,0,84,80,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2009,1.33850630455868,1.11668115020739,1.56033145890997,126,10310,125,0.113176099158822,107,184,138,115,144,0,46,89,3,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2010,1.30551816958277,1.04741130191009,1.56362503725546,130,7430,126,0.131687177384022,112,189,97,120,153,0,40,57,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2011,0.726766661512293,0.519743840165674,0.933789482858912,120,6467,120,0.105623888442152,93,192,47,98,147,0,14,33,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2012,1.48825065274151,1.10477416515632,1.87172714032671,127,3830,124,0.195651269176119,100,182,57,112,153,0,18,38,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2013,1.06468461229409,0.77957307934335,1.34979614524484,126,4978,122,0.145465067832012,103,197,53,113,155,0,20,33,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2014,1.75923598894195,1.35075013824091,2.16772183964298,128,3979,126,0.208411148316857,98,210,70,117,147,0,19,50,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2015,0.284679089026915,0.116684133231316,0.452674044822515,133,3864,132,0.085711712140612,90,197,11,117,154,0,7,4,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2016,0.902971597438844,0.665408416163598,1.14053477871409,127,6091,123,0.121205704732269,95,184,55,116,147,0,29,26,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2017,NA,NA,NA,117,2312,117,NA,88,202,5,89,150,0,4,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2018,0.734214390602056,0.280817272007247,1.18761150919686,122,1362,120,0.231325060507555,99,236,10,104,153,0,4,6,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2019,0.431203449627597,0.176928495678384,0.68547840357681,114,2551,109,0.129732119361844,98,194,11,102,144,0,4,7,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2020,1.7379679144385,0.801443679655155,2.67449214922185,128,748,126,0.477818487134361,100,177,13,114,151,0,0,13,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2021,0.94909404659189,0.390883286100409,1.50730480708337,123,1159,117,0.284801408414021,96,188,11,110,150,0,5,6,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2022,2.04545454545455,0.722828878401881,3.36808021250721,133,440,129,0.67480901380238,90,174,9,122,162,0,0,9,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2023,NA,NA,NA,126,606,122,NA,99,179,5,118,145,0,0,5,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2024,NA,NA,NA,125,506,122,NA,92,169,2,114,149,0,0,2,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2025,NA,NA,NA,129,365,124,NA,90,275,0,119,150,0,0,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+2026,NA,NA,NA,124,200,123,NA,93,158,0,117,137,0,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Snake River Steelhead DPS (Hatchery)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival McNary (Juvenile) to McNary (Adult)
+PIT-Tagged Snake River Steelhead DPS (Hatchery)
+In-River Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 17:01:04 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

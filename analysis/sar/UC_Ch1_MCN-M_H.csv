@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,0.370284656329553,0.189181407551825,0.551387905107282,132,4321,132,0.0923996167233308,114,159,16,122,144,3,0,12,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2003,0.398043898555669,0.26643448491333,0.529653312198009,136,8793,135,0.0671476600216017,115,184,35,122,159,0,12,21,2,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2004,0.380605659440675,0.225352894417785,0.535858424463565,138,6043,138,0.0792105943994336,112,175,23,124,153,1,6,16,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2005,NA,NA,NA,133,592,131,NA,123,177,1,126,144,0,0,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2006,NA,NA,NA,133,675,132,NA,119,178,0,125,145,0,0,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2007,0.592885375494071,0.293734750984203,0.892036000003939,141,2530,142,0.152627869647892,109,172,15,122,157,0,5,10,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2008,1.35938827527613,0.697830956638547,2.0209455939137,148,1177,148,0.337529244202846,120,197,16,129,169,0,6,10,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2009,0.872938894277401,0.471425739889916,1.27445204866488,145,2062,141,0.204853650197696,113,200,18,124,177,2,4,10,2,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2010,1.68841135840368,1.19374730118895,2.18307541561842,145,2606,148,0.252379621027927,119,302,44,127,160,2,20,20,2,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2011,0.83899320815022,0.481658391935383,1.19632802436506,137,2503,136,0.182313681742264,111,238,21,124,154,7,2,12,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2012,1.00182149362477,0.661724299873174,1.34191868737637,139,3294,139,0.173518976403877,113,245,33,128,152,2,13,18,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2013,1.01070154577883,0.672688341589559,1.34871474996811,137,3364,136,0.1724557164231,115,183,34,125,153,3,10,18,3,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2014,0.767754318618042,0.33502718668479,1.20048145055129,134,1563,135,0.220779148945537,116,168,12,123,144,2,2,8,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2015,0.371352785145889,0.0967620666152865,0.645943503676491,135,1885,135,0.140097305372756,118,166,7,126,147,0,4,3,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2016,0.675552309658572,0.458610992899909,0.892493626417235,130,5477,131,0.110684345285032,111,159,37,120,141,2,7,27,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2017,0.628930817610063,0.321725352779924,0.936136282440202,136,2544,136.5,0.156737482056193,113,175,16,123,147,0,5,11,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2018,NA,NA,NA,131,2120,132,NA,111,170,6,122,143,1,0,5,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2019,0.734522560335782,0.192382738636575,1.27666238203499,137,953,137,0.276601949846534,117,172,7,124,155,0,1,6,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2020,NA,NA,NA,135,1029,135,NA,119,193,6,126,145,1,0,4,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2021,NA,NA,NA,136,582,136,NA,120,159,4,123,150,0,2,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2022,NA,NA,NA,142,213,141,NA,122,186,2,127,161,0,0,1,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2023,NA,NA,NA,134,307,134,NA,119,157,2,126,142,0,1,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2024,NA,NA,NA,131,270,130,NA,116,161,1,122,145,0,0,1,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2025,NA,NA,NA,130,330,127.5,NA,109,155,0,117,149,0,0,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2026,NA,NA,NA,125,185,124,NA,109,152,0,114,139,0,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival McNary (Juvenile) to McNary (Adult)
+PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+In-River Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:49:17 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,1.72910662824208,0.937236342941962,2.52097691354219,140,1041,140,0.404015451683731,119,170,18,129,152,4,1,13,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2003,0.830431288507902,0.539313904108576,1.12154867290723,146,3733,145,0.148529277754759,121,184,31,129,164,5,13,12,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2004,0.717703349282297,0.313084296793715,1.12232240177088,145,1672,145,0.206438292086011,122,168,12,135,158,0,6,6,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2005,NA,NA,NA,138,120,137,NA,129,156,1,132,149,0,0,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2006,NA,NA,NA,138,335,138,NA,125,173,3,131,149,1,0,2,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2007,1.20614035087719,0.497668577540282,1.9146121242141,146,912,147,0.361465190478016,108,194,11,131,161,0,3,8,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2008,1.45631067961165,0.511807857812046,2.40081350141126,151,618,151,0.481889194795717,128,212,9,134,172,0,3,4,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2009,2.69989615784008,1.67619519891968,3.72359711676048,149,963,147,0.522296407612448,109,204,26,133,177,5,2,19,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2010,3.96068227811506,3.31071674675448,4.61064780947564,148,3459,150,0.331615067020705,89,224,137,133,164,34,66,31,6,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2011,1.53846153846154,0.480594635174291,2.59632844174879,139,520,136,0.539728011881249,126,206,8,130,159,4,0,4,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2012,2.68845545598313,1.96058178286427,3.416329129102,143,1897,143,0.371364118938197,123,171,51,133,155,8,7,36,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2013,2.33669676048858,1.65436153197517,3.01903198900199,140,1883,139,0.348130218629292,121,187,44,131,155,7,12,23,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2014,0.790166812993854,0.27596812793969,1.30436549804802,141,1139,141,0.262346267884778,122,167,9,131,151,0,5,4,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2015,1.068597035505,0.694437968946108,1.44275610206389,139,2901,140,0.19089748293821,123,165,31,132,150,0,11,20,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2016,1.13253749617386,0.769681342360801,1.49539364998692,133,3267,133,0.185130690720949,116,174,37,123,144,10,5,21,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2017,1.57329240214889,1.09551009047994,2.05107471381783,139,2606,140,0.243766485545379,120,174,41,127,151,1,13,25,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2018,0.778210116731518,0.372148018505554,1.18427221495748,136,1799,135,0.207174539911206,119,180,14,127,150,6,1,7,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2019,1.05762217359592,0.674727970325404,1.44051637686643,141,2742,141,0.195354185342098,120,178,29,129,160,12,2,15,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2020,3.11850311850312,2.42381152657858,3.81319471042765,138,2405,138,0.354434485675783,122,195,75,127,150,32,11,32,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2021,1.74120860361898,1.26750411854591,2.21491308869205,139,2929,139,0.241685961771975,122,303,51,128,155,16,10,25,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2022,1.80722891566265,1.16639074965456,2.44806708167075,142,1660,142,0.326958247963314,126,164,30,131,155,8,8,13,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2023,2.16867469879518,1.59654752886526,2.7408018687251,138,2490,136,0.291901617311184,122,172,54,131,154,16,14,24,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2024,1.48698884758364,0.940310889025801,2.03366680614148,140,1883,140,0.278917325794817,120,174,28,130,153,8,13,7,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2025,0.983606557377049,0.48828707659147,1.47892603816263,132,1525,130,0.252714020808969,115,166,15,123,151,8,7,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+2026,0.59721300597213,0.208200687173589,0.986225324770671,128,1507,128,0.198475672856398,112,158,9,119,140,9,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Upper Columbia River Spring Chinook ESU (Hatchery)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:48:23 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

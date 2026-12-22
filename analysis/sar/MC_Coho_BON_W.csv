@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2003,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2004,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2005,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2006,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2007,NA,NA,NA,179,2,179,NA,170,188,0,170,188,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2008,NA,NA,NA,150,3,148,NA,140,162,0,140,162,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2009,NA,NA,NA,172,7,176,NA,154,205,1,154,205,0,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2010,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2011,NA,NA,NA,147,3,144,NA,142,156,0,142,156,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2012,NA,NA,NA,159,28,158.5,NA,136,187,0,140,178,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2013,NA,NA,NA,161,17,159,NA,144,193,3,144,193,0,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2014,NA,NA,NA,155,7,157,NA,143,176,0,143,176,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2015,NA,NA,NA,145,4,144.5,NA,135,157,0,135,157,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2016,10.5263157894737,4.3549665180653,16.6976650608821,145,95,141,3.14864758745326,121,187,10,127,174,0,10,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2017,NA,NA,NA,147,11,149,NA,124,169,1,124,169,0,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2018,NA,NA,NA,145,12,144.5,NA,124,163,0,124,163,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2019,NA,NA,NA,157,19,158,NA,142,177,2,142,177,0,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2020,NA,NA,NA,156,17,155,NA,132,178,0,132,178,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2021,NA,NA,NA,150,8,146.5,NA,142,160,1,142,160,0,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2022,NA,NA,NA,157,39,160,NA,131,182,1,140,176,0,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2023,NA,NA,NA,153,41,153,NA,130,174,1,136,170,0,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2024,NA,NA,NA,156,4,156.5,NA,142,171,2,142,171,1,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2025,NA,NA,NA,161,26,161.5,NA,135,178,3,146,170,0,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2026,NA,NA,NA,151,19,154,NA,118,181,1,118,181,1,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:55:13 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

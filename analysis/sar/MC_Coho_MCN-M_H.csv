@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,juvLoc,adultLoc,reachName,srrtName
+2002,1.8312101910828,1.08970009501761,2.572720287148,152,1256,153,0.378321477584285,115,196,23,141,169,3,20,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2003,0.685785536159601,0.281904226459027,1.08966684586018,156,1604,155,0.206061892704375,135,210,11,145,176,0,11,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2004,0.593065693430657,0.271628936342983,0.914502450518331,154,2192,153,0.163998345452895,123,215,13,138,180,0,13,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2005,0.976450315910396,0.514547078551081,1.43835355326971,147,1741,146,0.235664917020059,118,181,17,135,165,1,16,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2006,2.27173438182612,1.66132381061415,2.8821449530381,147,2289,147,0.311433964904067,89,184,52,138,161,7,45,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2007,0.622568093385214,0.192495446322647,1.05264074044778,151,1285,151,0.219424819929881,120,193,8,138,167,0,8,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2008,2.89042277825712,2.20838085124449,3.57246470526974,151,2318,149,0.347980575006442,129,193,67,143,168,2,65,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2009,0.579990333494442,0.252782943079967,0.907197723908917,152,2069,150,0.166942546129834,130,208,12,140,172,0,12,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2010,3.41085271317829,2.42034727267045,4.40135815368614,155,1290,154,0.505359918626453,121,191,44,142,169,2,42,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2011,1.59593761334784,1.1281462952538,2.06372893144189,151,2757,151,0.2386690398439,120,208,44,139,167,0,44,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2012,NA,NA,NA,148,2948,149,NA,122,188,6,136,162,0,6,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2013,4.43510737628385,3.56324568507314,5.30696906749455,150,2142,150,0.44482739347485,91,201,95,136,165,0,95,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2014,0.869145340415258,0.469369403049195,1.26892127778132,147,2071,145,0.203967314982685,125,184,18,138,166,0,18,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2015,0.740740740740741,0.258585864778476,1.22289561670301,151,1215,150,0.245997385695033,124,208,9,138,166,0,9,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2016,2.44581427719228,2.01889089084755,2.87273766353702,137,5029,137,0.217818054257518,119,173,123,128,151,4,119,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2017,1.18782479584261,0.609257745380249,1.76639184630498,144,1347,143,0.295187270644064,125,192,16,133,159,0,16,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2018,1.4609203798393,0.825337966331278,2.09650279334732,143,1369,140,0.324276741585725,126,200,20,132,161,1,19,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2019,2.26757369614512,0.878143214691592,3.65700417759866,152,441,154,0.708893102782415,121,219,10,139,170,0,10,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2020,5.23465703971119,3.37997240122715,7.08934167819523,149,554,148,0.946267672695939,131,196,29,138,168,2,27,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2021,2.40963855421687,0.93423291896494,3.8850441894688,148,415,148,0.752757977169351,129,187,10,138,162,0,10,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2022,2.05882352941176,0.549407935018761,3.56823912380477,154,340,157,0.770109997139287,137,192,7,140,169,0,7,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2023,3.25497287522604,1.77592743134414,4.73401831910794,145,553,143,0.754615022388722,130,211,18,133,171,1,17,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2024,4.5662100456621,1.80141436605245,7.33100572527175,152,219,148,1.41061004061717,137,191,10,138,174,0,10,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2025,NA,NA,NA,149,85,149,NA,132,181,2,135,167,0,2,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+2026,NA,NA,NA,141,55,142,NA,97,176,0,101,168,0,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival McNary (Juvenile) to McNary (Adult)
+PIT-Tagged Middle Columbia Coho Restoration Program (Hatchery)
+In-River Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:56:10 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,juvLoc,adultLoc,reachName,srrtName
+2002,4.05851816894762,3.21832808575637,4.89870825213886,158,2119,157,0.42866840979145,104,189,86,148,174,9,77,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2003,2.68129189518586,1.89971448941806,3.46286930095366,159,1641,159,0.398763982534591,135,197,44,149,171,1,43,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2004,1.71957671957672,0.792876083452222,2.64627735570122,154,756,153,0.472806447002294,137,192,13,142,170,0,13,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2005,2.40641711229947,0.853256548024119,3.95957767657481,153,374,150,0.792428859324156,136,189,9,140,174,0,9,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2006,4.7970479704797,3.65916221177273,5.93493372918668,152,1355,151,0.580553958523969,130,186,65,141,167,13,52,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2007,1.88340807174888,1.31918988510285,2.4476262583949,157,2230,156.5,0.287866421758176,109,240,42,144,171,1,41,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2008,6.66231221423906,5.4131769024807,7.91144752599742,156,1531,154,0.637313934570592,66,240,102,146,173,1,101,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2009,1.39049826187717,0.939437910913483,1.84155861284086,159,2589,157,0.230132832124332,104,205,36,144,181,1,35,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2010,9.26717992586256,8.30746070960424,10.2268991421209,156,3507,155,0.489652661356287,112,196,325,142,170,16,309,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2011,2.69814502529511,1.39401189104844,4.00227815954178,155,593,154,0.665374048085037,114,219,16,139,177,1,15,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2012,1.03851146689745,0.625183438640473,1.45183949515442,153,2311,153,0.210881647069885,130,195,24,140,170,0,24,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2013,8.61354214647628,7.77901018254216,9.44807411041039,153,4342,153,0.425781614252099,125,204,374,141,171,22,352,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2014,1.76162950729425,1.33384875929098,2.18941025529751,150,3633,149,0.218255483675137,132,207,64,142,168,4,60,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2015,1.2489233419466,0.797209109293386,1.70063757459981,152,2322,151,0.23046644523123,125,190,29,140,170,1,28,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2016,5.94405594405594,5.29814689375452,6.58996499435737,140,5148,139,0.329545433827259,121,187,306,130,153,13,293,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2017,3.86740331491713,2.8056763846595,4.92913024517475,148,1267,146,0.541697413396747,101,187,49,135,169,1,48,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2018,3.77689942907334,2.99386304922551,4.55993580892118,148,2277,146,0.399508357065223,111,199,86,135,167,8,78,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2019,6.70714079213645,5.87351008535895,7.54077149891396,158,3459,158,0.425321789172197,135,259,232,142,178,7,225,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2020,10.0303951367781,9.05165205039346,11.0091382231628,150,3619,149,0.499358717543191,54,197,363,140,165,33,330,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2021,6.66901905434016,5.7504748891737,7.58756321950661,151,2834,150,0.468644982227781,132,299,189,139,168,17,172,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2022,4.14686825053996,3.33470404309649,4.95903245798342,150,2315,149,0.414369493593603,107,187,96,140,163,3,93,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2023,6.46986469864699,5.71364292627989,7.22608647101409,149,4065,149,0.385827434881174,130,202,263,137,167,11,252,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2024,7.80327868852459,6.45705432233334,9.14950305471584,155,1525,152,0.686849166424109,126,190,119,142,175,4,115,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2025,7.38714090287278,5.49099732186706,9.28328448387849,154,731,156,0.967420194390672,129,195,54,134,169,3,51,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+2026,NA,NA,NA,145,864,141,NA,113,207,4,134,167,4,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Middle Columbia Coho Restoration Program (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Middle Columbia Coho Restoration Program (All)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:55:21 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

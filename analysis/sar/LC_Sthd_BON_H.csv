@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2003,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2004,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2005,NA,NA,NA,145,128,145,NA,99,171,0,131,164,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2006,0.935550935550936,0.327190211173127,1.54391165992874,167,962,173,0.310388124682555,96,258,9,137,190,0,2,6,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2007,3.30760749724366,2.14373457377122,4.4714804207161,146,907,151,0.593812716057366,86,182,30,118,166,1,5,19,5,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2008,6.97896749521989,5.88712147126063,8.07081351917914,131,2092,131,0.557064297938395,116,216,146,120,151,0,35,85,26,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2009,2.57731958762887,1.58011474571443,3.57452442954331,150,970,149,0.508777980568592,121,194,25,134,173,0,0,22,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2010,5.45563549160671,4.36570564681594,6.54556533639749,145,1668,146,0.556086655505498,97,188,91,133,157,0,7,76,8,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2011,2.37467018469657,0.841750598855002,3.90758977053814,142,379,137,0.782101829511004,114,184,9,132,171,0,0,8,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2012,2.88315629742033,1.60555678633455,4.16075580850612,144,659,140,0.651836485247851,129,192,19,132,168,0,3,15,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2013,3.0511811023622,1.99359807698497,4.10876412773944,146,1016,146,0.539583176212877,100,180,31,134,166,0,2,24,5,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2014,3.51043643263757,2.39932787233784,4.6215449929373,141,1054,137,0.566892122601903,94,294,37,127,165,0,7,30,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2015,1.04104699583581,0.697947618167404,1.38414637350422,135,3362,134.5,0.175050702892045,95,339,35,127,150,0,0,27,8,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2016,2.16093261302246,1.68037368370814,2.64149154233678,137,3517,136,0.245183127201184,53,226,76,125,157,1,10,61,4,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2017,NA,NA,NA,131,611,125,NA,98,182,5,123,160,0,0,5,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2018,1.4460511679644,0.665673072088413,2.2264292638404,141,899,140,0.398152089732649,53,196,13,129,161,0,0,13,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2019,0.86473131562693,0.413720107784441,1.31574252346942,138,1619,139,0.230107759103311,100,203,14,128,155,0,0,11,3,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2020,1.8543956043956,1.16142947889422,2.54736172989699,135,1456,130,0.353554145663971,126,179,27,127,156,1,0,21,5,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2021,1.69204737732657,1.09170045458328,2.29239430006985,136,1773,132,0.306299450379227,97,174,30,125,155,0,1,25,4,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2022,NA,NA,NA,127,1,127,NA,127,127,0,127,127,0,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2023,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2024,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2025,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+2026,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Lower Columbia River Steelhead DPS released above BON (Hatchery)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:54:50 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

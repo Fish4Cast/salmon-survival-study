@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,ocean4Count,ocean5Count,juvLoc,adultLoc,reachName,srrtName
+2002,0.854092526690391,0.3729123068547,1.33527274652608,157,1405,141,0.245500112161067,96,279,12,127,208,3,4,5,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2003,0.983313468414779,0.649468155155582,1.31715878167398,158,3356,166,0.170329241458774,71,286,33,121,193,7,14,8,4,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2004,NA,NA,NA,160,574,170,NA,89,246,3,126,196,0,1,1,1,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2005,NA,NA,NA,151,727,140,NA,114,250,3,129,190,0,2,1,0,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2006,2.04867317475595,1.72310587343778,2.37424047607411,167,7273,169,0.166105765978655,89,354,149,123,193,19,52,50,28,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2007,1.18740320082602,0.705015168220688,1.66979123343135,151,1937,163,0.246116343165985,47,222,23,121,189,4,10,7,2,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2008,7.47685185185185,7.02401875725669,7.92968494644701,162,12960,174,0.231037293160797,73,353,969,122,201,438,266,219,45,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2009,1.97769237979192,1.7134904137537,2.24189434583014,153,10669,157,0.134796921448073,55,353,211,116,193,58,77,62,13,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2010,4.21306394214212,3.91475983510416,4.51136804918007,146,17422,135,0.152195972978548,49,356,734,121,188,183,243,234,69,5,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2011,3.60185484740645,3.22258930814766,3.98112038666524,155,9273,160,0.193502826152444,42,302,334,116,214,58,78,124,68,6,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2012,2.78862242052426,2.44779515471561,3.12944968633291,163,8965,173,0.173891462147272,45,264,250,118,195,48,76,82,42,2,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2013,4.61401952085182,3.90686312470487,5.32117591699877,136,3381,126,0.36079407966681,77,269,156,110,181,41,38,63,11,3,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2014,1.19180633147114,0.781334602710353,1.60227806023192,152,2685,164,0.209424351408563,53,329,32,112,197,9,8,13,2,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2015,3.23809523809524,2.56093970587622,3.91525077031425,131,2625,122,0.345487516438272,26,206,85,114,172,24,33,26,2,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2016,1.92106182326231,1.41825177770142,2.42387186882321,130,2863,116,0.256535737531069,104,208,55,106,174,17,14,19,4,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2017,0.521660240417328,0.309020636424022,0.734299844410635,154,4409,161,0.108489593874136,99,214,23,108,184,6,4,7,4,2,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2018,1.36731937879811,1.07159035533962,1.66304840225659,154,5924,158,0.150882154825758,53,208,81,108,179,10,10,31,27,2,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2019,1.49612610205717,1.10720911465903,1.88504308945532,159,3743,165,0.198427034386809,87,251,56,100,184,1,5,18,29,3,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2020,3.912915563401,3.26104220039427,4.56478892640773,159,3399,160,0.332588450513636,59,341,133,114,194,12,12,59,44,5,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2021,3.12066574202497,2.48606928528521,3.75526219876472,158,2884,165,0.323773702418244,50,263,90,114,184,13,8,23,39,7,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2022,1.53846153846154,1.00952808681791,2.06739499010516,163,2080,165,0.269864005940624,97,228,32,121,196,5,4,12,10,1,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2023,2.85943345804383,2.32542947907957,3.39343743700809,154,3742,155,0.272451009675642,53,209,107,122,176,12,12,45,38,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2024,0.806451612903226,0.445291900217156,1.1676113255893,157,2356,161,0.184265159533709,80,200,19,109,177,0,2,17,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2025,NA,NA,NA,156,925,156,NA,55,354,2,148,169,0,2,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+2026,NA,NA,NA,153,290,153,NA,84,200,0,142,174,0,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Snake River Fall Chinook ESU (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Snake River Fall Chinook ESU (All)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 17:01:37 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

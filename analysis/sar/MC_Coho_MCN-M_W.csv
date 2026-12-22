@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,juvLoc,adultLoc,reachName,srrtName
+2002,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2003,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2004,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2005,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2006,NA,NA,NA,123,1,123,NA,123,123,0,123,123,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2007,NA,NA,NA,145,1,145,NA,145,145,0,145,145,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2008,NA,NA,NA,147,8,147,NA,135,158,0,135,158,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2009,NA,NA,NA,168,6,165,NA,147,198,0,147,198,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2010,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2011,NA,NA,NA,151,31,151,NA,125,176,0,126,166,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2012,NA,NA,NA,152,43,150,NA,135,190,0,137,174,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2013,NA,NA,NA,146,31,142,NA,132,166,4,133,164,0,4,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2014,NA,NA,NA,153,14,152.5,NA,139,174,0,139,174,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2015,NA,NA,NA,153,1,153,NA,153,153,0,153,153,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2016,NA,NA,NA,140,111,137,NA,117,186,1,119,166,0,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2017,NA,NA,NA,140,16,144,NA,112,163,1,112,163,0,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2018,NA,NA,NA,145,10,137.5,NA,119,207,0,119,207,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2019,NA,NA,NA,145,3,146,NA,139,150,0,139,150,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2020,NA,NA,NA,151,7,148,NA,144,163,0,144,163,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2021,NA,NA,NA,166,1,166,NA,166,166,0,166,166,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2022,NA,NA,NA,161,28,162,NA,124,181,1,142,174,0,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2023,NA,NA,NA,162,16,163,NA,135,196,0,135,196,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2024,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2025,NA,NA,NA,348,1,348,NA,348,348,0,348,348,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+2026,NA,NA,NA,136,3,139,NA,130,140,0,130,140,0,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival McNary (Juvenile) to McNary (Adult)
+PIT-Tagged Middle Columbia Coho Restoration Program (Wild)
+In-River Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:55:51 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

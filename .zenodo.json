@@ -1,0 +1,10 @@
+{
+  "title": "Forecasting Salmon and Steelhead Survival and How Better Management Can Change Outcomes: paper, data, code and forecast app",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "Independent study of wild Snake River spring/summer Chinook and steelhead smolt-to-adult survival (1994-2023). Model A forecasts survival from ocean and river conditions; Model B adds the best barging and spill choice for each spring using the Comparative Survival Study life-stage split. Includes the paper (draft for peer review), the data tables in Appendix C, the analysis scripts, the daily data pipeline and the live forecast app (https://salmon.rifflecompass.com). Not yet peer reviewed.",
+  "creators": [{"name": "Stein, Adam", "affiliation": "Fish4Cast (Caddis Holding Company, LLC)"}],
+  "keywords": ["salmon", "steelhead", "Snake River", "Columbia River", "smolt-to-adult return", "juvenile transportation", "spill", "forecasting"],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}

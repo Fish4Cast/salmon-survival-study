@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,ocean4Count,ocean5Count,juvLoc,adultLoc,reachName,srrtName
+2002,0.830397584297937,0.667500302598357,0.993294865997516,172,11922,181,0.0831108580099897,96,234,99,137,199,0,5,30,44,20,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2003,1.42662701013258,1.26160073219052,1.59165328807464,159,19837,155,0.0841970805826834,120,249,283,133,198,27,23,90,127,15,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2004,0.74222668004012,0.573742535544333,0.910710824535907,151,9970,151,0.0859612982121362,124,211,74,135,168,3,2,31,30,7,1,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2005,0.836667879228811,0.496164986850161,1.17717077160746,144,2749,143,0.173725965499311,122,204,23,133,170,0,3,4,14,2,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2006,1.57575757575758,0.72594170147998,2.42557345003517,173,825,173,0.433579527692651,132,221,13,154,193,0,1,5,5,2,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2007,NA,NA,NA,176,1026,174.5,NA,127,225,5,155,207,0,1,3,1,0,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2008,3.16789862724393,2.37910861983751,3.95668863465035,177,1894,182,0.402443881329806,113,227,60,130,197,14,5,16,20,5,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2009,2.21418888386805,1.60111810204273,2.82725966569337,152,2213,146,0.312791215217,110,248,49,117,193,4,7,12,23,3,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2010,5.62725090036014,5.23600930409873,6.01849249662156,149,13328,150,0.199613059317047,122,220,750,132,183,299,107,188,152,4,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2011,4.22264875239923,3.45036642369902,4.99493108109945,148,2605,137,0.394021596275619,120,210,110,129,190,44,7,32,23,4,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2012,3.05104077559167,2.48181603231708,3.62026551886627,172,3507,183,0.290420787384998,112,254,107,119,199,10,8,30,52,7,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2013,3.28899637243047,2.74538572209297,3.83260702276797,159,4135,165,0.277352372621173,97,215,136,105,193,15,16,68,32,5,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2014,1.13840623127621,0.84455351363373,1.4322589489187,164,5007,170,0.149924855940042,119,220,57,131,195,8,1,17,29,2,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2015,1.88950503183405,1.50706095081766,2.27194911285045,148,4869,141,0.195124531130814,122,221,92,132,192,30,11,24,26,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2016,3.2078313253012,2.78399526507764,3.63166738552477,144,6640,133,0.216242887869166,113,203,213,122,188,49,7,76,79,2,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2017,1.76332828213253,1.46055253825817,2.06610402600688,161,7259,171,0.154477420344056,117,340,128,125,188,10,4,36,77,1,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2018,3.31200602182913,2.83085974433535,3.79315229932291,156,5314,154.5,0.245482794639686,119,207,176,126,194,20,8,67,77,4,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2019,3.45591493132477,3.02083002044304,3.89099984220649,156,6771,154,0.221982097388636,120,226,234,128,187,51,22,69,86,6,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2020,6.64495114006515,6.13627536261538,7.15362691751491,147,9210,144,0.259528457882534,119,246,612,129,184,345,15,100,136,14,2,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2021,2.51425609123898,2.16492658308186,2.86358559939611,150,7716,145,0.178229340896492,118,354,194,125,184,52,9,42,81,10,0,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2022,2.92670292670293,2.39502897705646,3.4583768763494,159,3861,153,0.271262219207382,47,241,113,131,198,37,2,29,43,2,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2023,2.70020770828525,2.2175755347218,3.1828398818487,145,4333,136,0.246240904879311,104,202,117,126,182,11,7,45,54,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2024,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2025,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+2026,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Bonneville,Bonneville,Bonneville (All) to Bonneville Adult,PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Bonneville (Juvenile) to Bonneville (Adult)
+PIT-Tagged Unlisted Upper Columbia Summer/Fall Chinnok ESU (beta) (Hatchery)
+All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:50:08 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

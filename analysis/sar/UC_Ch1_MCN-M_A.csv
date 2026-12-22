@@ -1,0 +1,36 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean0Count,ocean1Count,ocean2Count,ocean3Count,ocean4Count,juvLoc,adultLoc,reachName,srrtName
+2002,0.370284656329553,0.189181407551825,0.551387905107282,132,4321,132,0.0923996167233308,114,159,16,122,144,3,0,12,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2003,0.407013149655604,0.279531819296401,0.534494480014807,137,9582,135,0.0650414950812261,114,202,39,122,160,0,12,24,3,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2004,0.406173842404549,0.247277380489543,0.565070304319555,138,6155,138,0.0810696234260234,112,207,25,124,153,1,6,18,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2005,NA,NA,NA,134,987,131,NA,108,335,3,123,151,0,0,2,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2006,0.495321959273528,0.172514064016181,0.818129854530875,132,1817,130,0.164697905743544,108,332,9,119,145,0,1,7,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2007,0.570206699928724,0.342727844319955,0.797685555537494,139,4209,140,0.116060640616719,99,206,24,121,158,0,5,19,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2008,2.20793739519285,1.72645425544408,2.68942053494162,143,3578,142,0.245654663137127,108,316,79,127,166,0,8,43,27,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2009,1.36986301369863,0.98499004417851,1.75473598321875,143,3504,141,0.196363759959245,111,333,48,124,174,2,5,32,8,1,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2010,1.42355694227769,1.09932480685264,1.74778907770274,139,5128,138,0.165424558890331,109,326,73,122,158,2,23,44,4,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2011,0.758035172832019,0.462013777506199,1.05405656815784,137,3298,136,0.151031324145827,102,315,25,124,155,7,2,16,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2012,1.1014948859166,0.814589033962221,1.38840073787098,139,5084,139,0.146380536711418,105,245,56,123,154,2,18,34,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2013,1.13291523366377,0.837872217782919,1.42795824954461,136,4943,135,0.150532150959616,104,326,56,121,155,3,13,30,10,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2014,0.780780780780781,0.481832256168578,1.07972930539298,134,3330,134,0.152524757455205,93,314,26,120,149,2,3,20,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2015,0.40281973816717,0.175362525575529,0.630276950758812,135,2979,135,0.116049598261042,100,348,12,121,151,0,5,7,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2016,0.736249458640104,0.534927423509266,0.937571493770941,129,6927,129,0.102715324046346,103,334,51,117,141,2,12,35,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2017,0.546298825457525,0.307527695138886,0.785069955776165,134,3661,135,0.121822005264612,96,348,20,119,147,0,7,13,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2018,0.340367597004765,0.129764903950646,0.550970290058884,131,2938,131,0.10745035359904,101,202,10,120,143,1,0,8,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2019,0.834403080872914,0.382712733913717,1.28609342783211,136,1558,137,0.230454258652652,104,349,13,122,154,0,1,11,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2020,1.15025161754134,0.589879243440043,1.71062399164263,134,1391,134,0.28590427250066,102,193,16,122,146,1,2,11,2,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2021,0.890207715133531,0.311199862914196,1.46921556735287,134,1011,134,0.295412169499661,88,321,9,120,151,0,3,6,0,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2022,NA,NA,NA,142,339,141,NA,54,343,3,121,164,0,0,2,1,0,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2023,NA,NA,NA,137,613,135,NA,119,344,6,127,145,0,1,4,1,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2024,NA,NA,NA,131,494,130,NA,94,172,2,116,149,0,0,2,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2025,NA,NA,NA,131,527,128,NA,105,349,0,113,150,0,0,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+2026,NA,NA,NA,123,265,123,NA,93,218,0,109,138,0,NA,NA,NA,NA,McNary,McNary,McNary (In-river Only) to McNary Adult,PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival McNary (Juvenile) to McNary (Adult)
+PIT-Tagged Upper Columbia River Spring Chinook ESU (All)
+In-River Only; All Adult Detections Included
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 20 Dec 2026 16:48:58 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+
