@@ -1,0 +1,1669 @@
+{
+ "model_A": {
+  "Chinook": {
+   "app_full_fit": {
+    "n": 30,
+    "mean_log_error": 0.006,
+    "typical_factor": 1.49,
+    "median_abs_pct": 28.0,
+    "r_log": 0.66,
+    "within_1sd": 0.67,
+    "within_2sd": 0.97,
+    "side_of_median_hit": 0.67
+   },
+   "held_out": {
+    "n": 30,
+    "mean_log_error": 0.022,
+    "typical_factor": 1.58,
+    "median_abs_pct": 33.0,
+    "r_log": 0.52,
+    "within_1sd": 0.67,
+    "within_2sd": 0.93,
+    "side_of_median_hit": 0.63
+   },
+   "outside_2sd_held_out": [
+    {
+     "year": 1998,
+     "actual": 1.21,
+     "app": 0.287,
+     "held_out": 0.187,
+     "tier": "Tier 4 (winter)",
+     "factor": 6.45
+    },
+    {
+     "year": 2020,
+     "actual": 1.506,
+     "app": 0.588,
+     "held_out": 0.48,
+     "tier": "Tier 4 (winter)",
+     "factor": 3.14
+    }
+   ],
+   "years": [
+    {
+     "year": 1994,
+     "actual": 0.43,
+     "app": 0.504,
+     "held_out": 0.509,
+     "tier": "Tier 1 (April)"
+    },
+    {
+     "year": 1995,
+     "actual": 0.35,
+     "app": 0.732,
+     "held_out": 0.751,
+     "tier": "Tier 1 (April)"
+    },
+    {
+     "year": 1996,
+     "actual": 0.42,
+     "app": 0.458,
+     "held_out": 0.462,
+     "tier": "Tier 1 (April)"
+    },
+    {
+     "year": 1997,
+     "actual": 1.73,
+     "app": 0.546,
+     "held_out": 0.514,
+     "tier": "Tier 1 (April)"
+    },
+    {
+     "year": 1998,
+     "actual": 1.21,
+     "app": 0.287,
+     "held_out": 0.187,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 1999,
+     "actual": 2.39,
+     "app": 1.345,
+     "held_out": 1.257,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2000,
+     "actual": 1.71,
+     "app": 1.047,
+     "held_out": 1.011,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2001,
+     "actual": 1.27,
+     "app": 0.719,
+     "held_out": 0.65,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2002,
+     "actual": 0.92,
+     "app": 1.103,
+     "held_out": 1.119,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2003,
+     "actual": 0.34,
+     "app": 0.72,
+     "held_out": 0.751,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2004,
+     "actual": 0.52,
+     "app": 0.523,
+     "held_out": 0.524,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2005,
+     "actual": 0.22,
+     "app": 0.266,
+     "held_out": 0.279,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2006,
+     "actual": 0.69,
+     "app": 0.636,
+     "held_out": 0.634,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2007,
+     "actual": 0.98,
+     "app": 0.77,
+     "held_out": 0.761,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2008,
+     "actual": 2.75,
+     "app": 2.337,
+     "held_out": 2.049,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2009,
+     "actual": 1.45,
+     "app": 1.005,
+     "held_out": 0.981,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2010,
+     "actual": 0.74,
+     "app": 0.746,
+     "held_out": 0.747,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2011,
+     "actual": 0.33,
+     "app": 0.76,
+     "held_out": 0.813,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2012,
+     "actual": 1.1,
+     "app": 1.285,
+     "held_out": 1.308,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2013,
+     "actual": 1.2,
+     "app": 1.121,
+     "held_out": 1.115,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2014,
+     "actual": 0.52,
+     "app": 0.837,
+     "held_out": 0.857,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2015,
+     "actual": 0.23,
+     "app": 0.427,
+     "held_out": 0.473,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2016,
+     "actual": 0.34,
+     "app": 0.329,
+     "held_out": 0.327,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2017,
+     "actual": 0.17,
+     "app": 0.295,
+     "held_out": 0.332,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2018,
+     "actual": 0.44,
+     "app": 0.57,
+     "held_out": 0.582,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2019,
+     "actual": 0.52,
+     "app": 0.588,
+     "held_out": 0.591,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2020,
+     "actual": 1.506,
+     "app": 0.588,
+     "held_out": 0.48,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2021,
+     "actual": 0.595,
+     "app": 0.886,
+     "held_out": 0.919,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2022,
+     "actual": 0.645,
+     "app": 0.905,
+     "held_out": 0.932,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2023,
+     "actual": 0.693,
+     "app": 0.746,
+     "held_out": 0.751,
+     "tier": "Tier 4 (winter)"
+    }
+   ]
+  },
+  "Steelhead": {
+   "app_full_fit": {
+    "n": 27,
+    "mean_log_error": -0.031,
+    "typical_factor": 1.43,
+    "median_abs_pct": 18.0,
+    "r_log": 0.78,
+    "within_1sd": 0.7,
+    "within_2sd": 0.93,
+    "side_of_median_hit": 0.78
+   },
+   "held_out": {
+    "n": 27,
+    "mean_log_error": -0.029,
+    "typical_factor": 1.52,
+    "median_abs_pct": 21.0,
+    "r_log": 0.68,
+    "within_1sd": 0.63,
+    "within_2sd": 0.93,
+    "side_of_median_hit": 0.7
+   },
+   "outside_2sd_held_out": [
+    {
+     "year": 2015,
+     "actual": 0.1,
+     "app": 0.385,
+     "held_out": 0.577,
+     "tier": "Tier 4 (winter)",
+     "factor": 0.17
+    },
+    {
+     "year": 2019,
+     "actual": 0.271,
+     "app": 0.96,
+     "held_out": 1.023,
+     "tier": "Tier 4 (winter)",
+     "factor": 0.27
+    }
+   ],
+   "years": [
+    {
+     "year": 1997,
+     "actual": 1.16,
+     "app": 1.323,
+     "held_out": 1.345,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 1998,
+     "actual": 0.3,
+     "app": 0.346,
+     "held_out": 0.361,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 1999,
+     "actual": 2.84,
+     "app": 2.369,
+     "held_out": 2.332,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2000,
+     "actual": 2.66,
+     "app": 1.663,
+     "held_out": 1.491,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2001,
+     "actual": 2.47,
+     "app": 1.564,
+     "held_out": 1.328,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2002,
+     "actual": 2.14,
+     "app": 2.669,
+     "held_out": 2.732,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2003,
+     "actual": 1.57,
+     "app": 1.241,
+     "held_out": 1.222,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2004,
+     "actual": 0.85,
+     "app": 0.806,
+     "held_out": 0.803,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2005,
+     "actual": 0.8,
+     "app": 0.419,
+     "held_out": 0.353,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2006,
+     "actual": 1.14,
+     "app": 1.076,
+     "held_out": 1.073,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2007,
+     "actual": 2.57,
+     "app": 1.388,
+     "held_out": 1.319,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2008,
+     "actual": 3.21,
+     "app": 3.182,
+     "held_out": 3.173,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2009,
+     "actual": 2.45,
+     "app": 2.295,
+     "held_out": 2.282,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2010,
+     "actual": 1.73,
+     "app": 0.999,
+     "held_out": 0.94,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2011,
+     "actual": 1.27,
+     "app": 2.218,
+     "held_out": 2.337,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2012,
+     "actual": 2.54,
+     "app": 2.184,
+     "held_out": 2.16,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2013,
+     "actual": 1.99,
+     "app": 2.089,
+     "held_out": 2.096,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2014,
+     "actual": 1.34,
+     "app": 1.595,
+     "held_out": 1.611,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2015,
+     "actual": 0.1,
+     "app": 0.385,
+     "held_out": 0.577,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2016,
+     "actual": 0.78,
+     "app": 0.374,
+     "held_out": 0.318,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2017,
+     "actual": 0.74,
+     "app": 0.677,
+     "held_out": 0.671,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2018,
+     "actual": 1.38,
+     "app": 1.216,
+     "held_out": 1.207,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2019,
+     "actual": 0.271,
+     "app": 0.96,
+     "held_out": 1.023,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2020,
+     "actual": 1.523,
+     "app": 1.85,
+     "held_out": 1.871,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2021,
+     "actual": 0.712,
+     "app": 1.639,
+     "held_out": 1.709,
+     "tier": "Tier 1 (April)"
+    },
+    {
+     "year": 2022,
+     "actual": 2.377,
+     "app": 2.897,
+     "held_out": 3.001,
+     "tier": "Tier 4 (winter)"
+    },
+    {
+     "year": 2023,
+     "actual": 1.329,
+     "app": 1.579,
+     "held_out": 1.617,
+     "tier": "Tier 4 (winter)"
+    }
+   ]
+  }
+ },
+ "model_B": {
+  "Chinook": {
+   "S": {
+    "label": "system survival under actual operations",
+    "app_full_fit": {
+     "n": 25,
+     "mean_log_error": -0.02,
+     "typical_factor": 1.31,
+     "median_abs_pct": 22.0,
+     "r_log": 0.31
+    },
+    "held_out": {
+     "n": 25,
+     "mean_log_error": -0.019,
+     "typical_factor": 1.35,
+     "median_abs_pct": 24.0,
+     "r_log": 0.1
+    }
+   },
+   "SR": {
+    "label": "in-river survival",
+    "app_full_fit": {
+     "n": 25,
+     "mean_log_error": -0.018,
+     "typical_factor": 1.17,
+     "median_abs_pct": 14.0,
+     "r_log": 0.75
+    }
+   },
+   "D": {
+    "label": "barging after-effect D",
+    "app_full_fit": {
+     "n": 25,
+     "mean_log_error": -0.0,
+     "typical_factor": 1.42,
+     "median_abs_pct": 24.0,
+     "r_log": 0.47
+    }
+   },
+   "TIR": {
+    "label": "barged vs in-river survival ratio",
+    "app_full_fit": {
+     "n": 25,
+     "mean_log_error": -0.026,
+     "typical_factor": 1.47,
+     "median_abs_pct": 33.0,
+     "r_log": 0.63
+    },
+    "held_out": {
+     "n": 25,
+     "mean_log_error": -0.01,
+     "typical_factor": 1.52,
+     "median_abs_pct": 35.0,
+     "r_log": 0.51
+    }
+   },
+   "mode_call": {
+    "years": 25,
+    "held_out_agree": 15,
+    "barged_better_actual": 16,
+    "misses": [
+     {
+      "year": 1995,
+      "TIR_actual": 0.95,
+      "TIR_held": 1.63,
+      "flow": 103,
+      "temp": 11.873
+     },
+     {
+      "year": 1996,
+      "TIR_actual": 1.92,
+      "TIR_held": 0.71,
+      "flow": 136,
+      "temp": 10.311
+     },
+     {
+      "year": 1998,
+      "TIR_actual": 0.87,
+      "TIR_held": 1.22,
+      "flow": 121,
+      "temp": 12.354
+     },
+     {
+      "year": 1999,
+      "TIR_actual": 1.14,
+      "TIR_held": 0.96,
+      "flow": 117,
+      "temp": 10.989
+     },
+     {
+      "year": 2000,
+      "TIR_actual": 0.6,
+      "TIR_held": 1.6,
+      "flow": 86,
+      "temp": 12.202
+     },
+     {
+      "year": 2002,
+      "TIR_actual": 0.65,
+      "TIR_held": 1.25,
+      "flow": 85,
+      "temp": 10.512
+     },
+     {
+      "year": 2008,
+      "TIR_actual": 1.19,
+      "TIR_held": 0.91,
+      "flow": 107,
+      "temp": 9.843
+     },
+     {
+      "year": 2012,
+      "TIR_actual": 0.72,
+      "TIR_held": 1.1,
+      "flow": 111,
+      "temp": 10.965
+     },
+     {
+      "year": 2017,
+      "TIR_actual": 1.17,
+      "TIR_held": 0.8,
+      "flow": 142,
+      "temp": 11.826
+     },
+     {
+      "year": 2018,
+      "TIR_actual": 0.7,
+      "TIR_held": 1.08,
+      "flow": 120,
+      "temp": 11.865
+     }
+    ]
+   },
+   "observed_TIR_by_app_call": {
+    "app says barge": {
+     "years": 15,
+     "geomean_TIR_actual": 1.52,
+     "share_barged_better": 0.73
+    },
+    "app says in-river": {
+     "years": 10,
+     "geomean_TIR_actual": 0.96,
+     "share_barged_better": 0.5
+    }
+   },
+   "observed_TIR_by_conditions": {
+    "low flow (<75 kcfs) or hot (>12.5C)": {
+     "years": 7,
+     "geomean": 2.49
+    },
+    "high flow (>105) and cool (<12C)": {
+     "years": 10,
+     "geomean": 0.96
+    }
+   },
+   "TIR_misses_over_2x_held_out": [
+    {
+     "year": 1996,
+     "TIR_actual": 1.92,
+     "TIR_held": 0.71,
+     "D_actual": 0.92,
+     "D_app": 0.505
+    },
+    {
+     "year": 2000,
+     "TIR_actual": 0.6,
+     "TIR_held": 1.6,
+     "D_actual": 0.32,
+     "D_app": 0.772
+    },
+    {
+     "year": 2001,
+     "TIR_actual": 8.96,
+     "TIR_held": 2.29,
+     "D_actual": 2.16,
+     "D_app": 1.036
+    },
+    {
+     "year": 2015,
+     "TIR_actual": 4.28,
+     "TIR_held": 1.89,
+     "D_actual": 2.11,
+     "D_app": 1.002
+    }
+   ],
+   "years": [
+    {
+     "year": 1994,
+     "pT": 0.86,
+     "spill": 17.431,
+     "flow": 65.225,
+     "temp": 13.772,
+     "S_actual": 0.33,
+     "S_app": 0.826,
+     "S_held": 0.918,
+     "SR_actual": 0.2,
+     "SR_app": 0.338,
+     "D_actual": 0.36,
+     "D_app": 0.924,
+     "TIR_actual": 1.62,
+     "TIR_app": 2.68,
+     "TIR_held": 2.52,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 1995,
+     "pT": 0.81,
+     "spill": 10.479,
+     "flow": 102.591,
+     "temp": 11.873,
+     "S_actual": 0.41,
+     "S_app": 0.613,
+     "S_held": 0.624,
+     "SR_actual": 0.41,
+     "SR_app": 0.413,
+     "D_actual": 0.42,
+     "D_app": 0.673,
+     "TIR_actual": 0.95,
+     "TIR_app": 1.6,
+     "TIR_held": 1.63,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 1996,
+     "pT": 0.71,
+     "spill": 33.96,
+     "flow": 136.434,
+     "temp": 10.311,
+     "S_actual": 0.77,
+     "S_app": 0.534,
+     "S_held": 0.518,
+     "SR_actual": 0.44,
+     "SR_app": 0.629,
+     "D_actual": 0.92,
+     "D_app": 0.505,
+     "TIR_actual": 1.92,
+     "TIR_app": 0.79,
+     "TIR_held": 0.71,
+     "app_best_mode": "inriver"
+    },
+    {
+     "year": 1997,
+     "pT": 0.57,
+     "spill": 35.33,
+     "flow": 167.444,
+     "temp": 10.729,
+     "S_actual": 0.44,
+     "S_app": 0.48,
+     "S_held": 0.482,
+     "SR_actual": 0.51,
+     "SR_app": 0.612,
+     "D_actual": 0.4,
+     "D_app": 0.389,
+     "TIR_actual": 0.74,
+     "TIR_app": 0.62,
+     "TIR_held": 0.61,
+     "app_best_mode": "inriver"
+    },
+    {
+     "year": 1998,
+     "pT": 0.82,
+     "spill": 28.028,
+     "flow": 121.102,
+     "temp": 12.354,
+     "S_actual": 0.55,
+     "S_app": 0.548,
+     "S_held": 0.547,
+     "SR_actual": 0.61,
+     "SR_app": 0.475,
+     "D_actual": 0.55,
+     "D_app": 0.576,
+     "TIR_actual": 0.87,
+     "TIR_app": 1.19,
+     "TIR_held": 1.22,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 1999,
+     "pT": 0.86,
+     "spill": 36.45,
+     "flow": 116.901,
+     "temp": 10.989,
+     "S_actual": 0.69,
+     "S_app": 0.587,
+     "S_held": 0.582,
+     "SR_actual": 0.59,
+     "SR_app": 0.602,
+     "D_actual": 0.72,
+     "D_app": 0.596,
+     "TIR_actual": 1.14,
+     "TIR_app": 0.97,
+     "TIR_held": 0.96,
+     "app_best_mode": "inriver"
+    },
+    {
+     "year": 2000,
+     "pT": 0.71,
+     "spill": 29.787,
+     "flow": 86.431,
+     "temp": 12.202,
+     "S_actual": 0.36,
+     "S_app": 0.681,
+     "S_held": 0.706,
+     "SR_actual": 0.48,
+     "SR_app": 0.494,
+     "D_actual": 0.32,
+     "D_app": 0.772,
+     "TIR_actual": 0.6,
+     "TIR_app": 1.53,
+     "TIR_held": 1.6,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2001,
+     "pT": 0.99,
+     "spill": 0.0,
+     "flow": 51.725,
+     "temp": 12.503,
+     "S_actual": 2.1,
+     "S_app": 1.009,
+     "S_held": 0.887,
+     "SR_actual": 0.23,
+     "SR_app": 0.326,
+     "D_actual": 2.16,
+     "D_app": 1.036,
+     "TIR_actual": 8.96,
+     "TIR_app": 3.12,
+     "TIR_held": 2.29,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2002,
+     "pT": 0.71,
+     "spill": 36.505,
+     "flow": 85.24,
+     "temp": 10.512,
+     "S_actual": 0.48,
+     "S_app": 0.725,
+     "S_held": 0.743,
+     "SR_actual": 0.61,
+     "SR_app": 0.63,
+     "D_actual": 0.44,
+     "D_app": 0.78,
+     "TIR_actual": 0.65,
+     "TIR_app": 1.21,
+     "TIR_held": 1.25,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2003,
+     "pT": 0.69,
+     "spill": 29.78,
+     "flow": 95.163,
+     "temp": 11.137,
+     "S_actual": 0.65,
+     "S_app": 0.658,
+     "S_held": 0.659,
+     "SR_actual": 0.6,
+     "SR_app": 0.559,
+     "D_actual": 0.68,
+     "D_app": 0.717,
+     "TIR_actual": 1.05,
+     "TIR_app": 1.26,
+     "TIR_held": 1.26,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2004,
+     "pT": 0.93,
+     "spill": 20.266,
+     "flow": 75.412,
+     "temp": 11.984,
+     "S_actual": 0.44,
+     "S_app": 0.805,
+     "S_held": 0.842,
+     "SR_actual": 0.4,
+     "SR_app": 0.457,
+     "D_actual": 0.45,
+     "D_app": 0.848,
+     "TIR_actual": 1.09,
+     "TIR_app": 1.82,
+     "TIR_held": 1.89,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2005,
+     "pT": 0.93,
+     "spill": 7.084,
+     "flow": 72.947,
+     "temp": 11.999,
+     "S_actual": 1.01,
+     "S_app": 0.816,
+     "S_held": 0.801,
+     "SR_actual": 0.48,
+     "SR_app": 0.388,
+     "D_actual": 1.07,
+     "D_app": 0.866,
+     "TIR_actual": 2.14,
+     "TIR_app": 2.18,
+     "TIR_held": 2.31,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2006,
+     "pT": 0.66,
+     "spill": 37.311,
+     "flow": 130.137,
+     "temp": 11.831,
+     "S_actual": 0.52,
+     "S_app": 0.534,
+     "S_held": 0.535,
+     "SR_actual": 0.59,
+     "SR_app": 0.556,
+     "D_actual": 0.49,
+     "D_app": 0.533,
+     "TIR_actual": 0.79,
+     "TIR_app": 0.94,
+     "TIR_held": 0.95,
+     "app_best_mode": "inriver"
+    },
+    {
+     "year": 2007,
+     "pT": 0.21,
+     "spill": 31.891,
+     "flow": 66.188,
+     "temp": 11.898,
+     "S_actual": 0.72,
+     "S_app": 0.602,
+     "S_held": 0.596,
+     "SR_actual": 0.67,
+     "SR_app": 0.524,
+     "D_actual": 0.91,
+     "D_app": 0.917,
+     "TIR_actual": 1.28,
+     "TIR_app": 1.71,
+     "TIR_held": 1.75,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2008,
+     "pT": 0.46,
+     "spill": 39.163,
+     "flow": 106.576,
+     "temp": 9.843,
+     "S_actual": 0.64,
+     "S_app": 0.661,
+     "S_held": 0.67,
+     "SR_actual": 0.58,
+     "SR_app": 0.68,
+     "D_actual": 0.73,
+     "D_app": 0.651,
+     "TIR_actual": 1.19,
+     "TIR_app": 0.94,
+     "TIR_held": 0.91,
+     "app_best_mode": "inriver"
+    },
+    {
+     "year": 2009,
+     "pT": 0.42,
+     "spill": 26.147,
+     "flow": 117.831,
+     "temp": 10.77,
+     "S_actual": 0.68,
+     "S_app": 0.57,
+     "S_held": 0.562,
+     "SR_actual": 0.64,
+     "SR_app": 0.562,
+     "D_actual": 0.74,
+     "D_app": 0.592,
+     "TIR_actual": 1.11,
+     "TIR_app": 1.03,
+     "TIR_held": 1.03,
+     "app_best_mode": "inriver"
+    },
+    {
+     "year": 2010,
+     "pT": 0.4,
+     "spill": 36.831,
+     "flow": 84.809,
+     "temp": 11.117,
+     "S_actual": 0.69,
+     "S_app": 0.665,
+     "S_held": 0.663,
+     "SR_actual": 0.62,
+     "SR_app": 0.597,
+     "D_actual": 0.81,
+     "D_app": 0.783,
+     "TIR_actual": 1.22,
+     "TIR_app": 1.29,
+     "TIR_held": 1.29,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2011,
+     "pT": 0.35,
+     "spill": 33.126,
+     "flow": 139.241,
+     "temp": 10.569,
+     "S_actual": 0.6,
+     "S_app": 0.566,
+     "S_held": 0.562,
+     "SR_actual": 0.67,
+     "SR_app": 0.61,
+     "D_actual": 0.49,
+     "D_app": 0.493,
+     "TIR_actual": 0.69,
+     "TIR_app": 0.79,
+     "TIR_held": 0.8,
+     "app_best_mode": "inriver"
+    },
+    {
+     "year": 2012,
+     "pT": 0.21,
+     "spill": 30.483,
+     "flow": 110.557,
+     "temp": 10.965,
+     "S_actual": 0.65,
+     "S_app": 0.582,
+     "S_held": 0.578,
+     "SR_actual": 0.68,
+     "SR_app": 0.573,
+     "D_actual": 0.53,
+     "D_app": 0.629,
+     "TIR_actual": 0.72,
+     "TIR_app": 1.08,
+     "TIR_held": 1.1,
+     "app_best_mode": "inriver"
+    },
+    {
+     "year": 2013,
+     "pT": 0.35,
+     "spill": 31.702,
+     "flow": 70.13,
+     "temp": 11.26,
+     "S_actual": 0.75,
+     "S_app": 0.669,
+     "S_held": 0.664,
+     "SR_actual": 0.63,
+     "SR_app": 0.562,
+     "D_actual": 0.99,
+     "D_app": 0.887,
+     "TIR_actual": 1.43,
+     "TIR_app": 1.55,
+     "TIR_held": 1.54,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2014,
+     "pT": 0.34,
+     "spill": 28.276,
+     "flow": 96.849,
+     "temp": 10.948,
+     "S_actual": 0.88,
+     "S_app": 0.607,
+     "S_held": 0.597,
+     "SR_actual": 0.64,
+     "SR_app": 0.563,
+     "D_actual": 1.38,
+     "D_app": 0.707,
+     "TIR_actual": 2.05,
+     "TIR_app": 1.23,
+     "TIR_held": 1.21,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2015,
+     "pT": 0.16,
+     "spill": 37.345,
+     "flow": 55.751,
+     "temp": 13.315,
+     "S_actual": 0.72,
+     "S_app": 0.548,
+     "S_held": 0.53,
+     "SR_actual": 0.47,
+     "SR_app": 0.466,
+     "D_actual": 2.11,
+     "D_app": 1.002,
+     "TIR_actual": 4.28,
+     "TIR_app": 2.11,
+     "TIR_held": 1.89,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2016,
+     "pT": 0.25,
+     "spill": 25.692,
+     "flow": 87.885,
+     "temp": 12.769,
+     "S_actual": 0.75,
+     "S_app": 0.515,
+     "S_held": 0.5,
+     "SR_actual": 0.55,
+     "SR_app": 0.438,
+     "D_actual": 1.41,
+     "D_app": 0.763,
+     "TIR_actual": 2.43,
+     "TIR_app": 1.71,
+     "TIR_held": 1.71,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2017,
+     "pT": 0.11,
+     "spill": 39.499,
+     "flow": 141.574,
+     "temp": 11.826,
+     "S_actual": 0.42,
+     "S_app": 0.558,
+     "S_held": 0.575,
+     "SR_actual": 0.41,
+     "SR_app": 0.568,
+     "D_actual": 0.52,
+     "D_app": 0.484,
+     "TIR_actual": 1.17,
+     "TIR_app": 0.83,
+     "TIR_held": 0.8,
+     "app_best_mode": "inriver"
+    },
+    {
+     "year": 2018,
+     "pT": 0.47,
+     "spill": 34.819,
+     "flow": 120.245,
+     "temp": 11.865,
+     "S_actual": 0.43,
+     "S_app": 0.554,
+     "S_held": 0.564,
+     "SR_actual": 0.5,
+     "SR_app": 0.541,
+     "D_actual": 0.36,
+     "D_app": 0.58,
+     "TIR_actual": 0.7,
+     "TIR_app": 1.05,
+     "TIR_held": 1.08,
+     "app_best_mode": "inriver"
+    }
+   ]
+  },
+  "Steelhead": {
+   "S": {
+    "label": "system survival under actual operations",
+    "app_full_fit": {
+     "n": 22,
+     "mean_log_error": 0.053,
+     "typical_factor": 1.44,
+     "median_abs_pct": 26.0,
+     "r_log": 0.34
+    },
+    "held_out": {
+     "n": 22,
+     "mean_log_error": 0.053,
+     "typical_factor": 1.47,
+     "median_abs_pct": 30.0,
+     "r_log": 0.17
+    }
+   },
+   "SR": {
+    "label": "in-river survival",
+    "app_full_fit": {
+     "n": 22,
+     "mean_log_error": -0.02,
+     "typical_factor": 1.26,
+     "median_abs_pct": 20.0,
+     "r_log": 0.89
+    }
+   },
+   "D": {
+    "label": "barging after-effect D",
+    "app_full_fit": {
+     "n": 22,
+     "mean_log_error": -0.0,
+     "typical_factor": 1.61,
+     "median_abs_pct": 34.0,
+     "r_log": 0.0
+    }
+   },
+   "TIR": {
+    "label": "barged vs in-river survival ratio",
+    "app_full_fit": {
+     "n": 22,
+     "mean_log_error": -0.024,
+     "typical_factor": 1.78,
+     "median_abs_pct": 41.0,
+     "r_log": 0.66
+    },
+    "held_out": {
+     "n": 22,
+     "mean_log_error": -0.001,
+     "typical_factor": 1.91,
+     "median_abs_pct": 43.0,
+     "r_log": 0.48
+    }
+   },
+   "mode_call": {
+    "years": 22,
+    "held_out_agree": 19,
+    "barged_better_actual": 19,
+    "misses": [
+     {
+      "year": 1998,
+      "TIR_actual": 0.2,
+      "TIR_held": 2.45,
+      "flow": 121,
+      "temp": 12.354
+     },
+     {
+      "year": 2006,
+      "TIR_actual": 0.97,
+      "TIR_held": 1.6,
+      "flow": 130,
+      "temp": 11.831
+     },
+     {
+      "year": 2012,
+      "TIR_actual": 0.91,
+      "TIR_held": 1.92,
+      "flow": 111,
+      "temp": 10.965
+     }
+    ]
+   },
+   "observed_TIR_by_app_call": {
+    "app says barge": {
+     "years": 22,
+     "geomean_TIR_actual": 2.14,
+     "share_barged_better": 0.86
+    }
+   },
+   "observed_TIR_by_conditions": {
+    "low flow (<75 kcfs) or hot (>12.5C)": {
+     "years": 6,
+     "geomean": 3.55
+    },
+    "high flow (>105) and cool (<12C)": {
+     "years": 9,
+     "geomean": 1.49
+    }
+   },
+   "TIR_misses_over_2x_held_out": [
+    {
+     "year": 1998,
+     "TIR_actual": 0.2,
+     "TIR_held": 2.45,
+     "D_actual": 0.11,
+     "D_app": 0.969
+    },
+    {
+     "year": 2001,
+     "TIR_actual": 37.0,
+     "TIR_held": 5.47,
+     "D_actual": 1.46,
+     "D_app": 0.969
+    },
+    {
+     "year": 2002,
+     "TIR_actual": 4.25,
+     "TIR_held": 1.6,
+     "D_actual": 2.24,
+     "D_app": 0.969
+    },
+    {
+     "year": 2003,
+     "TIR_actual": 4.41,
+     "TIR_held": 1.95,
+     "D_actual": 1.75,
+     "D_app": 0.969
+    },
+    {
+     "year": 2004,
+     "TIR_actual": 14.3,
+     "TIR_held": 3.13,
+     "D_actual": 2.69,
+     "D_app": 0.969
+    },
+    {
+     "year": 2012,
+     "TIR_actual": 0.91,
+     "TIR_held": 1.92,
+     "D_actual": 0.64,
+     "D_app": 0.969
+    }
+   ],
+   "years": [
+    {
+     "year": 1997,
+     "pT": 0.72,
+     "spill": 35.33,
+     "flow": 167.444,
+     "temp": 10.729,
+     "S_actual": 0.98,
+     "S_app": 0.88,
+     "S_held": 0.892,
+     "SR_actual": 0.52,
+     "SR_app": 0.7,
+     "D_actual": 1.18,
+     "D_app": 0.969,
+     "TIR_actual": 2.2,
+     "TIR_app": 1.36,
+     "TIR_held": 1.23,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 1998,
+     "pT": 0.89,
+     "spill": 28.028,
+     "flow": 121.102,
+     "temp": 12.354,
+     "S_actual": 0.15,
+     "S_app": 0.894,
+     "S_held": 0.984,
+     "SR_actual": 0.54,
+     "SR_app": 0.449,
+     "D_actual": 0.11,
+     "D_app": 0.969,
+     "TIR_actual": 0.2,
+     "TIR_app": 2.11,
+     "TIR_held": 2.45,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 1999,
+     "pT": 0.87,
+     "spill": 36.45,
+     "flow": 116.901,
+     "temp": 10.989,
+     "S_actual": 0.97,
+     "S_app": 0.905,
+     "S_held": 0.903,
+     "SR_actual": 0.45,
+     "SR_app": 0.607,
+     "D_actual": 1.07,
+     "D_app": 0.969,
+     "TIR_actual": 2.28,
+     "TIR_app": 1.56,
+     "TIR_held": 1.52,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2000,
+     "pT": 0.85,
+     "spill": 29.787,
+     "flow": 86.431,
+     "temp": 12.202,
+     "S_actual": 0.46,
+     "S_app": 0.868,
+     "S_held": 0.895,
+     "SR_actual": 0.3,
+     "SR_app": 0.406,
+     "D_actual": 0.5,
+     "D_app": 0.969,
+     "TIR_actual": 1.45,
+     "TIR_app": 2.34,
+     "TIR_held": 2.35,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2001,
+     "pT": 0.99,
+     "spill": 0.0,
+     "flow": 51.725,
+     "temp": 12.503,
+     "S_actual": 1.42,
+     "S_app": 0.941,
+     "S_held": 0.923,
+     "SR_actual": 0.04,
+     "SR_app": 0.087,
+     "D_actual": 1.46,
+     "D_app": 0.969,
+     "TIR_actual": 37.0,
+     "TIR_app": 10.93,
+     "TIR_held": 5.47,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2002,
+     "pT": 0.68,
+     "spill": 36.505,
+     "flow": 85.24,
+     "temp": 10.512,
+     "S_actual": 1.65,
+     "S_app": 0.825,
+     "S_held": 0.803,
+     "SR_actual": 0.52,
+     "SR_app": 0.561,
+     "D_actual": 2.24,
+     "D_app": 0.969,
+     "TIR_actual": 4.25,
+     "TIR_app": 1.69,
+     "TIR_held": 1.6,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2003,
+     "pT": 0.72,
+     "spill": 29.78,
+     "flow": 95.163,
+     "temp": 11.137,
+     "S_actual": 1.34,
+     "S_app": 0.814,
+     "S_held": 0.797,
+     "SR_actual": 0.37,
+     "SR_app": 0.466,
+     "D_actual": 1.75,
+     "D_app": 0.969,
+     "TIR_actual": 4.41,
+     "TIR_app": 2.04,
+     "TIR_held": 1.95,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2004,
+     "pT": 0.97,
+     "spill": 20.266,
+     "flow": 75.412,
+     "temp": 11.984,
+     "S_actual": 2.57,
+     "S_app": 0.929,
+     "S_held": 0.886,
+     "SR_actual": 0.18,
+     "SR_app": 0.277,
+     "D_actual": 2.69,
+     "D_app": 0.969,
+     "TIR_actual": 14.3,
+     "TIR_app": 3.43,
+     "TIR_held": 3.13,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2005,
+     "pT": 0.93,
+     "spill": 7.084,
+     "flow": 72.947,
+     "temp": 11.999,
+     "S_actual": 1.2,
+     "S_app": 0.894,
+     "S_held": 0.879,
+     "SR_actual": 0.27,
+     "SR_app": 0.154,
+     "D_actual": 1.3,
+     "D_app": 0.969,
+     "TIR_actual": 4.88,
+     "TIR_app": 6.17,
+     "TIR_held": 7.94,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2006,
+     "pT": 0.65,
+     "spill": 37.311,
+     "flow": 130.137,
+     "temp": 11.831,
+     "S_actual": 0.67,
+     "S_app": 0.832,
+     "S_held": 0.839,
+     "SR_actual": 0.67,
+     "SR_app": 0.614,
+     "D_actual": 0.68,
+     "D_app": 0.969,
+     "TIR_actual": 0.97,
+     "TIR_app": 1.55,
+     "TIR_held": 1.6,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2007,
+     "pT": 0.4,
+     "spill": 31.891,
+     "flow": 66.188,
+     "temp": 11.898,
+     "S_actual": 0.85,
+     "S_app": 0.622,
+     "S_held": 0.61,
+     "SR_actual": 0.45,
+     "SR_app": 0.403,
+     "D_actual": 1.47,
+     "D_app": 0.969,
+     "TIR_actual": 2.93,
+     "TIR_app": 2.35,
+     "TIR_held": 2.35,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2008,
+     "pT": 0.41,
+     "spill": 39.163,
+     "flow": 106.576,
+     "temp": 9.843,
+     "S_actual": 0.61,
+     "S_app": 0.78,
+     "S_held": 0.808,
+     "SR_actual": 0.56,
+     "SR_app": 0.663,
+     "D_actual": 0.69,
+     "D_app": 0.969,
+     "TIR_actual": 1.18,
+     "TIR_app": 1.43,
+     "TIR_held": 1.38,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2009,
+     "pT": 0.45,
+     "spill": 26.147,
+     "flow": 117.831,
+     "temp": 10.77,
+     "S_actual": 0.71,
+     "S_app": 0.691,
+     "S_held": 0.683,
+     "SR_actual": 0.61,
+     "SR_app": 0.479,
+     "D_actual": 0.84,
+     "D_app": 0.969,
+     "TIR_actual": 1.33,
+     "TIR_app": 1.98,
+     "TIR_held": 2.08,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2010,
+     "pT": 0.35,
+     "spill": 36.831,
+     "flow": 84.809,
+     "temp": 11.117,
+     "S_actual": 0.67,
+     "S_app": 0.683,
+     "S_held": 0.682,
+     "SR_actual": 0.57,
+     "SR_app": 0.54,
+     "D_actual": 0.88,
+     "D_app": 0.969,
+     "TIR_actual": 1.46,
+     "TIR_app": 1.76,
+     "TIR_held": 1.78,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2011,
+     "pT": 0.48,
+     "spill": 33.126,
+     "flow": 139.241,
+     "temp": 10.569,
+     "S_actual": 0.69,
+     "S_app": 0.781,
+     "S_held": 0.786,
+     "SR_actual": 0.62,
+     "SR_app": 0.625,
+     "D_actual": 0.78,
+     "D_app": 0.969,
+     "TIR_actual": 1.21,
+     "TIR_app": 1.52,
+     "TIR_held": 1.53,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2012,
+     "pT": 0.23,
+     "spill": 30.483,
+     "flow": 110.557,
+     "temp": 10.965,
+     "S_actual": 0.66,
+     "S_app": 0.615,
+     "S_held": 0.61,
+     "SR_actual": 0.67,
+     "SR_app": 0.515,
+     "D_actual": 0.64,
+     "D_app": 0.969,
+     "TIR_actual": 0.91,
+     "TIR_app": 1.84,
+     "TIR_held": 1.92,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2013,
+     "pT": 0.47,
+     "spill": 31.702,
+     "flow": 70.13,
+     "temp": 11.26,
+     "S_actual": 0.88,
+     "S_app": 0.676,
+     "S_held": 0.66,
+     "SR_actual": 0.55,
+     "SR_app": 0.434,
+     "D_actual": 1.27,
+     "D_app": 0.969,
+     "TIR_actual": 2.18,
+     "TIR_app": 2.19,
+     "TIR_held": 2.26,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2014,
+     "pT": 0.55,
+     "spill": 28.276,
+     "flow": 96.849,
+     "temp": 10.948,
+     "S_actual": 1.1,
+     "S_app": 0.727,
+     "S_held": 0.709,
+     "SR_actual": 0.65,
+     "SR_app": 0.456,
+     "D_actual": 1.49,
+     "D_app": 0.969,
+     "TIR_actual": 2.23,
+     "TIR_app": 2.08,
+     "TIR_held": 2.12,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2015,
+     "pT": 0.2,
+     "spill": 37.345,
+     "flow": 55.751,
+     "temp": 13.315,
+     "S_actual": 0.4,
+     "S_app": 0.51,
+     "S_held": 0.551,
+     "SR_actual": 0.35,
+     "SR_app": 0.4,
+     "D_actual": 0.63,
+     "D_app": 0.969,
+     "TIR_actual": 1.1,
+     "TIR_app": 2.37,
+     "TIR_held": 2.17,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2016,
+     "pT": 0.33,
+     "spill": 25.692,
+     "flow": 87.885,
+     "temp": 12.769,
+     "S_actual": 0.47,
+     "S_app": 0.538,
+     "S_held": 0.538,
+     "SR_actual": 0.39,
+     "SR_app": 0.336,
+     "D_actual": 0.65,
+     "D_app": 0.969,
+     "TIR_actual": 1.57,
+     "TIR_app": 2.83,
+     "TIR_held": 2.96,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2017,
+     "pT": 0.39,
+     "spill": 39.499,
+     "flow": 141.574,
+     "temp": 11.826,
+     "S_actual": 1.05,
+     "S_app": 0.775,
+     "S_held": 0.758,
+     "SR_actual": 0.71,
+     "SR_app": 0.664,
+     "D_actual": 1.63,
+     "D_app": 0.969,
+     "TIR_actual": 2.22,
+     "TIR_app": 1.43,
+     "TIR_held": 1.42,
+     "app_best_mode": "barge"
+    },
+    {
+     "year": 2018,
+     "pT": 0.64,
+     "spill": 34.819,
+     "flow": 120.245,
+     "temp": 11.865,
+     "S_actual": 0.89,
+     "S_app": 0.809,
+     "S_held": 0.805,
+     "SR_actual": 0.55,
+     "SR_app": 0.559,
+     "D_actual": 1.11,
+     "D_app": 0.969,
+     "TIR_actual": 1.96,
+     "TIR_app": 1.7,
+     "TIR_held": 1.68,
+     "app_best_mode": "barge"
+    }
+   ]
+  }
+ }
+}
