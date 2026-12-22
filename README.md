@@ -53,7 +53,7 @@ All public, no keys: Fish Passage Center Comparative Survival Study; Columbia Ba
 
 ## Licence and citation
 
-Code: MIT. Paper and derived data tables: CC BY 4.0. See `LICENSE` and `CITATION.cff`. A permanent DOI is assigned through Zenodo at each release.
+Code: MIT. Paper and derived data tables: CC BY 4.0. See `LICENSE` and `CITATION.cff`. Archived on Zenodo: v1.0-review, https://doi.org/10.5281/zenodo.25533999 (each later release gets its own DOI).
 
 AI assistance: data assembly, statistical analysis, charts and first drafts were done with Claude (Anthropic). The author directed the work, reviewed the results and is responsible for the content.
 
