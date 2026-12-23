@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22 14:15",
+ "generated_utc": "2026-12-23 14:18",
  "target_year": 2027,
  "years": {
   "2025": {
@@ -410,20 +410,20 @@
     }
    ],
    "copepods_south": {
-    "value": -0.2212,
+    "value": null,
     "sd": null,
-    "status": "final",
+    "status": "pending",
     "source": "NOAA CCIEA, Newport NH05 southern copepod biomass anomaly",
-    "as_of": "2025-09",
-    "note": "May\u2013Sep mean (5 months)"
+    "as_of": null,
+    "note": "posts after the May\u2013September season"
    },
    "jsoes": {
-    "value": 0.1854,
+    "value": null,
     "sd": null,
-    "status": "final",
+    "status": "pending",
     "source": "NOAA CCIEA, June juvenile salmon survey (JSOES), yearling Chinook",
-    "as_of": "2025",
-    "note": "log10(fish per km + 1)"
+    "as_of": null,
+    "note": "survey in June; posts later in the year"
    }
   },
   "2026": {
@@ -842,12 +842,12 @@
     "note": "posts after the May\u2013September season"
    },
    "jsoes": {
-    "value": 0.1534,
+    "value": null,
     "sd": null,
-    "status": "final",
+    "status": "pending",
     "source": "NOAA CCIEA, June juvenile salmon survey (JSOES), yearling Chinook",
-    "as_of": "2026",
-    "note": "log10(fish per km + 1)"
+    "as_of": null,
+    "note": "survey in June; posts later in the year"
    }
   },
   "2027": {
@@ -860,12 +860,12 @@
     "note": "first month (December) not yet posted"
    },
    "lwg_flow": {
-    "value": 84.9946,
+    "value": 86.8756,
     "sd": 25.02,
     "status": "projected",
     "source": "NOAA NWRFC water-supply forecast (ESP), Lower Granite",
-    "as_of": "2026-12-21",
-    "note": "from the Apr\u2013Sep forecast 18,218 kaf (50%), calibrated on 14 years of forecasts issued by 01-01 (\u00b125 kcfs)"
+    "as_of": "2026-12-22",
+    "note": "from the Apr\u2013Sep forecast 18,848 kaf (50%), calibrated on 14 years of forecasts issued by 01-01 (\u00b125 kcfs)"
    },
    "lwg_temp": {
     "value": 11.85,
@@ -904,15 +904,18 @@
  },
  "water_supply_forecast": {
   "2027": {
-   "issued": "2026-12-21",
-   "min": 11108.0,
-   "p90": 13063.8,
-   "p75": 15290.1,
-   "p50": 18217.5,
-   "p25": 21650.9,
-   "p10": 23830.2,
-   "max": 27204.4
+   "issued": "2026-12-22",
+   "min": 11700.0,
+   "p90": 13433.8,
+   "p75": 15695.8,
+   "p50": 18848.3,
+   "p25": 22047.5,
+   "p10": 24142.4,
+   "max": 27906.5
   }
  },
- "errors": []
+ "errors": [
+  "https://oceanview.pfeg.noaa.gov/erddap/tabledap/cciea_EI_COP.csv?time,biomass_anomaly,cohort&time%3E=2025-01-01&cohort=%22NH05%20SouthernBiomassAnomaly%22: HTTP Error 404: Not Found",
+  "https://oceanview.pfeg.noaa.gov/erddap/tabledap/cciea_EI_FBN.csv?time,mean_density,species_group&time%3E=2025-01-01&species_group=%22Yearling%20Chinook%22: HTTP Error 404: Not Found"
+ ]
 }
