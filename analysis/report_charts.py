@@ -167,7 +167,7 @@ ax.axhline(1, color=INK, lw=1); ax.text(168, 1.08, 'barged = in-river', fontsize
 ax.axvspan(0, 75, color='#d1603d', alpha=0.06); ax.text(52, 0.3, 'low flow\n(<75 kcfs)', fontsize=7, color='#d1603d')
 ax.set_yscale('log'); ax.set_yticks([0.2, 0.5, 1, 2, 5, 10, 30]); ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f'{v:g}×'))
 ax.set_xlabel('Lower Granite spring flow, Apr 15–Jun 15 (kcfs)'); ax.set_ylabel('Barged ÷ in-river survival (TIR)')
-ax.set_title('Barging pays off in low-flow springs (CSS transport ratio, 1994–2019)', loc='left'); ax.legend(fontsize=8, loc='upper right')
+ax.set_title('Barging pays off in low-flow springs (CSS transport ratio, 1994–2023)', loc='left'); ax.legend(fontsize=8, loc='upper right')
 ax.set_xlim(45, 175)
 save(fig, 'fig6_transport.png')
 print('charts ok', os.listdir(OUT))

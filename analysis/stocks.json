@@ -1,55 +1,55 @@
 {
  "Snake spring/summer Chinook": {
-  "src": "wild (CSS + DART)",
+  "src": "wild (CSS 2026)",
   "reach": "Lower Granite",
   "years": "1994-2023",
   "n": 30,
   "corr": {
-   "June yearling Chinook catch (JSOES)": 0.64,
+   "June yearling Chinook catch (JSOES)": 0.65,
    "Southern copepods May-Sep": -0.58,
-   "PDO prior Dec-Mar": -0.45,
-   "Habitat compression OR/WA May-Sep": 0.44,
-   "river water temp Apr15-Jun15 (C)": -0.37,
-   "river flow Apr15-Jun15 (kcfs)": 0.07
+   "PDO prior Dec-Mar": -0.44,
+   "Habitat compression OR/WA May-Sep": 0.41,
+   "river water temp Apr15-Jun15 (C)": -0.33,
+   "river flow Apr15-Jun15 (kcfs)": 0.04
   },
   "model": {
    "n": 25,
    "years": "1998-2023",
-   "r2": 0.41,
-   "loo": 0.18,
-   "median": 0.69,
+   "r2": 0.43,
+   "loo": 0.2,
+   "median": 0.74,
    "pred": {
     "2024": [
-     0.7,
-     0.39,
-     1.28,
+     0.72,
+     0.4,
+     1.32,
      null
     ],
     "2025": [
-     0.76,
-     0.42,
-     1.39,
+     0.79,
+     0.43,
+     1.45,
      null
     ],
     "2026": [
-     0.64,
-     0.35,
-     1.16,
+     0.65,
+     0.36,
+     1.19,
      null
     ]
    }
   },
-  "median_sar": 0.67,
+  "median_sar": 0.72,
   "series": {
-   "1994": 0.43,
+   "1994": 0.57,
    "1995": 0.35,
    "1996": 0.42,
-   "1997": 1.73,
+   "1997": 1.72,
    "1998": 1.21,
    "1999": 2.39,
-   "2000": 1.71,
-   "2001": 1.27,
-   "2002": 0.92,
+   "2000": 1.68,
+   "2001": 1.28,
+   "2002": 0.91,
    "2003": 0.34,
    "2004": 0.52,
    "2005": 0.22,
@@ -64,66 +64,66 @@
    "2014": 0.52,
    "2015": 0.23,
    "2016": 0.34,
-   "2017": 0.17,
+   "2017": 0.13,
    "2018": 0.44,
-   "2019": 0.52,
-   "2020": 1.506,
-   "2021": 0.595,
-   "2022": 0.645,
-   "2023": 0.693
+   "2019": 0.79,
+   "2020": 1.37,
+   "2021": 0.78,
+   "2022": 0.65,
+   "2023": 0.7
   }
  },
  "Snake steelhead": {
-  "src": "wild (CSS + DART)",
+  "src": "wild (CSS 2026)",
   "reach": "Lower Granite",
   "years": "1997-2023",
   "n": 27,
   "corr": {
-   "June yearling Chinook catch (JSOES)": 0.52,
-   "Southern copepods May-Sep": -0.72,
-   "PDO prior Dec-Mar": -0.63,
+   "June yearling Chinook catch (JSOES)": 0.53,
+   "Southern copepods May-Sep": -0.7,
+   "PDO prior Dec-Mar": -0.61,
    "Habitat compression OR/WA May-Sep": 0.58,
-   "river water temp Apr15-Jun15 (C)": -0.62,
-   "river flow Apr15-Jun15 (kcfs)": 0.01
+   "river water temp Apr15-Jun15 (C)": -0.63,
+   "river flow Apr15-Jun15 (kcfs)": 0.03
   },
   "model": {
    "n": 25,
    "years": "1998-2023",
-   "r2": 0.43,
+   "r2": 0.45,
    "loo": 0.18,
    "median": 1.52,
    "pred": {
     "2024": [
-     0.8,
-     0.42,
-     1.55,
+     0.81,
+     0.43,
+     1.52,
      null
     ],
     "2025": [
-     0.75,
-     0.39,
-     1.45,
+     0.76,
+     0.41,
+     1.43,
      null
     ],
     "2026": [
-     0.68,
-     0.35,
-     1.32,
+     0.69,
+     0.37,
+     1.3,
      null
     ]
    }
   },
-  "median_sar": 1.38,
+  "median_sar": 1.39,
   "series": {
-   "1997": 1.16,
+   "1997": 1.07,
    "1998": 0.3,
-   "1999": 2.84,
-   "2000": 2.66,
-   "2001": 2.47,
-   "2002": 2.14,
+   "1999": 2.75,
+   "2000": 2.67,
+   "2001": 2.5,
+   "2002": 2.08,
    "2003": 1.57,
    "2004": 0.85,
-   "2005": 0.8,
+   "2005": 0.79,
    "2006": 1.14,
    "2007": 2.57,
    "2008": 3.21,
@@ -136,12 +136,12 @@
    "2015": 0.1,
    "2016": 0.78,
    "2017": 0.74,
-   "2018": 1.38,
-   "2019": 0.271,
-   "2020": 1.523,
-   "2021": 0.712,
-   "2022": 2.377,
-   "2023": 1.329
+   "2018": 1.39,
+   "2019": 0.39,
+   "2020": 1.52,
+   "2021": 0.52,
+   "2022": 2.15,
+   "2023": 1.0
   }
  },
  "Snake fall Chinook": {

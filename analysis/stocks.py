@@ -20,7 +20,7 @@ I = {k: ind(k) for k in ('June yearling Chinook catch (JSOES)', 'Southern copepo
                          'PDO prior Dec-Mar', 'PDO May-Sep', 'Habitat compression OR/WA May-Sep',
                          'LWG water temp Apr15-Jun15 (C)', 'BON water temp Apr15-Jun15 (C)', 'MCN water temp Apr15-Jun15 (C)',
                          'LWG flow Apr15-Jun15 (kcfs)', 'BON flow Apr15-Jun15 (kcfs)')}
-snake = json.load(open(os.path.join(H, 'snake_sar.json')))  # CSS 1994-2018 + DART scaled 2019-2023
+snake = json.load(open(os.path.join(H, 'snake_sar.json')))  # v2.0: CSS 2026 for every complete year
 
 STOCKS = [  # label, esu, proj, river temp, river flow
     ('Snake spring/summer Chinook', 'SR_Ch1', 'LWG', 'LWG', 'LWG'),
@@ -77,9 +77,9 @@ res = {}
 for label, esu, proj, tdam, fdam in STOCKS:
     w = load(esu, proj, 'W'); src = 'wild'
     if label == 'Snake spring/summer Chinook':
-        w = {int(y): v for y, v in snake['Spring/summer Chinook']['series'].items()}; src = 'wild (CSS + DART)'
+        w = {int(y): v for y, v in snake['Spring/summer Chinook']['series'].items()}; src = 'wild (CSS 2026)'
     if label == 'Snake steelhead':
-        w = {int(y): v for y, v in snake['Steelhead']['series'].items()}; src = 'wild (CSS + DART)'
+        w = {int(y): v for y, v in snake['Steelhead']['series'].items()}; src = 'wild (CSS 2026)'
     if 'Snake' in label: w = {y: v for y, v in w.items() if y <= 2023}
     if len(w) < 12 and 'CSS' not in src:
         a = load(esu, proj, 'A')

@@ -20,32 +20,31 @@ for sp, cc in (('Chinook', C_CH), ('Steelhead', C_ST)):
     tr = {int(y): v for y, v in mg['tir'][sp].items()}; ys = sorted(tr)
     ax.plot(ys, [tr[y] for y in ys], color=cc, lw=1.8, marker='o', ms=3.5, label=f'Wild {sp if sp=="Chinook" else "steelhead"}')
 ax.axhline(1, color=INK, lw=1)
-for a, b, lab in ((1993.5, 2005.5, 'full-season barging'), (2005.5, 2019.5, 'court-ordered spill, later barging start')):
-    ax.axvspan(a, b, color='#eef2f4' if a < 2000 else '#f7f3ea', zorder=0); ax.text((a + b) / 2, 45, lab, ha='center', fontsize=7, color=MUTED)
-for y in range(1994, 2020):
+for a, b, lab, cc_ in ((1993.5, 2005.5, 'full-season barging', '#eef2f4'), (2005.5, 2019.5, 'court-ordered spill, later barging start', '#f7f3ea'), (2019.5, 2023.5, 'flex spill', '#eef2f4')):
+    ax.axvspan(a, b, color=cc_, zorder=0); ax.text((a + b) / 2, 45, lab, ha='center', fontsize=7, color=MUTED)
+for y in range(1994, 2024):
     if fl.get(y, 999) < 75: ax.annotate('low\nflow', (y, 0.13), ha='center', fontsize=6, color='#d1603d')
 ax.set_yscale('log'); ax.set_ylim(0.1, 80); ax.set_yticks([0.2, 0.5, 1, 2, 5, 10, 30]); ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f'{v:g}×'))
-ax.set_ylabel('Barged ÷ in-river survival'); ax.set_xlim(1993.5, 2019.5)
+ax.set_ylabel('Barged ÷ in-river survival'); ax.set_xlim(1993.5, 2023.5)
 ax.set_title('Transport ratio by year (CSS), with operating eras and low-flow springs', loc='left'); ax.legend(fontsize=8, loc='upper right', bbox_to_anchor=(1, 0.88))
 save(fig, 'fig_m1_transport_years.png')
 
-# M2: in-river vs barged SAR, plus spill % in its own panel (DART, wild)
-from matplotlib.ticker import MaxNLocator
-fig, axs = plt.subplots(3, 1, figsize=(7.2, 6.6), sharex=True, gridspec_kw={'height_ratios': [3, 3, 1.6]})
-for ax, sp, e, cc in ((axs[0], 'Chinook', 'SR_Ch1', C_CH), (axs[1], 'Steelhead', 'SR_Sthd', C_ST)):
-    I = load(f'{e}_LWG-I_W.csv'); T = load(f'{e}_LWG-T_W.csv')
-    yi = sorted(I); yt = sorted(T)
-    ax.plot(yi, [I[y] for y in yi], color=cc, lw=2, marker='o', ms=3.5, label='left in river')
-    ax.plot(yt, [T[y] for y in yt], color=cc, lw=1.4, ls='--', marker='s', ms=3, label='barged')
-    ax.axvspan(2019.5, 2023.5, color='#f2efe6', zorder=0)
-    ax.set_ylabel('SAR %'); ax.set_ylim(0, 4.6); ax.yaxis.set_major_formatter(pct)
-    ax.set_title(f'Wild {sp if sp == "Chinook" else "steelhead"}: survival by route (Lower Granite to Lower Granite)', loc='left'); ax.legend(fontsize=7, ncol=2, loc='upper left')
-ys = [y for y in range(2002, 2024) if y in spill_l]
-axs[2].bar(ys, [spill_l[y] for y in ys], color='#9fb3c2', width=0.75)
-axs[2].axvspan(2019.5, 2023.5, color='#f2efe6', zorder=0); axs[2].text(2021.5, 70, 'flex spill', ha='center', fontsize=7, color=MUTED)
-axs[2].set_ylabel('spill %'); axs[2].set_title('Lower Granite spill, Apr 15–Jun 15', loc='left', fontsize=9); axs[2].set_ylim(0, 82)
-axs[2].xaxis.set_major_locator(MaxNLocator(integer=True)); axs[2].set_xlim(2001.5, 2023.5)
-fig.tight_layout(); save(fig, 'fig_m2_routes_spill.png')
+# M2 (v2.0): in-river survival (CSS 2026 SR) against powerhouse passages (PITPH, CSS 2023 equations)
+PJ = json.load(open(os.path.join(H, 'pitph.json'))); DJ = json.load(open(os.path.join(H, 'css_decomp.json')))
+fig, axs = plt.subplots(1, 2, figsize=(7.4, 3.4), sharey=True)
+for ax, sp, cc in ((axs[0], 'Chinook', C_CH), (axs[1], 'Steelhead', C_ST)):
+    ys = [y for y in DJ[sp] if int(y) <= 2023 and y in PJ[sp]]
+    x = np.array([PJ[sp][y]['pitph'] for y in ys]); yv = np.array([DJ[sp][y]['SR'] for y in ys])
+    ax.scatter(x, yv, color=cc, s=26, edgecolor='white', lw=0.5, zorder=3)
+    for y, xi, yi in zip(ys, x, yv):
+        if y in ('2001', '2015', '2011', '2021', '2023', '1997'): ax.annotate(y, (xi, yi), xytext=(4, 2), textcoords='offset points', fontsize=6.5, color=MUTED)
+    b1, b0 = np.polyfit(x, yv, 1); r = np.corrcoef(x, yv)[0, 1]; xx = np.linspace(x.min(), x.max(), 20)
+    ax.plot(xx, b0 + b1 * xx, color=cc, lw=1.2, ls='--')
+    ax.set_title(f'Wild {sp if sp == "Chinook" else "steelhead"} (r = {r:.2f}, {len(ys)} years)', loc='left', fontsize=9)
+    ax.set_xlabel('Powerhouses passed, Lower Granite to Bonneville'); ax.set_xlim(0, 8.3)
+axs[0].set_ylabel('In-river survival, Lower Granite to Bonneville'); axs[0].set_ylim(0, 1)
+fig.suptitle('Fewer powerhouse passages: higher in-river survival for steelhead, little change for Chinook', x=0.02, ha='left', fontweight='bold', fontsize=10, color=INK)
+fig.tight_layout(rect=(0, 0, 1, 0.93)); save(fig, 'fig_m2_routes_spill.png')
 
 # M3: hatchery vs wild
 fig, axs = plt.subplots(1, 2, figsize=(7.4, 3.2), sharey=True)
@@ -83,9 +82,8 @@ fig, ax = plt.subplots(figsize=(7.2, 3.8))
 for y, r in MM['Chinook']['years'].items():
     y = int(y); b = r['best_mode'].startswith('barge')
     ax.scatter(r['flow'], r['temp'], s=30 + 400 * (r['mult_best'] - 1), color=C_TEMP if b else C_CH, edgecolor='white', lw=0.6, zorder=3)
-    if y in (1994, 1997, 2001, 2005, 2008, 2011, 2015, 2017, 2021, 2024, 2025, 2026): ax.annotate(str(y), (r['flow'], r['temp']), xytext=(5, 3), textcoords='offset points', fontsize=6.5, color=MUTED)
+    if y in (1994, 1996, 1997, 2001, 2006, 2008, 2009, 2011, 2015, 2017, 2018, 2019, 2024, 2025, 2026): ax.annotate(str(y), (r['flow'], r['temp']), xytext=(5, 3), textcoords='offset points', fontsize=6.5, color=MUTED)
 ax.scatter([], [], color=C_TEMP, s=40, label='barging wins'); ax.scatter([], [], color=C_CH, s=40, label='spill / in-river wins')
-ax.axvline(105, color=MUTED, lw=0.8, ls=':'); ax.axhline(12, color=MUTED, lw=0.8, ls=':'); ax.text(106, 13.75, 'about 105 kcfs', fontsize=7, color=MUTED)
 ax.set_xlabel('Lower Granite spring flow (kcfs)'); ax.set_ylabel('Spring water temperature (°C)')
 ax.set_title('Chinook: best operating mode by spring conditions (dot size = gain over average operations)', loc='left', fontsize=9)
 ax.legend(fontsize=8, loc='upper right')
