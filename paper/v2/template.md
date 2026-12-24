@@ -10,7 +10,7 @@ Fish4Cast (Caddis Holding Company, LLC), Eagle, Idaho, USA
 
 Corresponding author: Adam Stein (astein@fish4cast.net)
 
-**Preprint.** This manuscript has not been peer reviewed. It is formatted to the author guidelines of the *North American Journal of Fisheries Management* and has not been submitted to or accepted by that journal. Version 2.0.0 (draft for review), December 2026. Version 2.0 rebuilds every result on the Comparative Survival Study's 2026 draft annual report and its powerhouse-passage method; version 1.1.0 and the code, data and earlier versions are at https://doi.org/10.5281/zenodo.25533998.
+**Preprint.** This manuscript has not been peer reviewed. It is formatted to the author guidelines of the *North American Journal of Fisheries Management* and has not been submitted to or accepted by that journal. Version 2.0.1 (draft for review), December 2026. Version 2.0 rebuilds every result on the Comparative Survival Study's 2026 draft annual report and its powerhouse-passage method; version 1.1.0 and the code, data and earlier versions are at https://doi.org/10.5281/zenodo.25533998.
 
 # Abstract
 
@@ -529,7 +529,7 @@ Scheuerell, M. D., & Williams, J. G. (2005). Forecasting climate-induced changes
 
 Scheuerell, M. D., Zabel, R. W., & Sandford, B. P. (2009). Relating juvenile migration timing and survival to adulthood in two species of threatened Pacific salmon (*Oncorhynchus* spp.). *Journal of Applied Ecology, 46*(5), 983–990. https://doi.org/10.1111/j.1365-2664.2009.01693.x
 
-Stein, A. (2026). *Forecasting survival of wild Snake River Chinook salmon and steelhead and the gains available from barging and spill: Paper, data, code and forecast app* (Version 2.0.0) [Computer software and data set]. Zenodo. https://doi.org/10.5281/zenodo.25533998
+Stein, A. (2026). *Forecasting survival of wild Snake River Chinook salmon and steelhead and the gains available from barging and spill: Paper, data, code and forecast app* (Version 2.0.1) [Computer software and data set]. Zenodo. https://doi.org/10.5281/zenodo.25533998
 
 # Supplementary Material
 
