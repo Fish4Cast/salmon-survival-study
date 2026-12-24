@@ -124,7 +124,7 @@ for ax, key, cc, lab in ((axs[0], 'chinook', C_CH, 'Chinook'), (axs[1], 'steelhe
         if v[key] is None: continue
         rel = v[key] / med
         ax.scatter(v['ocean'], v['river'], s=40 * rel ** 1.2 + 6, color=cc if rel >= 1 else '#b9c2c9', edgecolor='white', lw=0.6, zorder=3)
-        if y in (1994, 1997, 2001, 2005, 2008, 2015, 2021, 1999, 2011): ax.annotate(str(y), (v['ocean'], v['river']), xytext=((4, -10) if y in (1994, 2001) else (6, -9) if y == 2021 else (4, 3)), textcoords='offset points', fontsize=6.5, color=MUTED)
+        if y in (1994, 1997, 2001, 2005, 2008, 2015, 2017, 2021, 1999, 2011): ax.annotate(str(y), (v['ocean'], v['river']), xytext=((4, -10) if y in (1994, 2001) else (6, -9) if y == 2021 else (4, 3)), textcoords='offset points', fontsize=6.5, color=MUTED)
     for y in (2025, 2026):
         v = comp.get(y)
         if v: ax.scatter(v['ocean'], v['river'], marker='x', color=INK, s=30, zorder=4); ax.annotate(f'{y} smolts', (v['ocean'], v['river']), xytext=((-58, -3) if y == 2026 else (6, -4)), textcoords='offset points', fontsize=6.5, color=INK)
@@ -143,11 +143,11 @@ for ax, sp, d, cc in ((axs[0], 'Chinook', CH, C_CH), (axs[1], 'Steelhead', ST, C
     ys = sorted(p); ax.fill_between(ys, [p[y][1] for y in ys], [p[y][2] for y in ys], color=cc, alpha=0.12, label='model ±1 SD')
     ax.plot(ys, [p[y][0] for y in ys], color=cc, lw=1.4, ls='--', label=f'Tier 4 model (LOO skill {m["loo_r2"]})')
     oy = sorted(d); ax.plot(oy, [d[y] for y in oy], color=cc, lw=2, marker='o', ms=3.5, label='actual')
-    other = 'Tier 3 (July)' if sp == 'Chinook' else 'Tier 2 (mid-June)'
-    p2 = {int(y): v for y, v in A['tiers'][sp][other]['pred'].items()}
+    # v2.0: diamonds = the forecast actually reported (best tier available for each smolt year; Table 13)
+    CBj = json.load(open(os.path.join(H, 'combo.json')))
     for y in (2024, 2025, 2026):
-        if y in p2: ax.scatter([y], [p2[y][0]], marker='D', s=22, color=INK, zorder=5)
-    ax.scatter([], [], marker='D', s=22, color=INK, label=f'{other} forecast')
+        ax.scatter([y], [CBj[sp][str(y)]['natural']], marker='D', s=22, color=INK, zorder=5)
+    ax.scatter([], [], marker='D', s=22, color=INK, label='2024–2026 forecast (best tier available)')
     ax.axvspan(2023.5, 2026.5, color='#f2efe6', zorder=0); ax.text(2025, ax.get_ylim()[1] if False else 0.12, 'still\nreturning', ha='center', fontsize=7, color=MUTED)
     ax.set_yscale('log'); ax.yaxis.set_major_formatter(pct); ax.set_yticks([0.1, 0.2, 0.5, 1, 2, 4]); ax.set_ylim(0.08, 6)
     ax.set_title(f'{sp}: forecast model vs actual survival', loc='left'); ax.legend(fontsize=7, loc='upper left', ncol=2)
