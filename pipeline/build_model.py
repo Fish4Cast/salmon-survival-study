@@ -153,3 +153,10 @@ out['timing'] = {'years': '2019-2023', 'note': 'Data-limited: smolt years 2019-2
                  'curves': tc}
 json.dump(out, open(os.path.join(R, 'site', 'data', 'model.json'), 'w'), indent=1)
 print('v2.0 additions: dams', {d: (v['flow_slope'], v['flow_int']) for d, v in dams.items()}, 'ranges', rng)
+
+# Stand-alone wild fall Chinook record (descriptive, not fitted): analysis/fall_chinook.py output
+import shutil
+fc = os.path.join(R, 'analysis', 'fall_chinook.json')
+if os.path.exists(fc):
+    shutil.copy(fc, os.path.join(R, 'site', 'data', 'fall_chinook.json'))
+    print('wrote site/data/fall_chinook.json')

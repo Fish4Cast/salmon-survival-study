@@ -1,0 +1,366 @@
+{
+ "about": "Wild/natural Snake River subyearling fall Chinook, CSS 2026 Draft Annual Report (Fish Passage Center, Aug 2026). Descriptive only; not fitted. Summer conditions May 20 - July 15.",
+ "sources": {
+  "sar": "CSS 2026 draft Table B.54 (LGR-to-GRA)",
+  "sr": "CSS 2026 draft Table A.8",
+  "tir": "CSS 2026 draft Table A.70",
+  "pitph": "CSS 2023 Annual Report Ch. 8 Table 8.4; DART daily flow and spill",
+  "window": "CSS 2026 draft Figure 1.6"
+ },
+ "notes": {
+  "2007": "SAR not possible (low sample size)",
+  "2010": "SAR not reported (high holdover)",
+  "2011": "SAR uses total tag release (no pre-assignment); all fish routed in-river, so no TIR",
+  "2008": "no TIR (no returning adults in the barged group)"
+ },
+ "check_2025_pitph": {
+  "css": 0.95,
+  "daily_mean": 0.909,
+  "seasonal_avg": 0.651
+ },
+ "sar": {
+  "2006": {
+   "smolts_lgr": 371,
+   "sar": 0.27,
+   "sar_lo90": 0.0,
+   "sar_hi90": 0.74,
+   "sar_jacks": 0.27,
+   "sar_jacks_lo90": 0.0,
+   "sar_jacks_hi90": 0.74
+  },
+  "2008": {
+   "smolts_lgr": 301,
+   "sar": 1.33,
+   "sar_lo90": 0.33,
+   "sar_hi90": 2.48,
+   "sar_jacks": 1.99,
+   "sar_jacks_lo90": 0.69,
+   "sar_jacks_hi90": 3.39
+  },
+  "2009": {
+   "smolts_lgr": 496,
+   "sar": 0.81,
+   "sar_lo90": 0.2,
+   "sar_hi90": 1.51,
+   "sar_jacks": 1.01,
+   "sar_jacks_lo90": 0.38,
+   "sar_jacks_hi90": 1.79
+  },
+  "2011": {
+   "smolts_lgr": 1467,
+   "sar": 0.68,
+   "sar_lo90": 0.36,
+   "sar_hi90": 1.06,
+   "sar_jacks": 0.95,
+   "sar_jacks_lo90": 0.55,
+   "sar_jacks_hi90": 1.39
+  }
+ },
+ "sr": {
+  "2006": {
+   "sr": 0.36,
+   "sr_lo90": 0.18,
+   "sr_hi90": 0.76
+  },
+  "2008": {
+   "sr": 0.43,
+   "sr_lo90": 0.3,
+   "sr_hi90": 0.55
+  },
+  "2009": {
+   "sr": 0.54,
+   "sr_lo90": 0.37,
+   "sr_hi90": 0.74
+  }
+ },
+ "tir": {
+  "2006": {
+   "tir": 0.62,
+   "tir_lo90": 0.0,
+   "tir_hi90": 2.56,
+   "d": 0.27,
+   "d_lo90": 0.0,
+   "d_hi90": 1.54
+  },
+  "2009": {
+   "tir": 3.29,
+   "tir_lo90": 0.56,
+   "tir_hi90": 10.87,
+   "d": 2.18,
+   "d_lo90": 0.34,
+   "d_hi90": 7.64
+  }
+ },
+ "summer": {
+  "1994": {
+   "pitph": 5.567,
+   "pitph_seasonal_avg_method": 5.559,
+   "lgr_flow_kcfs": 44.7,
+   "lgr_spill_pct": 13.8,
+   "lgr_temp_c": 17.78,
+   "days": 57
+  },
+  "1995": {
+   "pitph": 5.109,
+   "pitph_seasonal_avg_method": 5.067,
+   "lgr_flow_kcfs": 103.6,
+   "lgr_spill_pct": 7.1,
+   "lgr_temp_c": 15.61,
+   "days": 57
+  },
+  "1996": {
+   "pitph": 3.623,
+   "pitph_seasonal_avg_method": 3.12,
+   "lgr_flow_kcfs": 124.4,
+   "lgr_spill_pct": 28.4,
+   "lgr_temp_c": 13.4,
+   "days": 57
+  },
+  "1997": {
+   "pitph": 3.662,
+   "pitph_seasonal_avg_method": 3.079,
+   "lgr_flow_kcfs": 139.5,
+   "lgr_spill_pct": 26.9,
+   "lgr_temp_c": 14.73,
+   "days": 57
+  },
+  "1998": {
+   "pitph": 3.92,
+   "pitph_seasonal_avg_method": 3.321,
+   "lgr_flow_kcfs": 114.2,
+   "lgr_spill_pct": 19.8,
+   "lgr_temp_c": 15.85,
+   "days": 57
+  },
+  "1999": {
+   "pitph": 4.354,
+   "pitph_seasonal_avg_method": 3.957,
+   "lgr_flow_kcfs": 116.6,
+   "lgr_spill_pct": 25.5,
+   "lgr_temp_c": 14.21,
+   "days": 57
+  },
+  "2000": {
+   "pitph": 3.357,
+   "pitph_seasonal_avg_method": 2.904,
+   "lgr_flow_kcfs": 62.4,
+   "lgr_spill_pct": 20.4,
+   "lgr_temp_c": 16.36,
+   "days": 57
+  },
+  "2001": {
+   "pitph": 7.409,
+   "pitph_seasonal_avg_method": 7.44,
+   "lgr_flow_kcfs": 39.3,
+   "lgr_spill_pct": 0.0,
+   "lgr_temp_c": 17.32,
+   "days": 57
+  },
+  "2002": {
+   "pitph": 3.706,
+   "pitph_seasonal_avg_method": 3.469,
+   "lgr_flow_kcfs": 83.6,
+   "lgr_spill_pct": 31.0,
+   "lgr_temp_c": 14.45,
+   "days": 57
+  },
+  "2003": {
+   "pitph": 4.094,
+   "pitph_seasonal_avg_method": 3.253,
+   "lgr_flow_kcfs": 83.2,
+   "lgr_spill_pct": 17.6,
+   "lgr_temp_c": 15.9,
+   "days": 57
+  },
+  "2004": {
+   "pitph": 4.509,
+   "pitph_seasonal_avg_method": 4.405,
+   "lgr_flow_kcfs": 68.8,
+   "lgr_spill_pct": 4.4,
+   "lgr_temp_c": 16.22,
+   "days": 57
+  },
+  "2005": {
+   "pitph": 3.046,
+   "pitph_seasonal_avg_method": 2.724,
+   "lgr_flow_kcfs": 63.8,
+   "lgr_spill_pct": 31.5,
+   "lgr_temp_c": 16.13,
+   "days": 57
+  },
+  "2006": {
+   "pitph": 2.65,
+   "pitph_seasonal_avg_method": 2.411,
+   "lgr_flow_kcfs": 91.6,
+   "lgr_spill_pct": 37.6,
+   "lgr_temp_c": 15.95,
+   "days": 57
+  },
+  "2007": {
+   "pitph": 1.993,
+   "pitph_seasonal_avg_method": 1.926,
+   "lgr_flow_kcfs": 48.3,
+   "lgr_spill_pct": 42.5,
+   "lgr_temp_c": 16.08,
+   "days": 57
+  },
+  "2008": {
+   "pitph": 2.673,
+   "pitph_seasonal_avg_method": 2.451,
+   "lgr_flow_kcfs": 118.4,
+   "lgr_spill_pct": 40.6,
+   "lgr_temp_c": 13.0,
+   "days": 57
+  },
+  "2009": {
+   "pitph": 2.677,
+   "pitph_seasonal_avg_method": 2.548,
+   "lgr_flow_kcfs": 108.8,
+   "lgr_spill_pct": 28.4,
+   "lgr_temp_c": 14.95,
+   "days": 57
+  },
+  "2010": {
+   "pitph": 2.345,
+   "pitph_seasonal_avg_method": 2.157,
+   "lgr_flow_kcfs": 99.3,
+   "lgr_spill_pct": 31.8,
+   "lgr_temp_c": 13.98,
+   "days": 57
+  },
+  "2011": {
+   "pitph": 2.544,
+   "pitph_seasonal_avg_method": 2.318,
+   "lgr_flow_kcfs": 161.2,
+   "lgr_spill_pct": 34.4,
+   "lgr_temp_c": 12.95,
+   "days": 57
+  },
+  "2012": {
+   "pitph": 2.239,
+   "pitph_seasonal_avg_method": 2.087,
+   "lgr_flow_kcfs": 82.0,
+   "lgr_spill_pct": 36.1,
+   "lgr_temp_c": 14.31,
+   "days": 57
+  },
+  "2013": {
+   "pitph": 1.955,
+   "pitph_seasonal_avg_method": 1.87,
+   "lgr_flow_kcfs": 54.4,
+   "lgr_spill_pct": 38.5,
+   "lgr_temp_c": 15.39,
+   "days": 57
+  },
+  "2014": {
+   "pitph": 2.291,
+   "pitph_seasonal_avg_method": 2.2,
+   "lgr_flow_kcfs": 88.2,
+   "lgr_spill_pct": 29.7,
+   "lgr_temp_c": 14.37,
+   "days": 57
+  },
+  "2015": {
+   "pitph": 1.354,
+   "pitph_seasonal_avg_method": 1.285,
+   "lgr_flow_kcfs": 43.1,
+   "lgr_spill_pct": 45.3,
+   "lgr_temp_c": 17.73,
+   "days": 57
+  },
+  "2016": {
+   "pitph": 1.594,
+   "pitph_seasonal_avg_method": 1.502,
+   "lgr_flow_kcfs": 55.2,
+   "lgr_spill_pct": 38.4,
+   "lgr_temp_c": 16.53,
+   "days": 57
+  },
+  "2017": {
+   "pitph": 1.971,
+   "pitph_seasonal_avg_method": 1.673,
+   "lgr_flow_kcfs": 113.1,
+   "lgr_spill_pct": 33.4,
+   "lgr_temp_c": 15.59,
+   "days": 57
+  },
+  "2018": {
+   "pitph": 1.761,
+   "pitph_seasonal_avg_method": 1.442,
+   "lgr_flow_kcfs": 86.8,
+   "lgr_spill_pct": 39.1,
+   "lgr_temp_c": 15.74,
+   "days": 57
+  },
+  "2019": {
+   "pitph": 1.561,
+   "pitph_seasonal_avg_method": 1.391,
+   "lgr_flow_kcfs": 85.1,
+   "lgr_spill_pct": 40.0,
+   "lgr_temp_c": 15.7,
+   "days": 57
+  },
+  "2020": {
+   "pitph": 1.552,
+   "pitph_seasonal_avg_method": 1.275,
+   "lgr_flow_kcfs": 91.2,
+   "lgr_spill_pct": 49.7,
+   "lgr_temp_c": 14.41,
+   "days": 57
+  },
+  "2021": {
+   "pitph": 1.112,
+   "pitph_seasonal_avg_method": 0.896,
+   "lgr_flow_kcfs": 49.6,
+   "lgr_spill_pct": 54.9,
+   "lgr_temp_c": null,
+   "days": 57
+  },
+  "2022": {
+   "pitph": 1.674,
+   "pitph_seasonal_avg_method": 1.221,
+   "lgr_flow_kcfs": 106.9,
+   "lgr_spill_pct": 41.6,
+   "lgr_temp_c": 13.53,
+   "days": 57
+  },
+  "2023": {
+   "pitph": 1.204,
+   "pitph_seasonal_avg_method": 0.898,
+   "lgr_flow_kcfs": 78.8,
+   "lgr_spill_pct": 50.4,
+   "lgr_temp_c": 16.51,
+   "days": 57
+  },
+  "2024": {
+   "pitph": 1.005,
+   "pitph_seasonal_avg_method": 0.708,
+   "lgr_flow_kcfs": 63.9,
+   "lgr_spill_pct": 65.7,
+   "lgr_temp_c": 15.71,
+   "days": 57
+  },
+  "2025": {
+   "pitph": 0.909,
+   "pitph_seasonal_avg_method": 0.651,
+   "lgr_flow_kcfs": 55.9,
+   "lgr_spill_pct": 66.5,
+   "lgr_temp_c": 16.6,
+   "days": 57
+  },
+  "2026": {
+   "pitph": 0.953,
+   "pitph_seasonal_avg_method": 0.693,
+   "lgr_flow_kcfs": 44.9,
+   "lgr_spill_pct": 64.8,
+   "lgr_temp_c": 16.5,
+   "days": 57
+  }
+ },
+ "geomean_sar_excl_zero": 0.67,
+ "update_years": [
+  2027,
+  2028,
+  2029
+ ]
+}

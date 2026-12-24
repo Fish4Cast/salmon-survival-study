@@ -1,0 +1,563 @@
+{
+ "1994": {
+  "pitph": 5.559,
+  "pitph_ph1_20": 5.439,
+  "pitph_ph1_60": 5.687,
+  "by_dam": {
+   "LGR": 0.698,
+   "LGS": 0.699,
+   "LMN": 0.861,
+   "IHR": 0.345,
+   "MCN": 0.899,
+   "JDA": 0.955,
+   "TDA": 0.675,
+   "BON": 0.427
+  },
+  "lgr_flow_kcfs": 44.7,
+  "lgr_spill_pct": 17.9
+ },
+ "1995": {
+  "pitph": 5.067,
+  "pitph_ph1_20": 4.937,
+  "pitph_ph1_60": 5.201,
+  "by_dam": {
+   "LGR": 0.917,
+   "LGS": 0.878,
+   "LMN": 0.885,
+   "IHR": 0.446,
+   "MCN": 0.506,
+   "JDA": 0.961,
+   "TDA": 0.009,
+   "BON": 0.463
+  },
+  "lgr_flow_kcfs": 103.6,
+  "lgr_spill_pct": 8.3
+ },
+ "1996": {
+  "pitph": 3.12,
+  "pitph_ph1_20": 3.031,
+  "pitph_ph1_60": 3.223,
+  "by_dam": {
+   "LGR": 0.473,
+   "LGS": 0.418,
+   "LMN": 0.338,
+   "IHR": 0.347,
+   "MCN": 0.276,
+   "JDA": 0.915,
+   "TDA": 0.023,
+   "BON": 0.329
+  },
+  "lgr_flow_kcfs": 124.4,
+  "lgr_spill_pct": 33.3
+ },
+ "1997": {
+  "pitph": 3.079,
+  "pitph_ph1_20": 3.007,
+  "pitph_ph1_60": 3.165,
+  "by_dam": {
+   "LGR": 0.481,
+   "LGS": 0.564,
+   "LMN": 0.435,
+   "IHR": 0.247,
+   "MCN": 0.378,
+   "JDA": 0.677,
+   "TDA": 0.017,
+   "BON": 0.28
+  },
+  "lgr_flow_kcfs": 139.5,
+  "lgr_spill_pct": 32.7
+ },
+ "1998": {
+  "pitph": 3.321,
+  "pitph_ph1_20": 3.207,
+  "pitph_ph1_60": 3.445,
+  "by_dam": {
+   "LGR": 0.58,
+   "LGS": 0.631,
+   "LMN": 0.608,
+   "IHR": 0.249,
+   "MCN": 0.457,
+   "JDA": 0.314,
+   "TDA": 0.074,
+   "BON": 0.409
+  },
+  "lgr_flow_kcfs": 114.2,
+  "lgr_spill_pct": 25.5
+ },
+ "1999": {
+  "pitph": 3.957,
+  "pitph_ph1_20": 3.826,
+  "pitph_ph1_60": 4.093,
+  "by_dam": {
+   "LGR": 0.508,
+   "LGS": 0.82,
+   "LMN": 0.828,
+   "IHR": 0.202,
+   "MCN": 0.401,
+   "JDA": 0.565,
+   "TDA": 0.163,
+   "BON": 0.47
+  },
+  "lgr_flow_kcfs": 116.6,
+  "lgr_spill_pct": 30.6
+ },
+ "2000": {
+  "pitph": 2.904,
+  "pitph_ph1_20": 2.801,
+  "pitph_ph1_60": 3.021,
+  "by_dam": {
+   "LGR": 0.588,
+   "LGS": 0.63,
+   "LMN": 0.394,
+   "IHR": 0.033,
+   "MCN": 0.572,
+   "JDA": 0.107,
+   "TDA": 0.204,
+   "BON": 0.376
+  },
+  "lgr_flow_kcfs": 62.4,
+  "lgr_spill_pct": 25.0
+ },
+ "2001": {
+  "pitph": 7.44,
+  "pitph_ph1_20": 7.273,
+  "pitph_ph1_60": 7.578,
+  "by_dam": {
+   "LGR": 1.0,
+   "LGS": 0.999,
+   "LMN": 1.0,
+   "IHR": 1.0,
+   "MCN": 0.974,
+   "JDA": 0.942,
+   "TDA": 0.879,
+   "BON": 0.646
+  },
+  "lgr_flow_kcfs": 39.3,
+  "lgr_spill_pct": 0.0
+ },
+ "2002": {
+  "pitph": 3.469,
+  "pitph_ph1_20": 3.364,
+  "pitph_ph1_60": 3.587,
+  "by_dam": {
+   "LGR": 0.208,
+   "LGS": 0.715,
+   "LMN": 0.987,
+   "IHR": 0.061,
+   "MCN": 0.443,
+   "JDA": 0.276,
+   "TDA": 0.397,
+   "BON": 0.382
+  },
+  "lgr_flow_kcfs": 83.6,
+  "lgr_spill_pct": 33.5
+ },
+ "2003": {
+  "pitph": 3.253,
+  "pitph_ph1_20": 3.16,
+  "pitph_ph1_60": 3.36,
+  "by_dam": {
+   "LGR": 0.261,
+   "LGS": 0.7,
+   "LMN": 0.576,
+   "IHR": 0.161,
+   "MCN": 0.632,
+   "JDA": 0.314,
+   "TDA": 0.266,
+   "BON": 0.343
+  },
+  "lgr_flow_kcfs": 83.2,
+  "lgr_spill_pct": 26.5
+ },
+ "2004": {
+  "pitph": 4.405,
+  "pitph_ph1_20": 4.275,
+  "pitph_ph1_60": 4.542,
+  "by_dam": {
+   "LGR": 0.927,
+   "LGS": 0.987,
+   "LMN": 0.975,
+   "IHR": 0.066,
+   "MCN": 0.578,
+   "JDA": 0.197,
+   "TDA": 0.221,
+   "BON": 0.455
+  },
+  "lgr_flow_kcfs": 68.8,
+  "lgr_spill_pct": 7.3
+ },
+ "2005": {
+  "pitph": 2.724,
+  "pitph_ph1_20": 2.621,
+  "pitph_ph1_60": 2.841,
+  "by_dam": {
+   "LGR": 0.251,
+   "LGS": 0.668,
+   "LMN": 0.565,
+   "IHR": 0.089,
+   "MCN": 0.28,
+   "JDA": 0.159,
+   "TDA": 0.343,
+   "BON": 0.368
+  },
+  "lgr_flow_kcfs": 63.8,
+  "lgr_spill_pct": 27.7
+ },
+ "2006": {
+  "pitph": 2.411,
+  "pitph_ph1_20": 2.286,
+  "pitph_ph1_60": 2.545,
+  "by_dam": {
+   "LGR": 0.171,
+   "LGS": 0.444,
+   "LMN": 0.41,
+   "IHR": 0.213,
+   "MCN": 0.323,
+   "JDA": 0.161,
+   "TDA": 0.249,
+   "BON": 0.439
+  },
+  "lgr_flow_kcfs": 91.6,
+  "lgr_spill_pct": 39.6
+ },
+ "2007": {
+  "pitph": 1.926,
+  "pitph_ph1_20": 1.819,
+  "pitph_ph1_60": 2.047,
+  "by_dam": {
+   "LGR": 0.172,
+   "LGS": 0.402,
+   "LMN": 0.171,
+   "IHR": 0.113,
+   "MCN": 0.235,
+   "JDA": 0.251,
+   "TDA": 0.201,
+   "BON": 0.382
+  },
+  "lgr_flow_kcfs": 48.3,
+  "lgr_spill_pct": 39.4
+ },
+ "2008": {
+  "pitph": 2.451,
+  "pitph_ph1_20": 2.34,
+  "pitph_ph1_60": 2.574,
+  "by_dam": {
+   "LGR": 0.151,
+   "LGS": 0.436,
+   "LMN": 0.37,
+   "IHR": 0.219,
+   "MCN": 0.272,
+   "JDA": 0.311,
+   "TDA": 0.299,
+   "BON": 0.392
+  },
+  "lgr_flow_kcfs": 118.4,
+  "lgr_spill_pct": 43.3
+ },
+ "2009": {
+  "pitph": 2.548,
+  "pitph_ph1_20": 2.439,
+  "pitph_ph1_60": 2.67,
+  "by_dam": {
+   "LGR": 0.239,
+   "LGS": 0.442,
+   "LMN": 0.401,
+   "IHR": 0.273,
+   "MCN": 0.246,
+   "JDA": 0.245,
+   "TDA": 0.316,
+   "BON": 0.386
+  },
+  "lgr_flow_kcfs": 108.8,
+  "lgr_spill_pct": 29.3
+ },
+ "2010": {
+  "pitph": 2.157,
+  "pitph_ph1_20": 2.047,
+  "pitph_ph1_60": 2.28,
+  "by_dam": {
+   "LGR": 0.204,
+   "LGS": 0.358,
+   "LMN": 0.215,
+   "IHR": 0.231,
+   "MCN": 0.251,
+   "JDA": 0.206,
+   "TDA": 0.305,
+   "BON": 0.388
+  },
+  "lgr_flow_kcfs": 99.3,
+  "lgr_spill_pct": 34.2
+ },
+ "2011": {
+  "pitph": 2.318,
+  "pitph_ph1_20": 2.247,
+  "pitph_ph1_60": 2.403,
+  "by_dam": {
+   "LGR": 0.194,
+   "LGS": 0.196,
+   "LMN": 0.339,
+   "IHR": 0.358,
+   "MCN": 0.258,
+   "JDA": 0.401,
+   "TDA": 0.3,
+   "BON": 0.273
+  },
+  "lgr_flow_kcfs": 161.2,
+  "lgr_spill_pct": 35.7
+ },
+ "2012": {
+  "pitph": 2.087,
+  "pitph_ph1_20": 1.965,
+  "pitph_ph1_60": 2.219,
+  "by_dam": {
+   "LGR": 0.201,
+   "LGS": 0.271,
+   "LMN": 0.25,
+   "IHR": 0.123,
+   "MCN": 0.235,
+   "JDA": 0.237,
+   "TDA": 0.341,
+   "BON": 0.429
+  },
+  "lgr_flow_kcfs": 82.0,
+  "lgr_spill_pct": 34.6
+ },
+ "2013": {
+  "pitph": 1.87,
+  "pitph_ph1_20": 1.742,
+  "pitph_ph1_60": 2.005,
+  "by_dam": {
+   "LGR": 0.191,
+   "LGS": 0.299,
+   "LMN": 0.139,
+   "IHR": 0.185,
+   "MCN": 0.227,
+   "JDA": 0.147,
+   "TDA": 0.235,
+   "BON": 0.447
+  },
+  "lgr_flow_kcfs": 54.4,
+  "lgr_spill_pct": 36.2
+ },
+ "2014": {
+  "pitph": 2.2,
+  "pitph_ph1_20": 2.076,
+  "pitph_ph1_60": 2.333,
+  "by_dam": {
+   "LGR": 0.239,
+   "LGS": 0.384,
+   "LMN": 0.289,
+   "IHR": 0.181,
+   "MCN": 0.219,
+   "JDA": 0.171,
+   "TDA": 0.283,
+   "BON": 0.435
+  },
+  "lgr_flow_kcfs": 88.2,
+  "lgr_spill_pct": 29.3
+ },
+ "2015": {
+  "pitph": 1.285,
+  "pitph_ph1_20": 1.221,
+  "pitph_ph1_60": 1.363,
+  "by_dam": {
+   "LGR": 0.157,
+   "LGS": 0.264,
+   "LMN": 0.094,
+   "IHR": 0.13,
+   "MCN": 0.167,
+   "JDA": 0.072,
+   "TDA": 0.148,
+   "BON": 0.253
+  },
+  "lgr_flow_kcfs": 43.1,
+  "lgr_spill_pct": 42.1
+ },
+ "2016": {
+  "pitph": 1.502,
+  "pitph_ph1_20": 1.414,
+  "pitph_ph1_60": 1.605,
+  "by_dam": {
+   "LGR": 0.198,
+   "LGS": 0.299,
+   "LMN": 0.081,
+   "IHR": 0.14,
+   "MCN": 0.196,
+   "JDA": 0.095,
+   "TDA": 0.172,
+   "BON": 0.322
+  },
+  "lgr_flow_kcfs": 55.2,
+  "lgr_spill_pct": 35.1
+ },
+ "2017": {
+  "pitph": 1.673,
+  "pitph_ph1_20": 1.585,
+  "pitph_ph1_60": 1.776,
+  "by_dam": {
+   "LGR": 0.198,
+   "LGS": 0.285,
+   "LMN": 0.156,
+   "IHR": 0.145,
+   "MCN": 0.23,
+   "JDA": 0.21,
+   "TDA": 0.127,
+   "BON": 0.323
+  },
+  "lgr_flow_kcfs": 113.1,
+  "lgr_spill_pct": 35.1
+ },
+ "2018": {
+  "pitph": 1.442,
+  "pitph_ph1_20": 1.35,
+  "pitph_ph1_60": 1.547,
+  "by_dam": {
+   "LGR": 0.191,
+   "LGS": 0.262,
+   "LMN": 0.169,
+   "IHR": 0.087,
+   "MCN": 0.177,
+   "JDA": 0.118,
+   "TDA": 0.106,
+   "BON": 0.331
+  },
+  "lgr_flow_kcfs": 86.8,
+  "lgr_spill_pct": 36.2
+ },
+ "2019": {
+  "pitph": 1.391,
+  "pitph_ph1_20": 1.297,
+  "pitph_ph1_60": 1.499,
+  "by_dam": {
+   "LGR": 0.181,
+   "LGS": 0.218,
+   "LMN": 0.171,
+   "IHR": 0.136,
+   "MCN": 0.101,
+   "JDA": 0.053,
+   "TDA": 0.193,
+   "BON": 0.339
+  },
+  "lgr_flow_kcfs": 85.1,
+  "lgr_spill_pct": 37.9
+ },
+ "2020": {
+  "pitph": 1.275,
+  "pitph_ph1_20": 1.157,
+  "pitph_ph1_60": 1.403,
+  "by_dam": {
+   "LGR": 0.115,
+   "LGS": 0.121,
+   "LMN": 0.065,
+   "IHR": 0.088,
+   "MCN": 0.135,
+   "JDA": 0.08,
+   "TDA": 0.257,
+   "BON": 0.414
+  },
+  "lgr_flow_kcfs": 91.2,
+  "lgr_spill_pct": 51.2
+ },
+ "2021": {
+  "pitph": 0.896,
+  "pitph_ph1_20": 0.826,
+  "pitph_ph1_60": 0.979,
+  "by_dam": {
+   "LGR": 0.09,
+   "LGS": 0.082,
+   "LMN": 0.034,
+   "IHR": 0.114,
+   "MCN": 0.087,
+   "JDA": 0.032,
+   "TDA": 0.188,
+   "BON": 0.268
+  },
+  "lgr_flow_kcfs": 49.6,
+  "lgr_spill_pct": 58.3
+ },
+ "2022": {
+  "pitph": 1.221,
+  "pitph_ph1_20": 1.123,
+  "pitph_ph1_60": 1.334,
+  "by_dam": {
+   "LGR": 0.154,
+   "LGS": 0.151,
+   "LMN": 0.115,
+   "IHR": 0.104,
+   "MCN": 0.137,
+   "JDA": 0.097,
+   "TDA": 0.111,
+   "BON": 0.352
+  },
+  "lgr_flow_kcfs": 106.9,
+  "lgr_spill_pct": 42.6
+ },
+ "2023": {
+  "pitph": 0.898,
+  "pitph_ph1_20": 0.838,
+  "pitph_ph1_60": 0.97,
+  "by_dam": {
+   "LGR": 0.114,
+   "LGS": 0.135,
+   "LMN": 0.084,
+   "IHR": 0.068,
+   "MCN": 0.063,
+   "JDA": 0.027,
+   "TDA": 0.166,
+   "BON": 0.241
+  },
+  "lgr_flow_kcfs": 78.8,
+  "lgr_spill_pct": 51.5
+ },
+ "2024": {
+  "pitph": 0.708,
+  "pitph_ph1_20": 0.658,
+  "pitph_ph1_60": 0.768,
+  "by_dam": {
+   "LGR": 0.057,
+   "LGS": 0.077,
+   "LMN": 0.025,
+   "IHR": 0.059,
+   "MCN": 0.064,
+   "JDA": 0.043,
+   "TDA": 0.174,
+   "BON": 0.211
+  },
+  "lgr_flow_kcfs": 63.9,
+  "lgr_spill_pct": 71.3
+ },
+ "2025": {
+  "pitph": 0.651,
+  "pitph_ph1_20": 0.615,
+  "pitph_ph1_60": 0.694,
+  "by_dam": {
+   "LGR": 0.057,
+   "LGS": 0.079,
+   "LMN": 0.027,
+   "IHR": 0.062,
+   "MCN": 0.064,
+   "JDA": 0.033,
+   "TDA": 0.158,
+   "BON": 0.171
+  },
+  "lgr_flow_kcfs": 55.9,
+  "lgr_spill_pct": 71.4
+ },
+ "2026": {
+  "pitph": 0.693,
+  "pitph_ph1_20": 0.653,
+  "pitph_ph1_60": 0.741,
+  "by_dam": {
+   "LGR": 0.064,
+   "LGS": 0.095,
+   "LMN": 0.03,
+   "IHR": 0.084,
+   "MCN": 0.062,
+   "JDA": 0.013,
+   "TDA": 0.162,
+   "BON": 0.184
+  },
+  "lgr_flow_kcfs": 44.9,
+  "lgr_spill_pct": 67.9
+ }
+}

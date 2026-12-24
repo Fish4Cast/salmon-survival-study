@@ -38,6 +38,8 @@ python3 -I ocean_model.py        # builds ocean_years.csv from the raw inputs in
 python3 -I mgmt.py               # CSS transport ratios by conditions (mgmt.json)
 python3 -I pitph_models.py       # v2.0: spill (LGR %) vs powerhouse-passage comparisons
 # timing/: within-season barged vs in-river curve, smolt years 2019-2023 (PTAGIS; see timing/README.md)
+python3 -I pitph_sub.py          # v2.0: subyearling (fall Chinook) powerhouse passages, CSS 2023 Table 8.4, May 20 - Jul 15
+python3 -I fall_chinook.py <CSS 2026 report text>  # v2.0: stand-alone wild fall Chinook record (descriptive) -> fall_chinook.json
 python3 -I report_analysis.py    # correlations, tiered Model A fits, leave-one-out skill
 python3 -I mgmt_model.py         # Model B stage fits and multipliers
 python3 -I combo.py              # Model A x Model B by year
