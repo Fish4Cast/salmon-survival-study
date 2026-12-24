@@ -1,0 +1,9 @@
+Measure,"Chinook, full fit","Chinook, held out","Steelhead, full fit","Steelhead, held out"
+Years,30,30,27,27
+Typical miss,×/÷ 1.49,×/÷ 1.58,×/÷ 1.45,×/÷ 1.54
+Median miss,27%,29%,20%,22%
+Bias,+1%,+3%,-4%,-4%
+Correlation (log scale),0.66,0.53,0.77,0.66
+Within ±1 SD,70%,67%,70%,59%
+Within ±2 SD,97%,97%,96%,96%
+Right side of the median year,67%,63%,74%,70%

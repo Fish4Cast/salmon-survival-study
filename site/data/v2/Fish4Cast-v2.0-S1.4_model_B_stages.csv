@@ -1,0 +1,7 @@
+Species,Stage,Scale,Terms,Coefficients,n,Years,Fit R²,Leave-one-out R²,Residual SD
+Chinook,In-river survival (SR),logit,"intercept, T, PITPH","+3.3036, -0.2503, -0.0196",29,1994–2023,0.17,-0.34,0.559
+Chinook,Barging after-effect (D),log,"intercept, Flow","+0.6239, -0.0091",30,1994–2023,0.23,0.08,0.475
+Chinook,Ocean and adult (Soa),log,"intercept, J","-5.4740, +6.1106",26,1998–2023,0.40,0.30,0.638
+Steelhead,In-river survival (SR),logit,"intercept, Flow, T, PITPH","+0.5486, +0.0167, -0.1323, -0.2899",26,1997–2023,0.74,0.47,0.472
+Steelhead,Barging after-effect (D),log,intercept,+0.1079,27,1997–2023,0.00,-0.08,0.624
+Steelhead,Ocean and adult (Soa),log,"intercept, J","-5.1298, +5.2264",26,1998–2023,0.31,0.23,0.663

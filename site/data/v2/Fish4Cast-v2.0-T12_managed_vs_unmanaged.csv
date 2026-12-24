@@ -1,0 +1,6 @@
+Springs,Chinook years,Chinook measured TIR (geometric mean),Steelhead years,Steelhead measured TIR (geometric mean)
+Low flow (<75 kcfs) or hot (>12.5 °C),7,2.54,6,3.52
+High flow (>105 kcfs) and cool (<12 °C),11,0.86,10,1.56
+Years Model B favors barging,23,1.35 (70% barged better),25,2.11 (88% barged better)
+Years Model B favors keeping fish in the river,6,0.86 (33% barged better),0,none
+Held-out Model B picked the mode that actually did better,29,18 of 29 years,25,22 of 25 years
