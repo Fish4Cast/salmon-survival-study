@@ -1,16 +1,16 @@
 cff-version: 1.2.0
 message: "If you use this study, its data or code, please cite it as below."
-title: "Forecasting Salmon and Steelhead Survival and How Better Management Can Change Outcomes"
+title: "Forecasting Survival of Wild Snake River Chinook Salmon and Steelhead and the Gains Available from Barging and Spill"
 type: report
 authors:
   - family-names: Stein
     given-names: Adam
     affiliation: "Fish4Cast (Caddis Holding Company, LLC)"
     email: hello@fish4cast.net
-date-released: 2026-12-22
-version: "1.0.1-review"
+date-released: 2026-12-24
+version: "2.0.0-review"
 doi: 10.5281/zenodo.25533998
 url: "https://salmon.rifflecompass.com"
 repository-code: "https://github.com/Fish4Cast/salmon-survival-study"
 license: ["MIT", "CC-BY-4.0"]
-keywords: [salmon, steelhead, Snake River, Columbia River, smolt-to-adult return, juvenile transportation, spill, forecasting]
+keywords: [salmon, steelhead, Snake River, Columbia River, smolt-to-adult return, juvenile transportation, spill, powerhouse passage, Comparative Survival Study, forecasting]

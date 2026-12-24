@@ -1,7 +1,7 @@
 """Snake River wild SAR (Lower Granite smolt -> Lower Granite adult) vs ocean and river conditions, by smolt year.
 
 Ocean entry is spring/summer of the smolt year. All indices are aligned to that year.
-Run: python3 -I ocean_model.py  (writes ocean_years.csv and ocean_results.json)
+Run: python3 -I ocean_model.py  (writes ocean_years.csv; prints exploratory correlations)
 """
 import csv, json, math, glob, os
 from collections import defaultdict
@@ -157,8 +157,7 @@ for esu, sp in (('SR_Ch1', 'Spring/summer Chinook'), ('SR_Sthd', 'Steelhead'), (
 
 
 # The two "all routes" Snake series use the CSS record (FPC; full tagged population incl. fish passing
-# undetected), v2.0: CSS 2026 draft report for every complete year (splice.py / css2026_extract.py). A detection-only rebuild
-# (sar98.py) badly undercounted 2001 and pre-2006 steelhead, so it is not used.
+# undetected), v2.0: CSS 2026 draft report for every complete year (splice.py / css2026_extract.py).
 _x = json.load(open(os.path.join(H, 'snake_sar.json')))
 for nm, key in (('Spring/summer Chinook', 'Spring/summer Chinook wild, all'), ('Steelhead', 'Steelhead wild, all')):
     R[key] = {int(y): v for y, v in _x[nm]['series'].items() if int(y) <= 2023}
@@ -214,7 +213,6 @@ with open(os.path.join(H, 'ocean_years.csv'), 'w', newline='') as fh:
     for y in allyears:
         if y < 1985: continue
         w.writerow([y] + [('%.3f' % (V[c] if c in V else R[c])[y]) if y in (V[c] if c in V else R[c]) else '' for c in cols])
-json.dump(out, open(os.path.join(H, 'ocean_results.json'), 'w'), indent=1)
 for rn in R:
     print('\n##', rn, len(R[rn]), 'yrs')
     for vn, (c, n) in sorted(out['corr'][rn].items(), key=lambda kv: -abs(kv[1][0]))[:9]:
@@ -235,4 +233,3 @@ for rn in R:
     print('##', rn)
     for k, m in out['models2'][rn].items():
         if m: print(f'  [{k}] {m["years"]} R2={m["r2"]} LOO={m["loo_r2"]} {m["std_coef"]}')
-json.dump(out, open(os.path.join(H, 'ocean_results.json'), 'w'), indent=1)

@@ -34,7 +34,7 @@
     }
     const h = M.history_inputs[y] || {};
     const out = {};
-    for (const k of ORDER) out[k] = { value: h[k] == null ? null : h[k], status: h[k] == null ? 'pending' : 'final', source: 'Study record (Appendix C, Table C.1)', as_of: null, sd: 0 };
+    for (const k of ORDER) out[k] = { value: h[k] == null ? null : h[k], status: h[k] == null ? 'pending' : 'final', source: 'Study record (Supplement S1, Table S1.1)', as_of: null, sd: 0 };
     return out;
   }
 

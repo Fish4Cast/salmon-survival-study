@@ -1,10 +1,27 @@
 {
-  "title": "Forecasting Salmon and Steelhead Survival and How Better Management Can Change Outcomes: paper, data, code and forecast app",
+  "title": "Forecasting Survival of Wild Snake River Chinook Salmon and Steelhead and the Gains Available from Barging and Spill: paper, data, code and forecast app",
   "upload_type": "publication",
   "publication_type": "report",
-  "description": "Independent study of wild Snake River spring/summer Chinook and steelhead smolt-to-adult survival (1994-2023). Model A forecasts survival from ocean and river conditions; Model B adds the best barging and spill choice for each spring using the Comparative Survival Study life-stage split. Includes the paper (draft for peer review), the data tables in Appendix C, the validation against historical outcomes in Appendix D, the analysis scripts, the daily data pipeline and the live forecast app (https://salmon.rifflecompass.com). Not yet peer reviewed.",
-  "creators": [{"name": "Stein, Adam", "affiliation": "Fish4Cast (Caddis Holding Company, LLC)"}],
-  "keywords": ["salmon", "steelhead", "Snake River", "Columbia River", "smolt-to-adult return", "juvenile transportation", "spill", "forecasting"],
+  "description": "Independent study of wild Snake River spring/summer Chinook and steelhead smolt-to-adult survival (1994-2023). Version 2.0 rebuilds every result on the Comparative Survival Study 2026 draft annual report (Fish Passage Center) for every complete smolt year, and measures spill as powerhouse passages at all eight dams (CSS 2023 Chapter 8 equations). Model A forecasts survival from ocean and river conditions; Model B adds the best barging and spill choice for each spring using the CSS life-stage split. Includes the paper (draft for peer review), supplement data tables (S1, S2) as CSV, a within-season analysis of the barging benefit from PTAGIS tag records (2019-2023), a descriptive wild fall Chinook record, the analysis and independent verification scripts, the daily data pipeline and the live forecast app (https://salmon.rifflecompass.com). Not yet peer reviewed. Supersedes versions 1.x, which used the CSS 2021 report.",
+  "creators": [
+    {
+      "name": "Stein, Adam",
+      "affiliation": "Fish4Cast (Caddis Holding Company, LLC)"
+    }
+  ],
+  "keywords": [
+    "salmon",
+    "steelhead",
+    "Snake River",
+    "Columbia River",
+    "smolt-to-adult return",
+    "juvenile transportation",
+    "spill",
+    "forecasting",
+    "powerhouse passage",
+    "Comparative Survival Study"
+  ],
   "license": "cc-by-4.0",
-  "access_right": "open"
+  "access_right": "open",
+  "version": "2.0.0-review"
 }
