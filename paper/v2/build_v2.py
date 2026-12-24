@@ -190,7 +190,7 @@ for k in ('Chinook', 'Steelhead'):
     mb = [v['mult_best'] for v in ys.values()]; mp = [v['mult_poor'] for v in ys.values()]; rr = [v['mult_best'] / v['mult_poor'] for v in ys.values()]
     V[f'{p}_best_lo'] = f'{(min(mb) - 1) * 100:.0f}%'; V[f'{p}_best_hi'] = f'{(max(mb) - 1) * 100:.0f}%'; V[f'{p}_best_med'] = f'{(st.median(mb) - 1) * 100:.0f}%'
     V[f'{p}_poor_lo'] = P(min(mp)); V[f'{p}_poor_hi'] = P(max(mp)); V[f'{p}_poor_med'] = P(st.median(mp))
-    V[f'{p}_bp_med'] = P(st.median(rr), 1); V[f'{p}_bp_max'] = P(max(rr), 1); V[f'{p}_bp_max_y'] = max(ys, key=lambda y: ys[y]['mult_best'] / ys[y]['mult_poor'])
+    V[f'{p}_bp_med'] = P(st.median(rr), 2); V[f'{p}_bp_max'] = P(max(rr), 1); V[f'{p}_bp_max_y'] = max(ys, key=lambda y: ys[y]['mult_best'] / ys[y]['mult_poor'])
     V[f'{p}_cost_poor'] = f'{(1 - st.median(mp)) * 100:.0f}%'
     river = sorted(int(y) for y, v in ys.items() if not v['best_mode'].startswith('barge'))
     V[f'{p}_river_years'] = ', '.join(map(str, river)) if river else 'none'; V[f'{p}_river_n'] = len(river); V[f'{p}_years_n'] = len(ys)
@@ -231,7 +231,7 @@ for k in ('Chinook', 'Steelhead'):
     V[f'{p}_ho_factor'] = P(h['typical_factor']); V[f'{p}_ho_2sd'] = pct(h['within_2sd']); V[f'{p}_ho_bias'] = bias(h['mean_log_error'])
     V[f'{p}_out2sd'] = ', '.join(str(o['year']) for o in VAL['model_A'][k]['outside_2sd_held_out'])
     b = VAL['model_B'][k]
-    V[f'{p}_mode_agree'] = b['mode_call']['held_out_agree']; V[f'{p}_mode_n'] = b['mode_call']['years']
+    V[f'{p}_barge_better'] = b['mode_call']['barged_better_actual']; V[f'{p}_mode_agree'] = b['mode_call']['held_out_agree']; V[f'{p}_mode_n'] = b['mode_call']['years']
     oc = b['observed_TIR_by_conditions']; V[f'{p}_obs_lowhot'] = P(oc['low flow (<75 kcfs) or hot (>12.5C)']['geomean'], 1); V[f'{p}_obs_lowhot_n'] = oc['low flow (<75 kcfs) or hot (>12.5C)']['years']
     V[f'{p}_obs_cool'] = P(oc['high flow (>105) and cool (<12C)']['geomean']); V[f'{p}_obs_cool_n'] = oc['high flow (>105) and cool (<12C)']['years']
     V[f'{p}_tir_srlog'] = P(b['SR']['app_full_fit']['r_log'])
@@ -498,7 +498,7 @@ if __name__ == '__main__' and len(sys.argv) > 1:
     # renumber main tables in order of first appearance of their captions
     order = [int(m.group(1)) for m in re.finditer(r'^\*\*Table (\d+)\.\*\*', t, flags=re.M)]
     remap = {old: new for new, old in enumerate(order, 1)}
-    t = re.sub(r'(?<![S\d.])(Tables? )(\d+)(?![.\d])((?:,? and |, )(\d+)(?![.\d]))?', lambda m: m.group(1) + str(remap[int(m.group(2))]) + (m.group(3).replace(m.group(4), str(remap[int(m.group(4))])) if m.group(3) else ''), t)
+    t = re.sub(r'(?<![S\d.])(Tables? )(\d+)(?!\d|\.\d)((?:,? and |, )(\d+)(?!\d|\.\d))?', lambda m: m.group(1) + str(remap[int(m.group(2))]) + (m.group(3).replace(m.group(4), str(remap[int(m.group(4))])) if m.group(3) else ''), t)
     print('table remap', remap)
     open(sys.argv[2], 'w').write(t); json.dump(V, open('values.json', 'w'), indent=1, default=str)
     print('wrote', sys.argv[2], len(t.split()), 'words')

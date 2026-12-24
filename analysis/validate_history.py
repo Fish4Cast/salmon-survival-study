@@ -92,8 +92,13 @@ for sp in ('Chinook', 'Steelhead'):
         cols = st_[stage]['cols']
         get = lambda y, c: HI[y]['pitph_' + sp.lower()] if c == 'pitph' else HI[y][c]   # v2.0: species-specific powerhouse passages
         return np.array([[get(y, c) for c in cols] for y in ys]) if cols else np.empty((len(ys), 0))
-    ySR = np.array([logit(css[sp][str(y)]['SR']) for y in yrs]); yD = np.array([math.log(css[sp][str(y)]['D']) for y in yrs])
-    lSR = loo_pred(design('sr', yrs), ySR); lD = loo_pred(design('d', yrs), yD)
+    ySR = np.array([logit(css[sp][str(y)]['SR']) for y in yrs])
+    lSR = loo_pred(design('sr', yrs), ySR)
+    # v2.0 (verification fix, Dec 24): the D stage is refit on every year it can use, as in mgmt_model.py
+    # (Chinook D needs only flow, so 2021 stays in its fit), not only the years with a full Model B row.
+    ysD = sorted(int(y) for y in css[sp] if int(y) <= 2023 and all(HI.get(int(y), {}).get(c) is not None for c in st_['d']['cols']))
+    lDall = dict(zip(ysD, loo_pred(design('d', ysD), np.array([math.log(css[sp][str(y)]['D']) for y in ysD]))))
+    lD = [lDall[y] for y in yrs]
     rows = []
     for i, y in enumerate(yrs):
         c = css[sp][str(y)]; b = app[sp][str(y)]['modelB']
@@ -102,7 +107,7 @@ for sp in ('Chinook', 'Steelhead'):
         rows.append({'year': y, 'pT': c['pT'], 'spill': HI[y]['lwg_spill'], 'flow': HI[y]['lwg_flow'], 'temp': HI[y]['lwg_temp'],
                      'S_actual': c['sys'], 'S_app': round(b['S'], 3), 'S_held': round(Sh, 3),
                      'SR_actual': c['SR'], 'SR_app': round(b['SR'], 3), 'D_actual': c['D'], 'D_app': round(b['D'], 3),
-                     'TIR_actual': tir[sp].get(str(y)), 'TIR_app': round(b['TIR'], 2), 'TIR_held': round(M['barge_survival'] * Dh / SRh, 2),
+                     'TIR_actual': tir[sp].get(str(y)), 'TIR_app': round(b['TIR'], 2), 'TIR_held': round(M['barge_survival'] * Dh / SRh, 4),
                      'app_best_mode': b['best']})
     res = {}
     for key, lab in (('S', 'system survival under actual operations'), ('SR', 'in-river survival'), ('D', 'barging after-effect D')):
