@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23 14:18",
+ "generated_utc": "2026-12-24 14:13",
  "target_year": 2027,
  "years": {
   "2025": {
@@ -410,12 +410,12 @@
     }
    ],
    "copepods_south": {
-    "value": null,
+    "value": -0.2212,
     "sd": null,
-    "status": "pending",
+    "status": "final",
     "source": "NOAA CCIEA, Newport NH05 southern copepod biomass anomaly",
-    "as_of": null,
-    "note": "posts after the May\u2013September season"
+    "as_of": "2025-09",
+    "note": "May\u2013Sep mean (5 months)"
    },
    "jsoes": {
     "value": null,
@@ -860,12 +860,12 @@
     "note": "first month (December) not yet posted"
    },
    "lwg_flow": {
-    "value": 86.8756,
+    "value": 87.2132,
     "sd": 25.02,
     "status": "projected",
     "source": "NOAA NWRFC water-supply forecast (ESP), Lower Granite",
-    "as_of": "2026-12-22",
-    "note": "from the Apr\u2013Sep forecast 18,848 kaf (50%), calibrated on 14 years of forecasts issued by 01-01 (\u00b125 kcfs)"
+    "as_of": "2026-12-23",
+    "note": "from the Apr\u2013Sep forecast 18,962 kaf (50%), calibrated on 14 years of forecasts issued by 01-01 (\u00b125 kcfs)"
    },
    "lwg_temp": {
     "value": 11.85,
@@ -904,18 +904,17 @@
  },
  "water_supply_forecast": {
   "2027": {
-   "issued": "2026-12-22",
-   "min": 11700.0,
-   "p90": 13433.8,
-   "p75": 15695.8,
-   "p50": 18848.3,
-   "p25": 22047.5,
-   "p10": 24142.4,
-   "max": 27906.5
+   "issued": "2026-12-23",
+   "min": 11824.5,
+   "p90": 13485.4,
+   "p75": 16008.9,
+   "p50": 18961.5,
+   "p25": 22085.7,
+   "p10": 24287.4,
+   "max": 28051.6
   }
  },
  "errors": [
-  "https://oceanview.pfeg.noaa.gov/erddap/tabledap/cciea_EI_COP.csv?time,biomass_anomaly,cohort&time%3E=2025-01-01&cohort=%22NH05%20SouthernBiomassAnomaly%22: HTTP Error 404: Not Found",
   "https://oceanview.pfeg.noaa.gov/erddap/tabledap/cciea_EI_FBN.csv?time,mean_density,species_group&time%3E=2025-01-01&species_group=%22Yearling%20Chinook%22: HTTP Error 404: Not Found"
  ]
 }
