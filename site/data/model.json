@@ -1,5 +1,6 @@
 {
- "version": "study v1.0 (December 2026)",
+ "version": "study v2.0 draft (CSS 2026 record, powerhouse passages; December 2026)",
+ "fit_years": "1994-2023",
  "species": {
   "Chinook": {
    "tiers": [
@@ -9,14 +10,14 @@
       "jsoes",
       "copepods_south"
      ],
-     "intercept": -1.0105,
+     "intercept": -1.0354,
      "coef": [
-      3.7177,
-      -0.9987
+      3.9255,
+      -1.0067
      ],
-     "resid_sd": 0.54,
-     "fit_r2": 0.5,
-     "loo_r2": 0.29,
+     "resid_sd": 0.544,
+     "fit_r2": 0.51,
+     "loo_r2": 0.31,
      "n": 26,
      "years": "1998-2023"
     },
@@ -25,13 +26,13 @@
      "inputs": [
       "jsoes"
      ],
-     "intercept": -1.3459,
+     "intercept": -1.3735,
      "coef": [
-      5.5608
+      5.7833
      ],
-     "resid_sd": 0.574,
-     "fit_r2": 0.41,
-     "loo_r2": 0.31,
+     "resid_sd": 0.579,
+     "fit_r2": 0.42,
+     "loo_r2": 0.32,
      "n": 26,
      "years": "1998-2023"
     },
@@ -40,13 +41,13 @@
      "inputs": [
       "pdo_winter"
      ],
-     "intercept": -0.5182,
+     "intercept": -0.4978,
      "coef": [
-      -0.3166
+      -0.3159
      ],
-     "resid_sd": 0.656,
+     "resid_sd": 0.667,
      "fit_r2": 0.2,
-     "loo_r2": 0.09,
+     "loo_r2": 0.08,
      "n": 30,
      "years": "1994-2023"
     }
@@ -54,60 +55,62 @@
    "stages": {
     "soa": {
      "b": [
-      -5.680654231627,
-      6.690144709513421
+      -5.473958930077742,
+      6.11055502548258
      ],
      "cols": [
       "jsoes"
      ],
-     "r2": 0.48,
-     "loo": 0.38,
-     "n": 21,
-     "years": "1998-2018"
+     "r2": 0.4,
+     "loo": 0.3,
+     "n": 26,
+     "years": "1998-2023"
     },
     "sr": {
      "b": [
-      2.3397877220596968,
-      -0.24537802318137836,
-      0.02117125575291512
+      3.303646909228896,
+      -0.25033489686026345,
+      -0.019640268024700126
      ],
      "cols": [
       "lwg_temp",
-      "lwg_spill"
+      "pitph"
      ],
-     "r2": 0.48,
-     "loo": 0.27,
-     "n": 25,
-     "years": "1994-2018"
+     "r2": 0.17,
+     "loo": -0.34,
+     "n": 29,
+     "years": "1994-2023"
     },
     "d": {
      "b": [
-      0.47414698117063336,
-      -0.008477660167477188
+      0.623925348693615,
+      -0.009090001601522263
      ],
      "cols": [
       "lwg_flow"
      ],
-     "r2": 0.22,
+     "r2": 0.23,
      "loo": 0.08,
-     "n": 25,
-     "years": "1994-2018"
+     "n": 30,
+     "years": "1994-2023"
     }
    },
-   "avg_pT": 0.5592,
-   "avg_spill": 28.6954,
-   "spill_max_fit": 39.499,
-   "median_sar": 0.667,
+   "avg_pT": 0.5123333333333333,
+   "avg_spill": 33.114,
+   "spill_max_fit": 64.03,
+   "avg_pitph": 2.73,
+   "pitph_min_fit": 0.68,
+   "median_sar": 0.72,
    "history": {
-    "1994": 0.43,
+    "1994": 0.57,
     "1995": 0.35,
     "1996": 0.42,
-    "1997": 1.73,
+    "1997": 1.72,
     "1998": 1.21,
     "1999": 2.39,
-    "2000": 1.71,
-    "2001": 1.27,
-    "2002": 0.92,
+    "2000": 1.68,
+    "2001": 1.28,
+    "2002": 0.91,
     "2003": 0.34,
     "2004": 0.52,
     "2005": 0.22,
@@ -122,14 +125,15 @@
     "2014": 0.52,
     "2015": 0.23,
     "2016": 0.34,
-    "2017": 0.17,
+    "2017": 0.13,
     "2018": 0.44,
-    "2019": 0.52,
-    "2020": 1.506,
-    "2021": 0.595,
-    "2022": 0.645,
-    "2023": 0.693
-   }
+    "2019": 0.79,
+    "2020": 1.37,
+    "2021": 0.78,
+    "2022": 0.65,
+    "2023": 0.7
+   },
+   "pitph_max_fit": 7.738
   },
   "Steelhead": {
    "tiers": [
@@ -139,13 +143,13 @@
       "copepods_south",
       "lwg_temp"
      ],
-     "intercept": 3.193,
+     "intercept": 3.1363,
      "coef": [
-      -1.8965,
-      -0.2542
+      -1.842,
+      -0.2499
      ],
-     "resid_sd": 0.518,
-     "fit_r2": 0.63,
+     "resid_sd": 0.495,
+     "fit_r2": 0.64,
      "loo_r2": 0.48,
      "n": 26,
      "years": "1997-2023"
@@ -156,14 +160,14 @@
       "pdo_winter",
       "lwg_temp"
      ],
-     "intercept": 4.1281,
+     "intercept": 4.1436,
      "coef": [
-      -0.3456,
-      -0.3538
+      -0.3247,
+      -0.3547
      ],
-     "resid_sd": 0.596,
+     "resid_sd": 0.576,
      "fit_r2": 0.51,
-     "loo_r2": 0.33,
+     "loo_r2": 0.31,
      "n": 26,
      "years": "1997-2023"
     },
@@ -172,13 +176,13 @@
      "inputs": [
       "pdo_winter"
      ],
-     "intercept": -0.0446,
+     "intercept": -0.0478,
      "coef": [
-      -0.4955
+      -0.4691
      ],
-     "resid_sd": 0.642,
-     "fit_r2": 0.4,
-     "loo_r2": 0.25,
+     "resid_sd": 0.644,
+     "fit_r2": 0.37,
+     "loo_r2": 0.21,
      "n": 27,
      "years": "1997-2023"
     }
@@ -186,59 +190,61 @@
    "stages": {
     "soa": {
      "b": [
-      -5.079951222375968,
-      5.353127882035027
+      -5.129821507656852,
+      5.226396201442682
      ],
      "cols": [
       "jsoes"
      ],
-     "r2": 0.35,
-     "loo": 0.26,
-     "n": 21,
-     "years": "1998-2018"
+     "r2": 0.31,
+     "loo": 0.23,
+     "n": 26,
+     "years": "1998-2023"
     },
     "sr": {
      "b": [
-      -0.8175887347387263,
-      0.008562448561087893,
-      -0.15818590944479521,
-      0.054623502849263005
+      0.5486327762210749,
+      0.016685317882476906,
+      -0.13230630860052758,
+      -0.2898905998656651
      ],
      "cols": [
       "lwg_flow",
       "lwg_temp",
-      "lwg_spill"
+      "pitph"
      ],
-     "r2": 0.71,
-     "loo": 0.48,
-     "n": 22,
-     "years": "1997-2018"
+     "r2": 0.74,
+     "loo": 0.47,
+     "n": 26,
+     "years": "1997-2023"
     },
     "d": {
      "b": [
-      -0.031877262104836705
+      0.10794796612925497
      ],
      "cols": [],
      "r2": 0.0,
-     "loo": -0.1,
-     "n": 22,
-     "years": "1997-2018"
+     "loo": -0.08,
+     "n": 27,
+     "years": "1997-2023"
     }
    },
-   "avg_pT": 0.5986363636363636,
-   "avg_spill": 29.796136363636364,
-   "spill_max_fit": 39.499,
-   "median_sar": 1.38,
+   "avg_pT": 0.5311111111111111,
+   "avg_spill": 34.50185185185185,
+   "spill_max_fit": 64.03,
+   "avg_pitph": 2.3,
+   "pitph_min_fit": 0.47,
+   "median_sar": 1.39,
    "history": {
-    "1997": 1.16,
+    "1997": 1.07,
     "1998": 0.3,
-    "1999": 2.84,
-    "2000": 2.66,
-    "2001": 2.47,
-    "2002": 2.14,
+    "1999": 2.75,
+    "2000": 2.67,
+    "2001": 2.5,
+    "2002": 2.08,
     "2003": 1.57,
     "2004": 0.85,
-    "2005": 0.8,
+    "2005": 0.79,
     "2006": 1.14,
     "2007": 2.57,
     "2008": 3.21,
@@ -251,13 +257,14 @@
     "2015": 0.1,
     "2016": 0.78,
     "2017": 0.74,
-    "2018": 1.38,
-    "2019": 0.271,
-    "2020": 1.523,
-    "2021": 0.712,
-    "2022": 2.377,
-    "2023": 1.329
-   }
+    "2018": 1.39,
+    "2019": 0.39,
+    "2020": 1.52,
+    "2021": 0.52,
+    "2022": 2.15,
+    "2023": 1.0
+   },
+   "pitph_max_fit": 7.738
   }
  },
  "modes": {
@@ -675,7 +682,19 @@
    "lwg_flow": 65.225,
    "lwg_spill": 17.431,
    "jsoes": null,
-   "copepods_south": null
+   "copepods_south": null,
+   "dam_flows": {
+    "LGR": 71.58,
+    "LGS": 71.8017,
+    "LMN": 69.2979,
+    "IHR": 72.1845,
+    "MCN": 184.3353,
+    "JDA": 192.3736,
+    "TDA": 188.2557,
+    "BON": 196.014
+   },
+   "pitph_chinook": 5.641,
+   "pitph_steelhead": 5.89
   },
   "1995": {
    "pdo_winter": -0.65,
@@ -683,7 +702,19 @@
    "lwg_flow": 102.591,
    "lwg_spill": 10.479,
    "jsoes": null,
-   "copepods_south": null
+   "copepods_south": null,
+   "dam_flows": {
+    "LGR": 94.707,
+    "LGS": 94.01,
+    "LMN": 94.8211,
+    "IHR": 94.7717,
+    "MCN": 228.9562,
+    "JDA": 238.616,
+    "TDA": 235.3872,
+    "BON": 245.3223
+   },
+   "pitph_chinook": 4.882,
+   "pitph_steelhead": 4.858
   },
   "1996": {
    "pdo_winter": 0.828,
@@ -691,7 +722,19 @@
    "lwg_flow": 136.434,
    "lwg_spill": 33.96,
    "jsoes": null,
-   "copepods_south": 0.078
+   "copepods_south": 0.078,
+   "dam_flows": {
+    "LGR": 123.9487,
+    "LGS": 119.2874,
+    "LMN": 122.8,
+    "IHR": 121.6851,
+    "MCN": 341.1989,
+    "JDA": 357.4709,
+    "TDA": 346.2702,
+    "BON": 356.5304
+   },
+   "pitph_chinook": 3.026,
+   "pitph_steelhead": 3.312
   },
   "1997": {
    "pdo_winter": 0.273,
@@ -699,7 +742,19 @@
    "lwg_flow": 167.444,
    "lwg_spill": 35.33,
    "jsoes": null,
-   "copepods_south": 0.098
+   "copepods_south": 0.098,
+   "dam_flows": {
+    "LGR": 162.7291,
+    "LGS": 157.1621,
+    "LMN": 164.8009,
+    "IHR": 160.9715,
+    "MCN": 417.4453,
+    "JDA": 440.8681,
+    "TDA": 428.1387,
+    "BON": 429.8481
+   },
+   "pitph_chinook": 2.876,
+   "pitph_steelhead": 3.258
   },
   "1998": {
    "pdo_winter": 1.212,
@@ -707,7 +762,19 @@
    "lwg_flow": 121.102,
    "lwg_spill": 28.028,
    "jsoes": 0.094,
-   "copepods_south": 0.587
+   "copepods_south": 0.587,
+   "dam_flows": {
+    "LGR": 117.4853,
+    "LGS": 112.9487,
+    "LMN": 115.7615,
+    "IHR": 121.743,
+    "MCN": 269.4889,
+    "JDA": 282.8449,
+    "TDA": 276.6019,
+    "BON": 284.5847
+   },
+   "pitph_chinook": 2.669,
+   "pitph_steelhead": 2.714
   },
   "1999": {
    "pdo_winter": -1.028,
@@ -715,7 +782,19 @@
    "lwg_flow": 116.901,
    "lwg_spill": 36.45,
    "jsoes": 0.286,
-   "copepods_south": -0.244
+   "copepods_south": -0.244,
+   "dam_flows": {
+    "LGR": 110.4843,
+    "LGS": 105.7147,
+    "LMN": 110.3449,
+    "IHR": 114.1813,
+    "MCN": 276.3466,
+    "JDA": 287.7496,
+    "TDA": 282.8672,
+    "BON": 293.7343
+   },
+   "pitph_chinook": 3.183,
+   "pitph_steelhead": 3.08
   },
   "2000": {
    "pdo_winter": -1.515,
@@ -723,7 +802,19 @@
    "lwg_flow": 86.431,
    "lwg_spill": 29.787,
    "jsoes": 0.225,
-   "copepods_south": -0.22
+   "copepods_south": -0.22,
+   "dam_flows": {
+    "LGR": 90.0913,
+    "LGS": 86.896,
+    "LMN": 89.0002,
+    "IHR": 94.0213,
+    "MCN": 269.9815,
+    "JDA": 275.9723,
+    "TDA": 271.9113,
+    "BON": 286.0945
+   },
+   "pitph_chinook": 3.006,
+   "pitph_steelhead": 2.825
   },
   "2001": {
    "pdo_winter": 0.015,
@@ -731,7 +822,19 @@
    "lwg_flow": 51.725,
    "lwg_spill": 0.0,
    "jsoes": 0.122,
-   "copepods_south": -0.228
+   "copepods_south": -0.228,
+   "dam_flows": {
+    "LGR": 54.6428,
+    "LGS": 55.4338,
+    "LMN": 58.0606,
+    "IHR": 57.0943,
+    "MCN": 122.4219,
+    "JDA": 126.3966,
+    "TDA": 126.4106,
+    "BON": 135.7366
+   },
+   "pitph_chinook": 7.738,
+   "pitph_steelhead": 7.738
   },
   "2002": {
    "pdo_winter": -1.08,
@@ -739,7 +842,19 @@
    "lwg_flow": 85.24,
    "lwg_spill": 36.505,
    "jsoes": 0.233,
-   "copepods_south": -0.243
+   "copepods_south": -0.243,
+   "dam_flows": {
+    "LGR": 80.2147,
+    "LGS": 77.5981,
+    "LMN": 81.2234,
+    "IHR": 83.5274,
+    "MCN": 244.0477,
+    "JDA": 247.2472,
+    "TDA": 241.6126,
+    "BON": 254.2253
+   },
+   "pitph_chinook": 3.174,
+   "pitph_steelhead": 2.95
   },
   "2003": {
    "pdo_winter": 1.315,
@@ -747,7 +862,19 @@
    "lwg_flow": 95.163,
    "lwg_spill": 29.78,
    "jsoes": 0.204,
-   "copepods_south": 0.077
+   "copepods_south": 0.077,
+   "dam_flows": {
+    "LGR": 87.5232,
+    "LGS": 86.2481,
+    "LMN": 84.866,
+    "IHR": 89.4591,
+    "MCN": 229.8943,
+    "JDA": 230.1579,
+    "TDA": 229.3826,
+    "BON": 249.8634
+   },
+   "pitph_chinook": 2.611,
+   "pitph_steelhead": 2.623
   },
   "2004": {
    "pdo_winter": -0.378,
@@ -755,7 +882,19 @@
    "lwg_flow": 75.412,
    "lwg_spill": 20.266,
    "jsoes": 0.149,
-   "copepods_south": 0.191
+   "copepods_south": 0.191,
+   "dam_flows": {
+    "LGR": 68.8517,
+    "LGS": 68.9138,
+    "LMN": 72.2223,
+    "IHR": 73.7962,
+    "MCN": 210.1696,
+    "JDA": 197.8145,
+    "TDA": 201.5404,
+    "BON": 228.8053
+   },
+   "pitph_chinook": 3.469,
+   "pitph_steelhead": 3.248
   },
   "2005": {
    "pdo_winter": -0.025,
@@ -763,7 +902,19 @@
    "lwg_flow": 72.947,
    "lwg_spill": 7.084,
    "jsoes": 0.059,
-   "copepods_south": 0.534
+   "copepods_south": 0.534,
+   "dam_flows": {
+    "LGR": 75.0598,
+    "LGS": 74.1389,
+    "LMN": 75.8357,
+    "IHR": 77.2981,
+    "MCN": 203.0177,
+    "JDA": 199.7647,
+    "TDA": 198.1932,
+    "BON": 208.0517
+   },
+   "pitph_chinook": 4.356,
+   "pitph_steelhead": 3.807
   },
   "2006": {
    "pdo_winter": 0.02,
@@ -771,7 +922,19 @@
    "lwg_flow": 130.137,
    "lwg_spill": 37.311,
    "jsoes": 0.166,
-   "copepods_south": 0.059
+   "copepods_south": 0.059,
+   "dam_flows": {
+    "LGR": 135.9102,
+    "LGS": 133.9296,
+    "LMN": 136.8209,
+    "IHR": 138.4574,
+    "MCN": 333.9487,
+    "JDA": 331.3415,
+    "TDA": 326.8432,
+    "BON": 343.1981
+   },
+   "pitph_chinook": 3.532,
+   "pitph_steelhead": 3.267
   },
   "2007": {
    "pdo_winter": -0.73,
@@ -779,7 +942,19 @@
    "lwg_flow": 66.188,
    "lwg_spill": 31.891,
    "jsoes": 0.179,
-   "copepods_south": -0.084
+   "copepods_south": -0.084,
+   "dam_flows": {
+    "LGR": 69.7372,
+    "LGS": 67.4402,
+    "LMN": 68.2181,
+    "IHR": 69.57,
+    "MCN": 252.717,
+    "JDA": 244.8968,
+    "TDA": 240.9483,
+    "BON": 256.8921
+   },
+   "pitph_chinook": 2.6,
+   "pitph_steelhead": 2.368
   },
   "2008": {
    "pdo_winter": -1.272,
@@ -787,7 +962,19 @@
    "lwg_flow": 106.576,
    "lwg_spill": 39.163,
    "jsoes": 0.434,
-   "copepods_south": -0.246
+   "copepods_south": -0.246,
+   "dam_flows": {
+    "LGR": 97.4357,
+    "LGS": 94.8153,
+    "LMN": 95.2062,
+    "IHR": 99.5672,
+    "MCN": 258.3909,
+    "JDA": 260.0894,
+    "TDA": 252.7862,
+    "BON": 271.1317
+   },
+   "pitph_chinook": 2.112,
+   "pitph_steelhead": 1.781
   },
   "2009": {
    "pdo_winter": -1.74,
@@ -795,7 +982,19 @@
    "lwg_flow": 117.831,
    "lwg_spill": 26.147,
    "jsoes": 0.22,
-   "copepods_south": -0.198
+   "copepods_south": -0.198,
+   "dam_flows": {
+    "LGR": 112.2134,
+    "LGS": 106.8736,
+    "LMN": 110.9945,
+    "IHR": 113.2532,
+    "MCN": 263.5674,
+    "JDA": 264.6711,
+    "TDA": 256.9217,
+    "BON": 274.5974
+   },
+   "pitph_chinook": 2.901,
+   "pitph_steelhead": 2.566
   },
   "2010": {
    "pdo_winter": -0.092,
@@ -803,7 +1002,19 @@
    "lwg_flow": 84.809,
    "lwg_spill": 36.831,
    "jsoes": 0.245,
-   "copepods_south": 0.194
+   "copepods_south": 0.194,
+   "dam_flows": {
+    "LGR": 61.9745,
+    "LGS": 60.3415,
+    "LMN": 60.3977,
+    "IHR": 62.0115,
+    "MCN": 179.0062,
+    "JDA": 181.7287,
+    "TDA": 171.5736,
+    "BON": 187.0319
+   },
+   "pitph_chinook": 1.759,
+   "pitph_steelhead": 1.467
   },
   "2011": {
    "pdo_winter": -1.645,
@@ -811,7 +1022,19 @@
    "lwg_flow": 139.241,
    "lwg_spill": 33.126,
    "jsoes": 0.157,
-   "copepods_south": -0.153
+   "copepods_south": -0.153,
+   "dam_flows": {
+    "LGR": 126.563,
+    "LGS": 120.4764,
+    "LMN": 126.1436,
+    "IHR": 129.263,
+    "MCN": 331.6947,
+    "JDA": 344.2549,
+    "TDA": 331.1362,
+    "BON": 346.957
+   },
+   "pitph_chinook": 2.164,
+   "pitph_steelhead": 1.847
   },
   "2012": {
    "pdo_winter": -1.815,
@@ -819,7 +1042,19 @@
    "lwg_flow": 110.557,
    "lwg_spill": 30.483,
    "jsoes": 0.286,
-   "copepods_south": -0.198
+   "copepods_south": -0.198,
+   "dam_flows": {
+    "LGR": 114.5706,
+    "LGS": 109.1806,
+    "LMN": 114.05,
+    "IHR": 115.7983,
+    "MCN": 345.2572,
+    "JDA": 349.8147,
+    "TDA": 333.6019,
+    "BON": 358.8449
+   },
+   "pitph_chinook": 2.821,
+   "pitph_steelhead": 2.375
   },
   "2013": {
    "pdo_winter": -1.328,
@@ -827,7 +1062,19 @@
    "lwg_flow": 70.13,
    "lwg_spill": 31.702,
    "jsoes": 0.245,
-   "copepods_south": -0.214
+   "copepods_south": -0.214,
+   "dam_flows": {
+    "LGR": 71.8451,
+    "LGS": 70.5806,
+    "LMN": 72.8211,
+    "IHR": 73.606,
+    "MCN": 269.7662,
+    "JDA": 270.1626,
+    "TDA": 252.9317,
+    "BON": 274.26
+   },
+   "pitph_chinook": 2.244,
+   "pitph_steelhead": 1.806
   },
   "2014": {
    "pdo_winter": -0.432,
@@ -835,7 +1082,19 @@
    "lwg_flow": 96.849,
    "lwg_spill": 28.276,
    "jsoes": 0.216,
-   "copepods_south": -0.03
+   "copepods_south": -0.03,
+   "dam_flows": {
+    "LGR": 94.6015,
+    "LGS": 91.8457,
+    "LMN": 92.3198,
+    "IHR": 95.6334,
+    "MCN": 293.3755,
+    "JDA": 293.4428,
+    "TDA": 276.8045,
+    "BON": 298.9921
+   },
+   "pitph_chinook": 2.461,
+   "pitph_steelhead": 2.05
   },
   "2015": {
    "pdo_winter": 1.555,
@@ -843,7 +1102,19 @@
    "lwg_flow": 55.751,
    "lwg_spill": 37.345,
    "jsoes": 0.151,
-   "copepods_south": 0.402
+   "copepods_south": 0.402,
+   "dam_flows": {
+    "LGR": 56.9309,
+    "LGS": 55.0298,
+    "LMN": 56.3013,
+    "IHR": 57.0423,
+    "MCN": 178.7128,
+    "JDA": 176.6547,
+    "TDA": 161.6851,
+    "BON": 178.3083
+   },
+   "pitph_chinook": 1.598,
+   "pitph_steelhead": 1.334
   },
   "2016": {
    "pdo_winter": 0.973,
@@ -851,7 +1122,19 @@
    "lwg_flow": 87.885,
    "lwg_spill": 25.692,
    "jsoes": 0.105,
-   "copepods_south": 0.491
+   "copepods_south": 0.491,
+   "dam_flows": {
+    "LGR": 94.8989,
+    "LGS": 91.3189,
+    "LMN": 89.6006,
+    "IHR": 94.6802,
+    "MCN": 274.6419,
+    "JDA": 270.7198,
+    "TDA": 256.1436,
+    "BON": 276.9166
+   },
+   "pitph_chinook": 2.511,
+   "pitph_steelhead": 2.208
   },
   "2017": {
    "pdo_winter": 0.158,
@@ -859,7 +1142,19 @@
    "lwg_flow": 141.574,
    "lwg_spill": 39.499,
    "jsoes": 0.025,
-   "copepods_south": 0.304
+   "copepods_south": 0.304,
+   "dam_flows": {
+    "LGR": 138.1298,
+    "LGS": 134.793,
+    "LMN": 131.9832,
+    "IHR": 139.2757,
+    "MCN": 387.384,
+    "JDA": 393.4362,
+    "TDA": 379.533,
+    "BON": 400.9672
+   },
+   "pitph_chinook": 1.516,
+   "pitph_steelhead": 1.377
   },
   "2018": {
    "pdo_winter": -0.115,
@@ -867,7 +1162,19 @@
    "lwg_flow": 120.245,
    "lwg_spill": 34.819,
    "jsoes": 0.118,
-   "copepods_south": -0.01
+   "copepods_south": -0.01,
+   "dam_flows": {
+    "LGR": 126.5894,
+    "LGS": 121.8198,
+    "LMN": 121.6683,
+    "IHR": 128.157,
+    "MCN": 391.0317,
+    "JDA": 394.1798,
+    "TDA": 375.58,
+    "BON": 392.8655
+   },
+   "pitph_chinook": 1.707,
+   "pitph_steelhead": 1.591
   },
   "2019": {
    "pdo_winter": -0.417,
@@ -875,7 +1182,19 @@
    "lwg_flow": 125.078,
    "lwg_spill": 36.774,
    "jsoes": 0.159,
-   "copepods_south": 0.112
+   "copepods_south": 0.112,
+   "dam_flows": {
+    "LGR": 126.8755,
+    "LGS": 123.1081,
+    "LMN": 121.8934,
+    "IHR": 127.5923,
+    "MCN": 270.2532,
+    "JDA": 276.6157,
+    "TDA": 262.6717,
+    "BON": 284.6064
+   },
+   "pitph_chinook": 1.882,
+   "pitph_steelhead": 1.621
   },
   "2020": {
    "pdo_winter": -1.16,
@@ -883,7 +1202,19 @@
    "lwg_flow": 96.838,
    "lwg_spill": 60.25,
    "jsoes": 0.087,
-   "copepods_south": -0.156
+   "copepods_south": -0.156,
+   "dam_flows": {
+    "LGR": 93.0972,
+    "LGS": 90.4855,
+    "LMN": 90.2487,
+    "IHR": 95.2528,
+    "MCN": 265.4089,
+    "JDA": 268.0421,
+    "TDA": 251.1217,
+    "BON": 269.1381
+   },
+   "pitph_chinook": 0.97,
+   "pitph_steelhead": 0.598
   },
   "2021": {
    "pdo_winter": -1.087,
@@ -891,7 +1222,19 @@
    "lwg_flow": 63.631,
    "lwg_spill": 64.03,
    "jsoes": 0.178,
-   "copepods_south": -0.228
+   "copepods_south": -0.228,
+   "dam_flows": {
+    "LGR": 62.7832,
+    "LGS": 56.993,
+    "LMN": 61.9668,
+    "IHR": 63.9313,
+    "MCN": 198.2028,
+    "JDA": 194.1317,
+    "TDA": 183.4932,
+    "BON": 199.7615
+   },
+   "pitph_chinook": 0.678,
+   "pitph_steelhead": 0.47
   },
   "2022": {
    "pdo_winter": -2.172,
@@ -899,7 +1242,19 @@
    "lwg_flow": 93.249,
    "lwg_spill": 57.485,
    "jsoes": 0.184,
-   "copepods_south": -0.227
+   "copepods_south": -0.227,
+   "dam_flows": {
+    "LGR": 71.6521,
+    "LGS": 67.5902,
+    "LMN": 70.4366,
+    "IHR": 71.9604,
+    "MCN": 204.0483,
+    "JDA": 206.8126,
+    "TDA": 195.9989,
+    "BON": 218.206
+   },
+   "pitph_chinook": 0.688,
+   "pitph_steelhead": 0.471
   },
   "2023": {
    "pdo_winter": -1.887,
@@ -907,7 +1262,19 @@
    "lwg_flow": 107.01,
    "lwg_spill": 57.496,
    "jsoes": 0.148,
-   "copepods_south": -0.167
+   "copepods_south": -0.167,
+   "dam_flows": {
+    "LGR": 112.3528,
+    "LGS": 107.8617,
+    "LMN": 108.9781,
+    "IHR": 111.3821,
+    "MCN": 266.6094,
+    "JDA": 274.0464,
+    "TDA": 263.0666,
+    "BON": 284.9587
+   },
+   "pitph_chinook": 1.059,
+   "pitph_steelhead": 0.78
   },
   "2024": {
    "pdo_winter": -1.528,
@@ -915,7 +1282,19 @@
    "lwg_flow": 85.066,
    "lwg_spill": 82.321,
    "jsoes": 0.172,
-   "copepods_south": -0.059
+   "copepods_south": -0.059,
+   "dam_flows": {
+    "LGR": 82.3979,
+    "LGS": 78.6051,
+    "LMN": 78.5532,
+    "IHR": 81.1779,
+    "MCN": 174.8332,
+    "JDA": 188.1896,
+    "TDA": 176.0532,
+    "BON": 193.6904
+   },
+   "pitph_chinook": 0.564,
+   "pitph_steelhead": 0.391
   },
   "2025": {
    "pdo_winter": -1.46,
@@ -923,7 +1302,19 @@
    "lwg_flow": 81.642,
    "lwg_spill": 81.997,
    "jsoes": 0.185,
-   "copepods_south": -0.221
+   "copepods_south": -0.221,
+   "dam_flows": {
+    "LGR": 85.0409,
+    "LGS": 82.01,
+    "LMN": 80.0664,
+    "IHR": 84.7338,
+    "MCN": 204.3555,
+    "JDA": 213.4868,
+    "TDA": 203.5885,
+    "BON": 216.186
+   },
+   "pitph_chinook": 0.602,
+   "pitph_steelhead": 0.411
   },
   "2026": {
    "pdo_winter": -1.155,
@@ -931,7 +1322,370 @@
    "lwg_flow": 70.061,
    "lwg_spill": 80.724,
    "jsoes": 0.153,
-   "copepods_south": null
+   "copepods_south": null,
+   "dam_flows": {
+    "LGR": 76.3685,
+    "LGS": 73.2487,
+    "LMN": 71.6555,
+    "IHR": 76.4196,
+    "MCN": 220.666,
+    "JDA": 227.2206,
+    "TDA": 215.4072,
+    "BON": 221.894
+   },
+   "pitph_chinook": 0.567,
+   "pitph_steelhead": 0.388
+  }
+ },
+ "pitph": {
+  "source": "CSS 2023 Annual Report, Chapter 8, Tables 8.2-8.3 (McCann et al. 2023); all surface weirs in service (2009 on)",
+  "coef": {
+   "Chinook": {
+    "LGR": [
+     0.75,
+     0.00226,
+     -0.05234,
+     -0.59574
+    ],
+    "LGS": [
+     0.78,
+     0.01066,
+     -0.08227,
+     -0.34165
+    ],
+    "LMN": [
+     0.54,
+     0.01022,
+     -0.07409,
+     0.0
+    ],
+    "IHR": [
+     0.86,
+     0.01158,
+     -0.09362,
+     0.0
+    ],
+    "MCN": [
+     0.78,
+     0.0,
+     -0.05196,
+     -0.16907
+    ],
+    "JDA": [
+     0.65,
+     0.00503,
+     -0.09075,
+     0.0
+    ],
+    "TDA": [
+     0.995,
+     0.00766,
+     -0.16983,
+     0.0
+    ],
+    "BON_CC": [
+     0.9,
+     0.00331,
+     -0.06787,
+     -0.02574,
+     0.0
+    ],
+    "BON_noCC": [
+     0.99,
+     0.00215,
+     -0.08269,
+     -0.04032,
+     -0.03679
+    ]
+   },
+   "Steelhead": {
+    "LGR": [
+     0.85,
+     0.01066,
+     -0.08227,
+     -0.34165
+    ],
+    "LGS": [
+     0.81,
+     0.00998,
+     -0.07718,
+     -0.42932
+    ],
+    "LMN": [
+     0.56,
+     0.01176,
+     -0.0613,
+     -0.49234
+    ],
+    "IHR": [
+     0.95,
+     0.00664,
+     -0.1007,
+     0.0
+    ],
+    "MCN": [
+     0.68,
+     0.00383,
+     -0.06796,
+     -0.31087
+    ],
+    "JDA": [
+     0.87,
+     0.00554,
+     -0.12883,
+     0.0
+    ],
+    "TDA": [
+     0.99,
+     0.00669,
+     -0.17702,
+     0.0
+    ],
+    "BON_CC": [
+     0.81,
+     0.0,
+     -0.03285,
+     -0.01036,
+     -0.0381
+    ],
+    "BON_noCC": [
+     0.99,
+     0.0,
+     -0.05589,
+     -0.03213,
+     -0.06391
+    ]
+   }
+  },
+  "dams": {
+   "LGR": {
+    "flow_slope": 0.9427,
+    "flow_int": 2.89,
+    "flow_sd": 7.69,
+    "snake": true
+   },
+   "LGS": {
+    "flow_slope": 0.9002,
+    "flow_int": 4.09,
+    "flow_sd": 7.8,
+    "snake": true
+   },
+   "LMN": {
+    "flow_slope": 0.9225,
+    "flow_int": 3.68,
+    "flow_sd": 7.58,
+    "snake": true
+   },
+   "IHR": {
+    "flow_slope": 0.9319,
+    "flow_int": 5.36,
+    "flow_sd": 7.92,
+    "snake": true
+   },
+   "MCN": {
+    "flow_slope": 2.0363,
+    "flow_int": 62.42,
+    "flow_sd": 37.55,
+    "snake": false
+   },
+   "JDA": {
+    "flow_slope": 2.2067,
+    "flow_int": 49.13,
+    "flow_sd": 36.43,
+    "snake": false
+   },
+   "TDA": {
+    "flow_slope": 2.1416,
+    "flow_int": 46.52,
+    "flow_sd": 33.96,
+    "snake": false
+   },
+   "BON": {
+    "flow_slope": 2.1153,
+    "flow_int": 65.37,
+    "flow_sd": 35.02,
+    "snake": false
+   }
+  },
+  "low_spill_rule": 15,
+  "bon_ph1_share": 0.4,
+  "order": [
+   "LGR",
+   "LGS",
+   "LMN",
+   "IHR",
+   "MCN",
+   "JDA",
+   "TDA",
+   "BON"
+  ],
+  "weir_from": {
+   "LGR": 2001,
+   "IHR": 2005,
+   "MCN": 2007,
+   "LMN": 2008,
+   "JDA": 2008,
+   "LGS": 2009
+  },
+  "cc_from": 2004
+ },
+ "observed_range": {
+  "lwg_flow": [
+   51.725,
+   167.444
+  ],
+  "lwg_temp": [
+   9.843,
+   13.772
+  ],
+  "pdo_winter": [
+   -2.172,
+   1.555
+  ],
+  "jsoes": [
+   0.025,
+   0.434
+  ],
+  "copepods_south": [
+   -0.246,
+   0.587
+  ]
+ },
+ "timing": {
+  "years": "2019-2023",
+  "note": "Data-limited: smolt years 2019-2023 only (PTAGIS); to be updated as 2024-2026 adults return (2027-2029).",
+  "comparison": "barged vs collected-and-returned (C1) wild fish, adult return without jacks for Chinook; ratio at median spill and flow",
+  "curves": {
+   "Chinook": [
+    {
+     "date": "Apr 15",
+     "ratio": 0.52,
+     "lo": 0.22,
+     "hi": 1.04,
+     "p_barge": 0.03
+    },
+    {
+     "date": "Apr 22",
+     "ratio": 0.66,
+     "lo": 0.34,
+     "hi": 1.13,
+     "p_barge": 0.06
+    },
+    {
+     "date": "Apr 29",
+     "ratio": 0.84,
+     "lo": 0.5,
+     "hi": 1.26,
+     "p_barge": 0.19
+    },
+    {
+     "date": "May 06",
+     "ratio": 1.07,
+     "lo": 0.71,
+     "hi": 1.51,
+     "p_barge": 0.62
+    },
+    {
+     "date": "May 13",
+     "ratio": 1.37,
+     "lo": 0.91,
+     "hi": 1.99,
+     "p_barge": 0.94
+    },
+    {
+     "date": "May 20",
+     "ratio": 1.75,
+     "lo": 1.1,
+     "hi": 2.87,
+     "p_barge": 0.99
+    },
+    {
+     "date": "May 27",
+     "ratio": 2.24,
+     "lo": 1.23,
+     "hi": 4.56,
+     "p_barge": 0.99
+    },
+    {
+     "date": "Jun 03",
+     "ratio": 2.86,
+     "lo": 1.35,
+     "hi": 6.85,
+     "p_barge": 0.99
+    },
+    {
+     "date": "Jun 10",
+     "ratio": 3.65,
+     "lo": 1.45,
+     "hi": 11.0,
+     "p_barge": 0.99
+    }
+   ],
+   "Steelhead": [
+    {
+     "date": "Apr 15",
+     "ratio": 1.46,
+     "lo": 0.39,
+     "hi": 4.12,
+     "p_barge": 0.7
+    },
+    {
+     "date": "Apr 22",
+     "ratio": 1.63,
+     "lo": 0.63,
+     "hi": 3.53,
+     "p_barge": 0.85
+    },
+    {
+     "date": "Apr 29",
+     "ratio": 1.81,
+     "lo": 0.96,
+     "hi": 3.12,
+     "p_barge": 0.97
+    },
+    {
+     "date": "May 06",
+     "ratio": 2.02,
+     "lo": 1.29,
+     "hi": 3.23,
+     "p_barge": 1.0
+    },
+    {
+     "date": "May 13",
+     "ratio": 2.25,
+     "lo": 1.4,
+     "hi": 3.78,
+     "p_barge": 1.0
+    },
+    {
+     "date": "May 20",
+     "ratio": 2.5,
+     "lo": 1.31,
+     "hi": 5.66,
+     "p_barge": 1.0
+    },
+    {
+     "date": "May 27",
+     "ratio": 2.78,
+     "lo": 1.29,
+     "hi": 8.48,
+     "p_barge": 0.99
+    },
+    {
+     "date": "Jun 03",
+     "ratio": 3.1,
+     "lo": 1.18,
+     "hi": 13.46,
+     "p_barge": 0.98
+    },
+    {
+     "date": "Jun 10",
+     "ratio": 3.45,
+     "lo": 1.0,
+     "hi": 20.77,
+     "p_barge": 0.97
+    }
+   ]
   }
  }
 }

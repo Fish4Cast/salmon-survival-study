@@ -86,10 +86,12 @@ for sp in ('Chinook', 'Steelhead'):
 out['model_B'] = {}
 for sp in ('Chinook', 'Steelhead'):
     st_ = M['species'][sp]['stages']
-    yrs = sorted(int(y) for y, r in app[sp].items() if r.get('modelB') and str(y) in css[sp] and int(y) <= 2018)
+    yrs = sorted(int(y) for y, r in app[sp].items() if r.get('modelB') and str(y) in css[sp] and int(y) <= 2023)
     # held-out stage refits
     def design(stage, ys):
-        cols = st_[stage]['cols']; return np.array([[HI[y][c] for c in cols] for y in ys]) if cols else np.empty((len(ys), 0))
+        cols = st_[stage]['cols']
+        get = lambda y, c: HI[y]['pitph_' + sp.lower()] if c == 'pitph' else HI[y][c]   # v2.0: species-specific powerhouse passages
+        return np.array([[get(y, c) for c in cols] for y in ys]) if cols else np.empty((len(ys), 0))
     ySR = np.array([logit(css[sp][str(y)]['SR']) for y in yrs]); yD = np.array([math.log(css[sp][str(y)]['D']) for y in yrs])
     lSR = loo_pred(design('sr', yrs), ySR); lD = loo_pred(design('d', yrs), yD)
     rows = []

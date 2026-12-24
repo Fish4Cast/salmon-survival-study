@@ -1,0 +1,19 @@
+,,passage,T/C1,lo95,hi95,P(T>C1)
+Chinook,0,Apr 15,0.52,0.22,1.04,0.03
+Chinook,1,Apr 22,0.66,0.34,1.13,0.06
+Chinook,2,Apr 29,0.84,0.5,1.26,0.19
+Chinook,3,May 06,1.07,0.71,1.51,0.62
+Chinook,4,May 13,1.37,0.91,1.99,0.94
+Chinook,5,May 20,1.75,1.1,2.87,0.99
+Chinook,6,May 27,2.24,1.23,4.56,0.99
+Chinook,7,Jun 03,2.86,1.35,6.85,0.99
+Chinook,8,Jun 10,3.65,1.45,11.0,0.99
+Steelhead,0,Apr 15,1.46,0.39,4.12,0.7
+Steelhead,1,Apr 22,1.63,0.63,3.53,0.85
+Steelhead,2,Apr 29,1.81,0.96,3.12,0.97
+Steelhead,3,May 06,2.02,1.29,3.23,1.0
+Steelhead,4,May 13,2.25,1.4,3.78,1.0
+Steelhead,5,May 20,2.5,1.31,5.66,1.0
+Steelhead,6,May 27,2.78,1.29,8.48,0.99
+Steelhead,7,Jun 03,3.1,1.18,13.46,0.98
+Steelhead,8,Jun 10,3.45,1.0,20.77,0.97

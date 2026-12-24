@@ -14,13 +14,33 @@
 </div></header>
 <main class="wrap">
   <h1>Survival forecast and operating recommendation</h1>
-  <p class="lede">Wild Snake River spring/summer Chinook and steelhead, measured as smolt-to-adult return at Lower Granite Dam. Inputs fill in from their public sources as they post; you can enter your own flow and temperature. Model A forecasts survival from natural conditions; Model B adds the best barging and spill choice for that spring.</p>
+  <p class="lede">Wild Snake River spring/summer Chinook and steelhead, measured as smolt-to-adult return at Lower Granite Dam. Inputs fill in from their public sources as they post; you can enter your own flow and temperature. Model A forecasts survival from natural conditions; Model B searches the barging and spill choices for that spring and shows the result for each species. Both models are fit on smolt years 1994–2023.</p>
   <div class="tabs" id="years" role="group" aria-label="Smolt year"></div>
   <div id="status" class="small muted"></div>
 
-  <h2>Recommendation</h2>
-  <div class="grid2" id="recs"></div>
+  <h2>Best operation</h2>
+  <div class="card">
+    <div class="ctl">
+      <div role="radiogroup" aria-label="Species" class="seg" id="spsel">
+        <button type="button" data-sp="Chinook">Chinook</button><button type="button" data-sp="Steelhead">Steelhead</button><button type="button" data-sp="Both">Both</button>
+      </div>
+      <label class="small" id="objwrap">Balance the two species:
+        <select id="objsel">
+          <option value="noworse">Best for both without making either worse than average operations</option>
+          <option value="equal">Equal weight (best combined result)</option>
+          <option value="chinook">Chinook first</option>
+          <option value="steelhead">Steelhead first</option>
+        </select></label>
+      <label class="small">Lowest spill allowed:
+        <select id="minspill"><option value="0">no minimum</option><option value="20">20%</option><option value="30">30%</option><option value="40">40%</option></select></label>
+    </div>
+    <div id="opt"></div>
+    <div id="frontier"></div>
+  </div>
   <div id="recnote"></div>
+
+  <h2>Timing within the season</h2>
+  <div class="card" id="timing"></div>
 
   <h2>Inputs</h2>
   <div class="card scroll"><table id="inputs"><thead><tr><th>Input</th><th>Value</th><th>Status</th><th>Source and date</th><th>Your value</th></tr></thead><tbody></tbody></table>
@@ -34,10 +54,10 @@
   <div class="card">
     <div class="grid2">
       <label class="small">Share of smolts barged: <strong id="pTv"></strong><input type="range" id="pT" min="0" max="0.95" step="0.05" value="0.56"></label>
-      <label class="small">Spill at Lower Granite: <strong id="spv"></strong><input type="range" id="spill" min="0" max="60" step="1" value="29"></label>
+      <label class="small">Spill at every dam: <strong id="spv"></strong><input type="range" id="spill" min="0" max="60" step="1" value="33"></label>
     </div>
     <div class="grid2" id="plan" style="margin-top:12px"></div>
-    <p class="small muted" style="margin:8px 0 0">Spill above 40% is beyond the 1994–2018 data the model was fit on and is extrapolated. More spill sends fewer fish to the collection systems, so a high barging share and high spill can’t both be achieved in practice.</p>
+    <p class="small muted" style="margin:8px 0 0">More spill sends fewer fish to the collection systems, so the share that can be barged falls as spill rises. The plan is capped at the most that can be collected at that spill (CSS dam equations). Spill is converted to powerhouse passages at all eight dams; options beyond the range seen in 1994–2023 are flagged.</p>
   </div>
 
   <h2 id="lwg-h">Lower Granite this spring</h2>
@@ -51,6 +71,9 @@
       <li>The model uses the highest tier whose inputs have posted: April (winter PDO), mid-June (spring river temperature, steelhead), July (June juvenile catch, Chinook) and winter (ocean copepods).</li>
       <li>Checked against 1994–2023 with each year held out, the survival forecast missed by a typical factor of 1.6 (Chinook) and 1.5 (steelhead), with no bias. In hot, low-water springs barged fish actually did better than the model estimates; in cool, high-flow springs barged and in-river Chinook did about equally well (paper, Appendix D).</li>
       <li>Model B’s barging gains rest on the average post-release survival of barged fish (D), which swings widely from year to year and can’t be predicted. Treat the management gain as direction and rough size.</li>
+      <li>Spill is measured as the number of powerhouses a juvenile passes between Lower Granite and Bonneville (the Comparative Survival Study’s PITPH index, computed with the CSS 2023 dam equations). Fewer powerhouse passages clearly raise steelhead in-river survival; for Chinook the effect is in the same direction but small.</li>
+      <li>The optimizer does not know about legal and operational spill requirements (court orders, dissolved-gas limits, power and navigation). Set the lowest spill allowed to match them.</li>
+      <li>The within-season timing chart rests on smolt years 2019–2023 only and will be updated as the 2024–2026 smolts return as adults (2027–2029).</li>
       <li>Decision timing: choose the mode between late April and mid-May. With the NOAA forecast issued by May 15, the rule matched the full-season answer in 20 of 21 years (2005–2026).</li>
     </ul>
   </div>

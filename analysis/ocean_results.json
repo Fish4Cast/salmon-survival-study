@@ -2,47 +2,47 @@
  "corr": {
   "Spring/summer Chinook wild, all": {
    "PDO May-Sep": [
-    -0.42,
+    -0.41,
     30
    ],
    "PDO prior Dec-Mar": [
-    -0.45,
+    -0.44,
     30
    ],
    "ONI Jan-Jun": [
-    -0.43,
+    -0.42,
     30
    ],
    "Upwelling 45N Apr-Jun": [
-    -0.13,
+    -0.09,
     30
    ],
    "CUTI 45N Apr-Jul": [
-    -0.08,
+    -0.04,
     30
    ],
    "BEUTI 45N Apr-Jul": [
-    0.26,
+    0.29,
     30
    ],
    "Spring transition 45N (day)": [
-    -0.23,
+    -0.26,
     30
    ],
    "Upwelling season 45N (days)": [
-    0.13,
+    0.14,
     30
    ],
    "Total upwelling 45N": [
-    0.13,
+    0.1,
     30
    ],
    "Habitat compression OR/WA May-Sep": [
-    0.44,
+    0.41,
     30
    ],
    "Northern copepods May-Sep": [
-    0.39,
+    0.44,
     28
    ],
    "Southern copepods May-Sep": [
@@ -50,19 +50,23 @@
     28
    ],
    "June yearling Chinook catch (JSOES)": [
-    0.64,
+    0.65,
     26
    ],
    "June juvenile sockeye catch (JSOES)": [
-    0.05,
+    0.04,
     26
    ],
    "Marine heatwave area May-Sep (M km2)": [
+    -0.03,
+    30
+   ],
+   "Marine heatwave area May-Sep, <=400 km (v1)": [
     -0.16,
     30
    ],
    "LWG flow Apr15-Jun15 (kcfs)": [
-    0.07,
+    0.04,
     30
    ],
    "LWG spill % Apr15-Jun15": [
@@ -70,23 +74,23 @@
     30
    ],
    "LWG water temp Apr15-Jun15 (C)": [
-    -0.37,
+    -0.33,
     29
    ],
    "BON flow Apr15-Jun15 (kcfs)": [
-    0.07,
+    0.02,
     30
    ],
    "BON spill % Apr15-Jun15": [
-    -0.29,
+    -0.28,
     30
    ],
    "BON water temp Apr15-Jun15 (C)": [
-    -0.33,
+    -0.28,
     28
    ],
    "MCN water temp Apr15-Jun15 (C)": [
-    -0.39,
+    -0.35,
     19
    ]
   },
@@ -148,6 +152,10 @@
     21
    ],
    "Marine heatwave area May-Sep (M km2)": [
+    -0.0,
+    21
+   ],
+   "Marine heatwave area May-Sep, <=400 km (v1)": [
     0.07,
     21
    ],
@@ -238,6 +246,10 @@
     22
    ],
    "Marine heatwave area May-Sep (M km2)": [
+    0.08,
+    22
+   ],
+   "Marine heatwave area May-Sep, <=400 km (v1)": [
     -0.38,
     22
    ],
@@ -272,15 +284,15 @@
   },
   "Steelhead wild, all": {
    "PDO May-Sep": [
-    -0.48,
+    -0.44,
     27
    ],
    "PDO prior Dec-Mar": [
-    -0.63,
+    -0.61,
     27
    ],
    "ONI Jan-Jun": [
-    -0.68,
+    -0.66,
     27
    ],
    "Upwelling 45N Apr-Jun": [
@@ -288,15 +300,15 @@
     27
    ],
    "CUTI 45N Apr-Jul": [
-    -0.3,
+    -0.31,
     27
    ],
    "BEUTI 45N Apr-Jul": [
-    0.01,
+    -0.03,
     27
    ],
    "Spring transition 45N (day)": [
-    0.19,
+    0.21,
     27
    ],
    "Upwelling season 45N (days)": [
@@ -316,39 +328,43 @@
     27
    ],
    "Southern copepods May-Sep": [
-    -0.72,
+    -0.7,
     27
    ],
    "June yearling Chinook catch (JSOES)": [
-    0.52,
+    0.53,
     26
    ],
    "June juvenile sockeye catch (JSOES)": [
-    0.17,
+    0.18,
     26
    ],
    "Marine heatwave area May-Sep (M km2)": [
+    -0.22,
+    27
+   ],
+   "Marine heatwave area May-Sep, <=400 km (v1)": [
     -0.44,
     27
    ],
    "LWG flow Apr15-Jun15 (kcfs)": [
-    0.01,
+    0.03,
     27
    ],
    "LWG spill % Apr15-Jun15": [
-    -0.03,
+    -0.1,
     27
    ],
    "LWG water temp Apr15-Jun15 (C)": [
-    -0.62,
+    -0.63,
     26
    ],
    "BON flow Apr15-Jun15 (kcfs)": [
-    0.12,
+    0.14,
     27
    ],
    "BON spill % Apr15-Jun15": [
-    -0.29,
+    -0.35,
     27
    ],
    "BON water temp Apr15-Jun15 (C)": [
@@ -356,7 +372,7 @@
     26
    ],
    "MCN water temp Apr15-Jun15 (C)": [
-    -0.68,
+    -0.7,
     19
    ]
   },
@@ -418,6 +434,10 @@
     20
    ],
    "Marine heatwave area May-Sep (M km2)": [
+    -0.43,
+    20
+   ],
+   "Marine heatwave area May-Sep, <=400 km (v1)": [
     0.09,
     20
    ],
@@ -508,6 +528,10 @@
     21
    ],
    "Marine heatwave area May-Sep (M km2)": [
+    -0.13,
+    21
+   ],
+   "Marine heatwave area May-Sep, <=400 km (v1)": [
     -0.4,
     21
    ],
@@ -546,55 +570,55 @@
    "ocean only": {
     "years": "1996-2023",
     "n": 28,
-    "r2": 0.21,
-    "loo_r2": -0.09,
+    "r2": 0.23,
+    "loo_r2": -0.06,
     "std_coef": {
-     "PDO May-Sep": -0.19,
-     "Northern copepods May-Sep": 0.19
+     "PDO May-Sep": -0.16,
+     "Northern copepods May-Sep": 0.24
     }
    },
    "ocean + upwelling": {
     "years": "1996-2023",
     "n": 28,
-    "r2": 0.25,
-    "loo_r2": -0.08,
+    "r2": 0.29,
+    "loo_r2": -0.02,
     "std_coef": {
-     "PDO May-Sep": -0.18,
-     "Northern copepods May-Sep": 0.18,
-     "Spring transition 45N (day)": -0.15
+     "PDO May-Sep": -0.15,
+     "Northern copepods May-Sep": 0.23,
+     "Spring transition 45N (day)": -0.18
     }
    },
    "river only": {
     "years": "1994-2023",
     "n": 29,
-    "r2": 0.15,
-    "loo_r2": -0.08,
+    "r2": 0.12,
+    "loo_r2": -0.13,
     "std_coef": {
      "LWG flow Apr15-Jun15 (kcfs)": -0.1,
-     "LWG water temp Apr15-Jun15 (C)": -0.31
+     "LWG water temp Apr15-Jun15 (C)": -0.28
     }
    },
    "ocean + river": {
     "years": "1996-2023",
     "n": 27,
     "r2": 0.27,
-    "loo_r2": -0.31,
+    "loo_r2": -0.3,
     "std_coef": {
-     "PDO May-Sep": -0.19,
-     "Northern copepods May-Sep": 0.17,
-     "LWG flow Apr15-Jun15 (kcfs)": 0.01,
-     "LWG water temp Apr15-Jun15 (C)": -0.14
+     "PDO May-Sep": -0.17,
+     "Northern copepods May-Sep": 0.21,
+     "LWG flow Apr15-Jun15 (kcfs)": 0.02,
+     "LWG water temp Apr15-Jun15 (C)": -0.11
     }
    },
    "ocean + river + spill": {
     "years": "1996-2023",
     "n": 28,
-    "r2": 0.36,
-    "loo_r2": -0.1,
+    "r2": 0.37,
+    "loo_r2": -0.09,
     "std_coef": {
-     "PDO May-Sep": -0.18,
-     "Northern copepods May-Sep": 0.23,
-     "LWG flow Apr15-Jun15 (kcfs)": 0.14,
+     "PDO May-Sep": -0.15,
+     "Northern copepods May-Sep": 0.28,
+     "LWG flow Apr15-Jun15 (kcfs)": 0.13,
      "BON spill % Apr15-Jun15": -0.26
     }
    }
@@ -717,56 +741,56 @@
    "ocean only": {
     "years": "1997-2023",
     "n": 27,
-    "r2": 0.27,
-    "loo_r2": 0.01,
+    "r2": 0.25,
+    "loo_r2": -0.01,
     "std_coef": {
-     "PDO May-Sep": -0.29,
-     "Northern copepods May-Sep": 0.18
+     "PDO May-Sep": -0.25,
+     "Northern copepods May-Sep": 0.2
     }
    },
    "ocean + upwelling": {
     "years": "1997-2023",
     "n": 27,
-    "r2": 0.32,
-    "loo_r2": 0.02,
+    "r2": 0.3,
+    "loo_r2": 0.01,
     "std_coef": {
-     "PDO May-Sep": -0.3,
-     "Northern copepods May-Sep": 0.19,
-     "Spring transition 45N (day)": 0.18
+     "PDO May-Sep": -0.25,
+     "Northern copepods May-Sep": 0.21,
+     "Spring transition 45N (day)": 0.19
     }
    },
    "river only": {
     "years": "1997-2023",
     "n": 26,
     "r2": 0.47,
-    "loo_r2": 0.24,
+    "loo_r2": 0.23,
     "std_coef": {
-     "LWG flow Apr15-Jun15 (kcfs)": -0.24,
-     "LWG water temp Apr15-Jun15 (C)": -0.59
+     "LWG flow Apr15-Jun15 (kcfs)": -0.23,
+     "LWG water temp Apr15-Jun15 (C)": -0.57
     }
    },
    "ocean + river": {
     "years": "1997-2023",
     "n": 26,
     "r2": 0.55,
-    "loo_r2": 0.18,
+    "loo_r2": 0.2,
     "std_coef": {
-     "PDO May-Sep": -0.23,
-     "Northern copepods May-Sep": 0.04,
-     "LWG flow Apr15-Jun15 (kcfs)": -0.18,
-     "LWG water temp Apr15-Jun15 (C)": -0.47
+     "PDO May-Sep": -0.19,
+     "Northern copepods May-Sep": 0.08,
+     "LWG flow Apr15-Jun15 (kcfs)": -0.17,
+     "LWG water temp Apr15-Jun15 (C)": -0.45
     }
    },
    "ocean + river + spill": {
     "years": "1997-2023",
     "n": 27,
-    "r2": 0.37,
-    "loo_r2": -0.14,
+    "r2": 0.4,
+    "loo_r2": -0.08,
     "std_coef": {
-     "PDO May-Sep": -0.28,
-     "Northern copepods May-Sep": 0.21,
-     "LWG flow Apr15-Jun15 (kcfs)": 0.1,
-     "BON spill % Apr15-Jun15": -0.24
+     "PDO May-Sep": -0.23,
+     "Northern copepods May-Sep": 0.24,
+     "LWG flow Apr15-Jun15 (kcfs)": 0.12,
+     "BON spill % Apr15-Jun15": -0.3
     }
    }
   },
@@ -891,47 +915,47 @@
     "years": "1996-2023",
     "n": 28,
     "r2": 0.34,
-    "loo_r2": 0.17,
+    "loo_r2": 0.18,
     "std_coef": {
-     "Southern copepods May-Sep": -0.42
+     "Southern copepods May-Sep": -0.43
     }
    },
    "June juvenile Chinook catch": {
     "years": "1998-2023",
     "n": 26,
-    "r2": 0.41,
-    "loo_r2": 0.31,
+    "r2": 0.42,
+    "loo_r2": 0.32,
     "std_coef": {
-     "June yearling Chinook catch (JSOES)": 0.46
+     "June yearling Chinook catch (JSOES)": 0.48
     }
    },
    "LWG spring temp": {
     "years": "1994-2023",
     "n": 29,
-    "r2": 0.14,
-    "loo_r2": 0.01,
+    "r2": 0.11,
+    "loo_r2": -0.03,
     "std_coef": {
-     "LWG water temp Apr15-Jun15 (C)": -0.27
+     "LWG water temp Apr15-Jun15 (C)": -0.24
     }
    },
    "copepods + LWG temp": {
     "years": "1996-2023",
     "n": 27,
-    "r2": 0.36,
+    "r2": 0.35,
     "loo_r2": 0.13,
     "std_coef": {
-     "Southern copepods May-Sep": -0.43,
-     "LWG water temp Apr15-Jun15 (C)": -0.01
+     "Southern copepods May-Sep": -0.44,
+     "LWG water temp Apr15-Jun15 (C)": 0.0
     }
    },
    "copepods + LWG flow": {
     "years": "1996-2023",
     "n": 28,
-    "r2": 0.34,
+    "r2": 0.35,
     "loo_r2": 0.09,
     "std_coef": {
-     "Southern copepods May-Sep": -0.42,
-     "LWG flow Apr15-Jun15 (kcfs)": 0.06
+     "Southern copepods May-Sep": -0.43,
+     "LWG flow Apr15-Jun15 (kcfs)": 0.04
     }
    },
    "copepods + temp + BON spill": {
@@ -940,9 +964,9 @@
     "r2": 0.45,
     "loo_r2": 0.21,
     "std_coef": {
-     "Southern copepods May-Sep": -0.34,
-     "LWG water temp Apr15-Jun15 (C)": -0.12,
-     "BON spill % Apr15-Jun15": -0.24
+     "Southern copepods May-Sep": -0.35,
+     "LWG water temp Apr15-Jun15 (C)": -0.11,
+     "BON spill % Apr15-Jun15": -0.25
     }
    }
   },
@@ -1070,17 +1094,17 @@
    "southern copepods": {
     "years": "1997-2023",
     "n": 27,
-    "r2": 0.52,
-    "loo_r2": 0.42,
+    "r2": 0.5,
+    "loo_r2": 0.38,
     "std_coef": {
-     "Southern copepods May-Sep": -0.58
+     "Southern copepods May-Sep": -0.55
     }
    },
    "June juvenile Chinook catch": {
     "years": "1998-2023",
     "n": 26,
-    "r2": 0.27,
-    "loo_r2": 0.18,
+    "r2": 0.28,
+    "loo_r2": 0.19,
     "std_coef": {
      "June yearling Chinook catch (JSOES)": 0.42
     }
@@ -1091,38 +1115,38 @@
     "r2": 0.39,
     "loo_r2": 0.23,
     "std_coef": {
-     "LWG water temp Apr15-Jun15 (C)": -0.5
+     "LWG water temp Apr15-Jun15 (C)": -0.49
     }
    },
    "copepods + LWG temp": {
     "years": "1997-2023",
     "n": 26,
-    "r2": 0.63,
+    "r2": 0.64,
     "loo_r2": 0.48,
     "std_coef": {
-     "Southern copepods May-Sep": -0.49,
-     "LWG water temp Apr15-Jun15 (C)": -0.21
+     "Southern copepods May-Sep": -0.48,
+     "LWG water temp Apr15-Jun15 (C)": -0.2
     }
    },
    "copepods + LWG flow": {
     "years": "1997-2023",
     "n": 27,
-    "r2": 0.53,
-    "loo_r2": 0.34,
+    "r2": 0.5,
+    "loo_r2": 0.3,
     "std_coef": {
-     "Southern copepods May-Sep": -0.58,
-     "LWG flow Apr15-Jun15 (kcfs)": 0.03
+     "Southern copepods May-Sep": -0.55,
+     "LWG flow Apr15-Jun15 (kcfs)": 0.05
     }
    },
    "copepods + temp + BON spill": {
     "years": "1997-2023",
     "n": 26,
-    "r2": 0.71,
-    "loo_r2": 0.54,
+    "r2": 0.75,
+    "loo_r2": 0.59,
     "std_coef": {
-     "Southern copepods May-Sep": -0.4,
-     "LWG water temp Apr15-Jun15 (C)": -0.32,
-     "BON spill % Apr15-Jun15": -0.24
+     "Southern copepods May-Sep": -0.38,
+     "LWG water temp Apr15-Jun15 (C)": -0.33,
+     "BON spill % Apr15-Jun15": -0.27
     }
    }
   },

@@ -92,17 +92,23 @@ for coh, nm in [('NH05 NorthernBiomassAnomaly', 'Northern copepods May-Sep'), ('
 for sp, nm in [('Yearling Chinook', 'June yearling Chinook catch (JSOES)'), ('Juvenile sockeye', 'June juvenile sockeye catch (JSOES)')]:
     V[nm] = {int(r['time'][:4]): float(r['mean_density']) for r in rows('cciea_EI_FBN.csv') if r['species_group'] == sp and r['mean_density'] not in ('', 'NaN')}
 
-# Marine heatwave: largest event area active May-Sep within 400 km of coast
-mhw = defaultdict(float)
+# Marine heatwave: largest NE Pacific event area (CCIEA event list) active May-Sep.
+# v2.0: no distance-to-coast filter. v1 kept only events within 400 km of the coast, which dropped
+# the 2019 "Blob 2.0" (NEP2019c, 8.2 M km2, min. 525 km from the coast; Amaya et al. 2020).
+# The v1 measure is kept as 'Marine heatwave area May-Sep, <=400 km (v1)' for comparison.
+mhw = defaultdict(float); mhw400 = defaultdict(float)
 for r in rows('cciea_OC_MHW_EV.csv'):
     try:
         y, m = ym(r['time']); dur = float(r['duration']); dist = float(r['min_dist_to_coast'])
     except ValueError:
         continue
     endm = m + dur / 30.0
-    if dist <= 400 and m <= 9 and endm >= 5:
+    if m <= 9 and endm >= 5:
         mhw[y] = max(mhw[y], float(r['max_area']) / 1e6)
+        if dist <= 400:
+            mhw400[y] = max(mhw400[y], float(r['max_area']) / 1e6)
 V['Marine heatwave area May-Sep (M km2)'] = {y: mhw.get(y, 0.0) for y in range(1983, 2027)}
+V['Marine heatwave area May-Sep, <=400 km (v1)'] = {y: mhw400.get(y, 0.0) for y in range(1983, 2027)}
 
 # River: Lower Granite and Bonneville, Apr 15 - Jun 15 means
 E = os.path.join(H, 'dart_env')
@@ -151,7 +157,7 @@ for esu, sp in (('SR_Ch1', 'Spring/summer Chinook'), ('SR_Sthd', 'Steelhead'), (
 
 
 # The two "all routes" Snake series use the CSS record (FPC; full tagged population incl. fish passing
-# undetected) for 1994-2018 and DART scaled to CSS for 2019-2023 (splice.py). A detection-only rebuild
+# undetected), v2.0: CSS 2026 draft report for every complete year (splice.py / css2026_extract.py). A detection-only rebuild
 # (sar98.py) badly undercounted 2001 and pre-2006 steelhead, so it is not used.
 _x = json.load(open(os.path.join(H, 'snake_sar.json')))
 for nm, key in (('Spring/summer Chinook', 'Spring/summer Chinook wild, all'), ('Steelhead', 'Steelhead wild, all')):

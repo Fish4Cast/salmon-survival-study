@@ -14,11 +14,11 @@ sn = json.load(open(os.path.join(A, 'snake_sar.json')))
 
 KEY = {'Winter PDO (Dec-Mar)': 'pdo_winter', 'Spring river temperature (Lower Granite)': 'lwg_temp',
        'June juvenile Chinook catch': 'jsoes', 'Southern (warm-water) copepods': 'copepods_south'}
-COLKEY = {'LWG water temp Apr15-Jun15 (C)': 'lwg_temp', 'LWG spill % Apr15-Jun15': 'lwg_spill',
+COLKEY = {'LWG water temp Apr15-Jun15 (C)': 'lwg_temp', 'LWG spill % Apr15-Jun15': 'lwg_spill', 'PITPH': 'pitph',
           'LWG flow Apr15-Jun15 (kcfs)': 'lwg_flow', 'June yearling Chinook catch (JSOES)': 'jsoes'}
 USE = {'Chinook': ['Tier 4 (winter)', 'Tier 3 (July)', 'Tier 1 (April)'],  # Chinook skips Tier 2 (adds no out-of-sample skill)
        'Steelhead': ['Tier 4 (winter)', 'Tier 2 (mid-June)', 'Tier 1 (April)']}
-out = {'version': 'study v1.0 (December 2026)', 'species': {}}
+out = {'version': 'study v2.0 draft (CSS 2026 record, powerhouse passages; December 2026)', 'fit_years': '1994-2023', 'species': {}}
 for sp in ('Chinook', 'Steelhead'):
     tiers = []
     for t in USE[sp]:
@@ -29,16 +29,17 @@ for sp in ('Chinook', 'Steelhead'):
     M = mm[sp]
     stages = {k: {'b': v['b'], 'cols': [COLKEY[c] for c in v['cols']], 'r2': v['r2'], 'loo': v['loo'], 'n': v['n'], 'years': v['years']}
               for k, v in M['models'].items()}
-    dec = {int(k): x for k, x in json.load(open(os.path.join(A, 'css_decomp.json')))[sp].items() if int(k) <= 2018}
+    dec = {int(k): x for k, x in json.load(open(os.path.join(A, 'css_decomp.json')))[sp].items() if int(k) <= 2023}
     import csv as _csv
     _Y = {int(r['smolt year']): r for r in _csv.DictReader(open(os.path.join(A, 'ocean_years.csv')))}
     avg_pT = sum(x['pT'] for x in dec.values()) / len(dec)   # unrounded, as in mgmt_model.py
     _sp = [float(_Y[y]['LWG spill % Apr15-Jun15']) for y in dec if _Y[y].get('LWG spill % Apr15-Jun15')]
     avg_spill = sum(_sp) / len(_sp); spill_hi = max(_sp)
     assert abs(avg_pT - M['avg_pT']) < 0.006 and abs(avg_spill - M['avg_spill']) < 0.06
+    assert all(c in COLKEY for v in M['models'].values() for c in v['cols'])
     ser = sn['Spring/summer Chinook' if sp == 'Chinook' else 'Steelhead']['series']
     out['species'][sp] = {'tiers': tiers, 'stages': stages, 'avg_pT': avg_pT, 'avg_spill': avg_spill,
-                          'spill_max_fit': spill_hi, 'median_sar': round(st.median(v for y, v in ser.items() if int(y) <= 2023), 3),
+                          'spill_max_fit': spill_hi, 'avg_pitph': M['avg_pitph'], 'pitph_min_fit': M['pitph_min_fit'], 'median_sar': round(st.median(v for y, v in ser.items() if int(y) <= 2023), 3),
                           'history': {y: v for y, v in ser.items() if int(y) <= 2023}}
 out['modes'] = {'average': None, 'barge': {'pT': 0.95, 'spill': 15.0}, 'inriver': {'pT': 0.10, 'spill': None}, 'poor': {'pT': 0.05, 'spill': 10.0}, 'flex60': {'pT': 0.10, 'spill': 60.0}}
 out['barge_survival'] = 0.98
@@ -102,3 +103,53 @@ for y in range(1994, 2027):
 out['history_inputs'] = hist
 json.dump(out, open(os.path.join(R, 'site', 'data', 'model.json'), 'w'), indent=1)
 print('calibration days', len(offs), 'flow calibrations', {k: (v['sd'], v['n']) for k, v in cal.items()})
+
+
+# ---- v2.0: powerhouse passages (PITPH), collection limits, ranges, timing curve -------------------
+import sys
+sys.path.insert(0, A)
+import pitph as PIT
+pj = json.load(open(os.path.join(A, 'pitph.json')))
+FIT = range(1994, 2024)
+# each dam's Apr 15 - May 31 flow from the app's input (Lower Granite Apr 15 - Jun 15 flow), 1994-2023
+dams = {}
+for d in PIT.FILE:
+    xs, ys = [], []
+    for y in FIT:
+        r = PIT.season(d, y); f = Y[y]['LWG flow Apr15-Jun15 (kcfs)']
+        if r and f: xs.append(float(f)); ys.append(r[0])
+    b = np.polyfit(xs, ys, 1); res = np.array(ys) - np.polyval(b, xs)
+    dams[d] = {'flow_slope': round(float(b[0]), 4), 'flow_int': round(float(b[1]), 2), 'flow_sd': round(float(np.std(res, ddof=2)), 2),
+               'snake': d in PIT.SNAKE}
+out['pitph'] = {'source': 'CSS 2023 Annual Report, Chapter 8, Tables 8.2-8.3 (McCann et al. 2023); all surface weirs in service (2009 on)',
+                'coef': PIT.COEF, 'dams': dams, 'low_spill_rule': 15, 'bon_ph1_share': 0.4, 'order': list(PIT.FILE),
+                'weir_from': PIT.WEIR_FROM, 'cc_from': PIT.CC_FROM}
+for y in out['history_inputs']:
+    fl = {}
+    for d in PIT.FILE:
+        r = PIT.season(d, int(y))
+        if r: fl[d] = round(r[0], 4)
+    out['history_inputs'][y]['dam_flows'] = fl if len(fl) == len(PIT.FILE) else None
+for sp in ('Chinook', 'Steelhead'):
+    out['species'][sp]['pitph_max_fit'] = max(pj[sp][str(y)]['pitph'] for y in FIT if str(y) in pj[sp])
+    for y in out['history_inputs']:
+        v = pj[sp].get(str(y))
+        out['history_inputs'][y]['pitph_' + sp.lower()] = v['pitph'] if v else None
+# observed range of conditions, 1994-2023 (the app flags inputs outside it)
+rng = {}
+for k in ('lwg_flow', 'lwg_temp', 'pdo_winter', 'jsoes', 'copepods_south'):
+    vals = [out['history_inputs'][y][k] for y in FIT if out['history_inputs'][y][k] is not None]
+    rng[k] = [round(min(vals), 3), round(max(vals), 3)]
+out['observed_range'] = rng
+# within-season timing curve (smolt years 2019-2023 only)
+tc = {}
+_rows = list(csv.reader(open(os.path.join(A, 'timing', 'season_ratio_weekly.csv'))))
+_h = _rows[0]
+for r in _rows[1:]:   # columns: species, row, passage, T/C1, lo95, hi95, P(T>C1)
+    d = dict(zip(_h[2:], r[2:]))
+    tc.setdefault(r[0], []).append({'date': d['passage'], 'ratio': float(d['T/C1']), 'lo': float(d['lo95']), 'hi': float(d['hi95']), 'p_barge': float(d['P(T>C1)'])})
+out['timing'] = {'years': '2019-2023', 'note': 'Data-limited: smolt years 2019-2023 only (PTAGIS); to be updated as 2024-2026 adults return (2027-2029).',
+                 'comparison': 'barged vs collected-and-returned (C1) wild fish, adult return without jacks for Chinook; ratio at median spill and flow',
+                 'curves': tc}
+json.dump(out, open(os.path.join(R, 'site', 'data', 'model.json'), 'w'), indent=1)
+print('v2.0 additions: dams', {d: (v['flow_slope'], v['flow_int']) for d, v in dams.items()}, 'ranges', rng)

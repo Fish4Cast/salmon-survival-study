@@ -1,14 +1,9 @@
 """Management levers: transport (CSS TIR), spill and hatchery, vs river conditions."""
 import re, csv, json, math, numpy as np
-t = open('css/css2021.txt').read().split('\n')
-def tir(start):
-    d = {}
-    for ln in t[start:start+40]:
-        m = re.match(r'\s+(\d{4})[A-E]?\s+([\d.]+)\s+\(', ln)
-        if m: d[int(m.group(1))] = float(m.group(2))
-        if 'Geomean' in ln: break
-    return d
-T = {'Chinook': tir(9525), 'Steelhead': tir(10028)}
+# v2.0: CSS transport ratio (TIR) from the CSS 2026 draft report, Tables A.46 (wild Chinook) and
+# A.57 (wild steelhead), extracted by css2026_extract.py; years CSS flags incomplete are excluded.
+# (v1 parsed the 2021 report text, css/css2021.txt.)
+T = {sp: {int(y): v for y, v in d.items()} for sp, d in json.load(open('css_tir.json')).items()}
 yrs = {int(r['smolt year']): r for r in csv.DictReader(open('ocean_years.csv'))}
 def v(y, c):
     x = yrs.get(y, {}).get(c, ''); return float(x) if x else None
@@ -25,7 +20,9 @@ for sp, d in T.items():
     for c, cuts in ((cols[0], (75, 100)), (cols[1], (11.0, 12.0))):
         g = {}
         for y in ys:
-            x = v(y, c); k = 'low' if x < cuts[0] else ('high' if x >= cuts[1] else 'mid')
+            x = v(y, c)
+            if x is None: continue  # e.g. 2021 Lower Granite temperature missing in DART
+            k = 'low' if x < cuts[0] else ('high' if x >= cuts[1] else 'mid')
             g.setdefault(k, []).append((y, d[y]))
         out.setdefault('groups', {}).setdefault(sp, {})[c] = {k: {'geomean_TIR': round(math.exp(np.mean([math.log(b) for a, b in vv])), 2), 'years': [a for a, b in vv]} for k, vv in g.items()}
 # in-river SAR (DART LWG-I) vs spill after removing ocean (copepods)

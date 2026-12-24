@@ -31,8 +31,13 @@ Wild Snake River spring/summer Chinook (1994–2023) and steelhead (1997–2023)
 
 ```
 cd analysis
+python3 -I css2026_extract.py <CSS 2026 report text>   # v2.0: CSS 2026 SAR, stage and TIR tables -> css2026/, css_sar.json, css_decomp.json, css_tir.json
+python3 -I pitph.py              # v2.0: powerhouse passages by year (CSS 2023 Ch. 8 equations, all eight dams) -> pitph.json
+python3 -I splice.py             # survival record (snake_sar.json; v2.0: CSS 2026 for every complete year)
 python3 -I ocean_model.py        # builds ocean_years.csv from the raw inputs in ocean/, dart_env/, sar/
-python3 -I splice.py             # CSS + DART survival record (snake_sar.json)
+python3 -I mgmt.py               # CSS transport ratios by conditions (mgmt.json)
+python3 -I pitph_models.py       # v2.0: spill (LGR %) vs powerhouse-passage comparisons
+# timing/: within-season barged vs in-river curve, smolt years 2019-2023 (PTAGIS; see timing/README.md)
 python3 -I report_analysis.py    # correlations, tiered Model A fits, leave-one-out skill
 python3 -I mgmt_model.py         # Model B stage fits and multipliers
 python3 -I combo.py              # Model A x Model B by year

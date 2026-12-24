@@ -22,6 +22,9 @@
   let year = target;
   const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } } };
   const over = store.get('ssd-overrides') || {};
+  const ui = Object.assign({ sp: 'Both', obj: 'noworse', min: 0 }, store.get('ssd-ui') || {});
+  const COL = { Chinook: 'var(--gold)', Steelhead: 'var(--accent)' };
+  const RANGE_LAB = { lwg_flow: 'flow', lwg_temp: 'temperature', pdo_winter: 'winter PDO', jsoes: 'June juvenile catch', copepods_south: 'southern copepods' };
 
   function inputsFor(y) {
     if (C.years[y]) {
@@ -61,35 +64,86 @@
     $('pastsel').onchange = (e) => { if (e.target.value) { year = +e.target.value; render(); } };
   }
 
-  function recCard(sp, I) {
+  function optimizerPanel(I) {
     const flow = I.lwg_flow.value, temp = I.lwg_temp.value;
-    const cls = sp === 'Chinook' ? 'sp-chinook' : 'sp-steelhead';
-    if (flow == null || temp == null) return `<div class="card"><h3 class="${cls}">${sp}</h3><p class="muted">Waiting for a flow forecast and spring temperature.</p></div>`;
-    const m = SM.modes(M, sp, flow, temp);
-    const p = SM.pBarge(M, sp, flow, I.lwg_flow.sd || 0, temp, I.lwg_temp.sd || 0);
-    const firm = p >= 0.75 || p <= 0.25;
-    const mode = p >= 0.5 ? 'barge' : 'inriver';
-    const A = SM.modelA(M, sp, Object.fromEntries(ORDER.map((k) => [k, I[k].value])), usable(I));
-    const action = mode === 'barge'
-      ? 'Barge as many as possible from late April on (barge mode: about 95% collected and barged, spill about 15%).'
-      : 'Keep fish in the river: spill to the 125% dissolved-gas limit and hold reservoirs at minimum operating pool.';
-    const sure = mode === 'barge' ? p : 1 - p;
-    return `<div class="card rec ${firm ? '' : 'border'}">
-      <h3 class="${cls}">${sp}</h3>
-      <div class="big">${mode === 'barge' ? 'Barge' : 'Keep in river'}</div>
-      <p class="small" style="margin:6px 0 0">${action}</p>
-      <div class="small muted" style="margin-top:8px">Chance this is the better mode, given the uncertainty in flow and temperature: <strong>${Math.round(sure * 100)}%</strong></div>
-      <div class="bar" aria-hidden="true"><span style="width:${Math.round(sure * 100)}%"></span></div>
-      <dl class="kv">
-        <dt>Gain over average operations</dt><dd>${gain(m[mode].mult)}</dd>
-        <dt>Cost of poor operations</dt><dd>${gain(m.poor.mult)}</dd>
-        <dt>Model A, natural</dt><dd>${A ? pct(A.median) + ` <span class="muted">(${pct(A.lo)}–${pct(A.hi)}; ${esc(A.tier)})</span>` : '<span class="muted">waits for the winter PDO</span>'}</dd>
-        <dt>Model B, this mode</dt><dd>${A ? pct(A.median * m[mode].mult) : '—'}</dd>
-        <dt>Median year</dt><dd>${pct(M.species[sp].median_sar)}</dd>
-      </dl>
-      ${mode === 'inriver' && sp === 'Chinook' ? '<div class="note">Measured history: in cool, high-flow springs, barged and in-river Chinook returned at about the same rate (ratio 0.96 over 10 years). Keeping fish in the river is the lower-cost choice, but its gain is unproven.</div>' : ''}
-      ${firm ? '' : '<div class="note">Borderline spring: the two modes are close or the inputs are still uncertain. Confirm with late-May temperatures before committing.</div>'}
-    </div>`;
+    if (flow == null || temp == null) return { html: '<p class="muted">Waiting for a flow forecast and spring temperature.</p>', chart: '' };
+    const r = SM.optimize(M, ui.sp, flow, temp, ui.obj, ui.min), b = r.best;
+    const p = SM.pBest(M, ui.sp, flow, I.lwg_flow.sd || 0, temp, I.lwg_temp.sd || 0, ui.obj, ui.min);
+    const show = ui.sp === 'Both' ? ['Chinook', 'Steelhead'] : [ui.sp];
+    const A = {}; for (const sp of ['Chinook', 'Steelhead']) A[sp] = SM.modelA(M, sp, Object.fromEntries(ORDER.map((k) => [k, I[k].value])), usable(I));
+    const call = b.policy === 'barge'
+      ? `Barge the fish that are collected, with spill about ${b.spill}% at every dam`
+      : `Keep fish in the river, with spill about ${b.spill}% at every dam`;
+    const outside = show.some((sp) => b.sp[sp].outside);
+    const rows = ['Chinook', 'Steelhead'].map((sp) => {
+      const o = b.sp[sp], own = r.own[sp].sp[sp];
+      const cost = own.mult > 0 ? o.mult / own.mult : 1;
+      return `<tr><td><strong style="color:${COL[sp]}">${sp}</strong>${show.includes(sp) ? '' : ' <span class="muted small">(not selected; shown for reference)</span>'}</td>
+        <td class="num">${Math.round(o.pT * 100)}%</td><td class="num">${fmt(o.pitph, 1)}</td>
+        <td class="num">${gain(o.mult)}</td><td class="num">${A[sp] ? pct(A[sp].median * o.mult) : '—'}</td>
+        <td class="num">${gain(own.mult)} <span class="muted small">(${r.own[sp].policy === 'barge' ? 'barge' : 'river'}, ${r.own[sp].spill}%)</span></td>
+        <td class="num">${Math.abs(cost - 1) < 0.005 ? '—' : gain(cost)}</td></tr>`;
+    }).join('');
+    const sure = Math.round(p * 100);
+    const notes = [];
+    if (ui.sp === 'Both' && !r.feasible) notes.push('No option keeps both species at or above average operations under these conditions. Shown: the best combined result.');
+    if (b.policy === 'barge' && b.spill <= 15) notes.push(`Why so little spill: in most springs barged fish of both species returned at higher rates than in-river fish (CSS 2026), and spill sends fish away from the collection systems, so the model favors collecting and barging as many as possible. Real operations must meet court-ordered and dissolved-gas spill requirements. Use "Lowest spill allowed" to see the best choice within them. The model also does not include the small delayed-mortality effect of powerhouse passage on Chinook that the CSS reports from its larger cohort data.`);
+    if (outside) notes.push('This option is beyond the range of powerhouse passages seen in 1994–2023 (for example, near-zero spill). Treat it as an extrapolation.');
+    if (ui.sp === 'Both' && r.own.Chinook.policy !== r.own.Steelhead.policy) notes.push('The two species want different things this spring: ' +
+      `Chinook do best ${r.own.Chinook.policy === 'barge' ? 'barged' : 'in the river'}, steelhead do best ${r.own.Steelhead.policy === 'barge' ? 'barged' : 'in the river'}. The last column shows what each gives up for the shared choice.`);
+    const html = `<div class="opt-call">${esc(call)}</div>
+      <p class="small muted" style="margin:0 0 10px">${ui.sp === 'Both' ? 'Balancing: ' + esc(SM.OBJECTIVES[ui.obj].label) + '. ' : ''}Chance this stays the best choice given the uncertainty in flow and temperature: <strong>${sure}%</strong>${ui.min ? ` · lowest spill allowed ${ui.min}%` : ''}</p>
+      <div class="scroll"><table class="cmp"><thead><tr><th>Species</th><th class="num">Barged</th><th class="num">Powerhouses passed</th><th class="num">vs average operations</th><th class="num">Survival (SAR)</th><th class="num">That species' own best</th><th class="num">Cost of sharing</th></tr></thead><tbody>${rows}</tbody></table></div>
+      ${notes.map((n) => `<div class="note">${esc(n)}</div>`).join('')}`;
+    return { html, chart: frontier(r, show) };
+  }
+
+  // survival (x average operations) against spill, for "barge collected fish" and "return to river"
+  function frontier(r, show) {
+    const W = 680, H = 210, L = 46, Rr = 12, T = 16, B = 30;
+    const spills = [...new Set(r.options.map((o) => o.spill))];
+    const vals = r.options.flatMap((o) => show.map((sp) => o.sp[sp].mult)).concat([1]);
+    const lo = Math.min(...vals) * 0.95, hi = Math.max(...vals) * 1.05;
+    const x = (s) => L + (s - spills[0]) / Math.max(1, spills[spills.length - 1] - spills[0]) * (W - L - Rr), y = (v) => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
+    let paths = '';
+    for (const sp of show) for (const pol of ['barge', 'river']) {
+      const pts = r.options.filter((o) => o.policy === pol).map((o) => `${x(o.spill).toFixed(1)} ${y(o.sp[sp].mult).toFixed(1)}`);
+      paths += `<path d="M${pts.join('L')}" fill="none" stroke="${COL[sp]}" stroke-width="2" ${pol === 'river' ? 'stroke-dasharray="5 4"' : ''}/>`;
+    }
+    const marks = show.map((sp) => `<circle cx="${x(r.best.spill)}" cy="${y(r.best.sp[sp].mult)}" r="5" fill="none" stroke="currentColor" stroke-width="2"/>`).join('');
+    const yt = [lo, 1, hi].map((v) => `<text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v.toFixed(2)}×</text>`).join('');
+    const xt = spills.filter((s) => s % 10 === 0).map((s) => `<text x="${x(s)}" y="${H - 10}" text-anchor="middle">${s}%</text>`).join('');
+    return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Survival compared with average operations, by spill and barging choice">
+      <text x="${L}" y="11">Survival vs average operations, by spill at every dam</text>${yt}${xt}
+      <line x1="${L}" x2="${W - Rr}" y1="${y(1)}" y2="${y(1)}" stroke="currentColor" opacity=".25"/>${paths}
+      ${marks}</svg>
+      <div class="legend">${show.map((sp) => `<span><i style="background:${COL[sp]}"></i>${sp}: barge collected fish (solid), return to river (dashed)</span>`).join('')}<span>○ chosen option</span></div>`;
+  }
+
+  function timingPanel() {
+    const T = SM.timing(M, ui.sp, ui.obj), show = ui.sp === 'Both' ? ['Chinook', 'Steelhead'] : [ui.sp];
+    const W = 680, H = 220, L = 46, Rr = 26, Tp = 16, B = 30;
+    const lo = Math.log(0.2), hi = Math.log(12);
+    const x = (i) => L + i / (T.length - 1) * (W - L - Rr), y = (v) => Tp + (1 - (Math.log(Math.min(12, Math.max(0.2, v))) - lo) / (hi - lo)) * (H - Tp - B);
+    let g = '';
+    show.forEach((sp, k) => {
+      const key = sp.toLowerCase(), off = show.length > 1 ? (k ? 5 : -5) : 0;
+      T.forEach((w, i) => { const c = w[key]; g += `<line x1="${x(i) + off}" x2="${x(i) + off}" y1="${y(c.lo)}" y2="${y(c.hi)}" stroke="${COL[sp]}" opacity=".45" stroke-width="3"/>`; });
+      g += `<path d="M${T.map((w, i) => `${(x(i) + off).toFixed(1)} ${y(w[key].ratio).toFixed(1)}`).join('L')}" fill="none" stroke="${COL[sp]}" stroke-width="2"/>`;
+    });
+    const yt = [0.25, 0.5, 1, 2, 4, 8].map((v) => `<text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v}×</text>`).join('');
+    const xt = T.map((w, i) => `<text x="${x(i)}" y="${H - 10}" text-anchor="middle">${w.date}</text>`).join('');
+    const first = T.find((w) => w.barge);
+    const callTxt = first ? (first === T[0] ? 'Barging is favored from the start of the season.' : `Barging is favored from about ${first.date}; before that, the river is as good or better.`) : 'The river is as good or better all season.';
+    const tbl = `<div class="scroll"><table class="cmp small"><thead><tr><th>Week of</th>${show.map((sp) => `<th class="num">${sp}: barged ÷ in-river (95% range)</th>`).join('')}<th>Call</th></tr></thead><tbody>
+      ${T.map((w) => `<tr><td>${w.date}</td>${show.map((sp) => { const c = w[sp.toLowerCase()]; return `<td class="num">${fmt(c.ratio, 2)}× <span class="muted">(${fmt(c.lo, 2)}–${fmt(c.hi, 2)})</span></td>`; }).join('')}<td>${w.barge ? 'barge' : 'river'}</td></tr>`).join('')}</tbody></table></div>`;
+    return `<p class="note" style="margin-top:0">${esc(M.timing.note)}</p>
+      <p style="margin:6px 0">${esc(callTxt)}${ui.sp === 'Both' ? ' (balancing: ' + esc(SM.OBJECTIVES[ui.obj].label.toLowerCase()) + ')' : ''}</p>
+      <svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Barged versus in-river adult return by week of passage at Lower Granite">
+      <text x="${L}" y="11">Barged ÷ in-river adult return, by week fish passed Lower Granite (log scale)</text>${yt}${xt}
+      <line x1="${L}" x2="${W - Rr}" y1="${y(1)}" y2="${y(1)}" stroke="currentColor" stroke-dasharray="4 4" opacity=".4"/>${g}</svg>
+      <div class="legend">${show.map((sp) => `<span><i style="background:${COL[sp]}"></i>${sp} (bars: 95% range)</span>`).join('')}<span>Above the dashed line, barged fish returned more often.</span></div>
+      ${tbl}<p class="small muted" style="margin:6px 0 0">${esc(M.timing.comparison)}. Wild fish PIT-tagged above Lower Granite (PTAGIS); model with year effects and 300 resampled refits.</p>`;
   }
 
   function render() {
@@ -101,7 +155,15 @@
       : `Smolt year ${year} (study record, inputs final). Adults returned mainly ${year + 1}–${year + 2}.`;
     const prelim = I.lwg_temp.status === 'climatology' || (I.lwg_flow.status === 'projected' && (I.lwg_flow.as_of || '').slice(5) < '04-15' && +(I.lwg_flow.as_of || '').slice(0, 4) <= year);
     const early = I.lwg_flow.status === 'projected' && +(I.lwg_flow.as_of || '0').slice(0, 4) < year;
-    $('recs').innerHTML = (prelim || early ? `<div class="note" style="grid-column:1/-1;margin:0">Preliminary: ${I.lwg_temp.status === 'climatology' ? 'spring temperature is a placeholder (the 1994–2026 median) until observations start April 15, and ' : ''}the flow forecast is early (issued ${esc(I.lwg_flow.as_of)}; ±${fmt(I.lwg_flow.sd, 0)} kcfs). The operating decision belongs in late April to mid-May, when the forecast and temperatures firm up.</div>` : '') + recCard('Chinook', I) + recCard('Steelhead', I);
+    const P = optimizerPanel(I);
+    const rng = SM.outsideRange(M, Object.fromEntries(ORDER.map((k) => [k, I[k].value])));
+    const rngNote = rng.length ? `<div class="note">Beyond the conditions studied (1994–2023): ${rng.map((o) => `${RANGE_LAB[o.key]} ${fmt(o.value, 2)} (studied ${o.range[0]}–${o.range[1]})`).join('; ')}. Results are extrapolations.</div>` : '';
+    $('opt').innerHTML = (prelim || early ? `<div class="note" style="margin:0 0 10px">Preliminary: ${I.lwg_temp.status === 'climatology' ? 'spring temperature is a placeholder (the 1994–2026 median) until observations start April 15, and ' : ''}the flow forecast is early (issued ${esc(I.lwg_flow.as_of)}; ±${fmt(I.lwg_flow.sd, 0)} kcfs). The operating decision belongs in late April to mid-May, when the forecast and temperatures firm up.</div>` : '') + rngNote + P.html;
+    $('frontier').innerHTML = P.chart;
+    $('timing').innerHTML = timingPanel();
+    document.querySelectorAll('#spsel button').forEach((bt) => bt.setAttribute('aria-pressed', String(bt.dataset.sp === ui.sp)));
+    $('objwrap').style.display = ui.sp === 'Both' ? '' : 'none';
+    $('objsel').value = ui.obj; $('minspill').value = String(ui.min);
     const pend = ORDER.filter((k) => k !== 'lwg_spill' && ['pending', 'partial', 'climatology', 'projected'].includes(I[k].status));
     $('recnote').innerHTML = pend.length ? `<p class="small muted">Still to post or firm up: ${pend.map((k) => `${LABEL[k][0]} (${WHEN[k] || 'when posted'})`).join('; ')}.</p>` : '';
 
@@ -142,7 +204,7 @@
       if (I.lwg_flow.value == null || I.lwg_temp.value == null) return '';
       const c = SM.custom(M, s, I.lwg_flow.value, I.lwg_temp.value, pT, sp);
       const A = SM.modelA(M, s, Object.fromEntries(ORDER.map((k) => [k, I[k].value])), usable(I));
-      return `<div><strong class="${s === 'Chinook' ? 'sp-chinook' : 'sp-steelhead'}">${s}</strong>: ${gain(c.mult)} vs average operations${A ? `, survival ${pct(A.median * c.mult)}` : ''}${sp > 40 ? ' <span class="chip partial">extrapolated</span>' : ''}</div>`;
+      return `<div><strong class="${s === 'Chinook' ? 'sp-chinook' : 'sp-steelhead'}">${s}</strong>: ${gain(c.mult)} vs average operations${A ? `, survival ${pct(A.median * c.mult)}` : ''}${c.capped ? ` <span class="chip partial">capped at ${Math.round(c.pT_cap * 100)}% barged</span>` : ''}${(c.pitph < M.species[s].pitph_min_fit || c.pitph > M.species[s].pitph_max_fit) ? ' <span class="chip partial">beyond 1994–2023</span>' : ''}</div>`;
     }).join('');
 
     // Lower Granite daily
@@ -168,5 +230,9 @@
   }
 
   $('pT').oninput = render; $('spill').oninput = render;
+  const saveUi = () => store.set('ssd-ui', ui);
+  document.querySelectorAll('#spsel button').forEach((bt) => bt.onclick = () => { ui.sp = bt.dataset.sp; saveUi(); render(); });
+  $('objsel').onchange = (e) => { ui.obj = e.target.value; saveUi(); render(); };
+  $('minspill').onchange = (e) => { ui.min = +e.target.value; saveUi(); render(); };
   render();
 })();

@@ -8,7 +8,7 @@ let bad = 0, n = 0;
 for (const sp of ['Chinook', 'Steelhead']) {
   for (const [y, c] of Object.entries(combo[sp])) {
     const h = M.history_inputs[y]; if (!h || h.lwg_temp == null) continue;
-    const a = SM.modelA(M, sp, h); const m = SM.modes(M, sp, h.lwg_flow, h.lwg_temp);
+    const a = SM.modelA(M, sp, h); const m = SM.modes(M, sp, h.lwg_flow, h.lwg_temp, h.dam_flows, +y);
     const best = m[m.best].mult, poor = m.poor.mult;
     const ok = Math.abs(a.median - c.natural) <= Math.max(0.0015, 0.001 * c.natural) && Math.abs(best - c.mult_best) < 0.0015 && Math.abs(poor - c.mult_poor) < 0.0015 && a.tier === c.tier
       && (m.best === 'barge') === c.mode.startsWith('barge');
