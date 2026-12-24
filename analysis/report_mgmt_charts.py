@@ -69,12 +69,12 @@ for ax, sp, d, cc in ((axs[0], 'Chinook', CH, C_CH), (axs[1], 'Steelhead', ST, C
     ax.plot(ys, [c[y]['natural'] for y in ys], color=cc, lw=1.6, ls='--', label='Model A: natural conditions, average operations')
     ax.plot(ys, [c[y]['poor'] for y in ys], color='#9aa5ad', lw=1, ls=':', label='poor operations')
     oy = [y for y in sorted(d) if y >= 1998]; ax.plot(oy, [d[y] for y in oy], color=cc, lw=0, marker='o', ms=3.5, label='actual')
-    ax.axvspan(2023.5, 2026.5, color='#f2efe6', zorder=0)
+    ax.axvspan(2023.5, 2026.5, color='#f2efe6', zorder=0, label='2024–2026: forecast only (adults still returning)')
     ax.set_yscale('log'); ax.set_yticks([0.1, 0.2, 0.5, 1, 2, 4]); ax.yaxis.set_major_formatter(pct); ax.yaxis.set_minor_formatter(FuncFormatter(lambda v, _: ''))
     ax.set_ylim(0.08, 6.5); ax.set_title(f'{sp}: forecast survival, natural vs managed', loc='left')
 axs[1].set_xlim(1997.5, 2026.5)
 h, l = axs[0].get_legend_handles_labels(); fig.legend(h, l, loc='lower center', ncol=3, fontsize=7.5, bbox_to_anchor=(0.5, -0.005))
-fig.tight_layout(rect=(0, 0.06, 1, 1)); save(fig, 'fig_m5_two_models.png')
+fig.tight_layout(rect=(0, 0.075, 1, 1)); save(fig, 'fig_m5_two_models.png')
 
 # M6: Chinook decision map (which operating mode wins), flow vs temperature
 MM = json.load(open(os.path.join(H, 'mgmt_model.json')))

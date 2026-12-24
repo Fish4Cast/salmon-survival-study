@@ -8,7 +8,7 @@ authors:
     affiliation: "Fish4Cast (Caddis Holding Company, LLC)"
     email: hello@fish4cast.net
 date-released: 2026-12-24
-version: "2.0.0-review"
+version: "2.0.1-review"
 doi: 10.5281/zenodo.25533998
 url: "https://salmon.rifflecompass.com"
 repository-code: "https://github.com/Fish4Cast/salmon-survival-study"

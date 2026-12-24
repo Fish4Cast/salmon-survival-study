@@ -74,15 +74,16 @@ fig, axs = plt.subplots(3, 2, figsize=(7.4, 7.6), sharex=True)
 for ax, (c, s, t, colr) in zip(axs.flat, DRV):
     d = {y: s * v for y, v in z(col(c)).items() if 1994 <= y <= 2026}
     ys = sorted(d)
-    ax.bar(ys, [d[y] for y in ys], color=[colr if d[y] >= 0 else '#b9c2c9' for y in ys], width=0.75, alpha=0.9, label='driver (up = good for fish)')
+    ax.bar(ys, [d[y] for y in ys], color=[colr if d[y] >= 0 else '#b9c2c9' for y in ys], width=0.75, alpha=0.9, label='driver (colored = good for fish, gray = bad)')
     for lz, cc, lab in ((lz_ch, C_CH, 'Chinook survival'), (lz_st, C_ST, 'steelhead survival')):
         yy = sorted(lz); ax.plot(yy, [lz[y] for y in yy], color=cc, lw=1.4, label=lab)
     r1 = A['effects']['Chinook'].get(next(k for k, v in A['effects']['Chinook'].items() if v and k), {})
     ax.set_title(t, loc='left', fontsize=8.5); ax.axhline(0, color='#9aa5ad', lw=0.8); ax.set_ylim(-3, 3)
-axs[0, 0].legend(loc='lower left', fontsize=6.5, ncol=1)
+h, l = axs[0, 0].get_legend_handles_labels()
+fig.legend(h, l, loc='lower center', ncol=3, fontsize=8.5, bbox_to_anchor=(0.5, 0.0))
 for ax in axs[:, 0]: ax.set_ylabel('standard deviations')
 fig.suptitle('Each driver on its own (bars) against survival (lines), 1994–2026', x=0.02, ha='left', fontweight='bold', fontsize=10, color=INK)
-fig.tight_layout(rect=(0, 0, 1, 0.97))
+fig.tight_layout(rect=(0, 0, 1, 0.93))
 save(fig, 'fig2_drivers.png')
 
 # Fig 3: layered compound index with contributions (steelhead final model: copepods + temp; Chinook: catch + copepods)
