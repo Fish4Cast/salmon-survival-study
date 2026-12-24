@@ -318,7 +318,7 @@ def table13():
     r.append(f"| Flow below ~75 kcfs and water above ~12 °C (drought and heat; {V['hotlow_years']}) | Barge as many as possible (Model B +{V['ch_hotlow_lo']}–{V['ch_hotlow_hi']} over average operations; measured TIR {V['ch_obs_lowhot']}× in low-flow or hot springs) | Barge as many as possible (+{V['st_hotlow_lo']}–{V['st_hotlow_hi']}; measured TIR {V['st_obs_lowhot']}×) |")
     r.append(f"| Average springs (flow about 75–{V['ch_barge_flow_max_cool']} kcfs, or warmer than ~12 °C) | Barge most collected fish, mainly those passing after about May 5 (Model B +{V['ch_mid_lo']}–{V['ch_mid_hi']}) | Barge collected fish from the start of collection (+{V['st_mid_lo']}–{V['st_mid_hi']}) |")
     r.append(f"| Big water and cool (flow above ~{V['ch_river_flow_min']} kcfs, water below ~12 °C; {V['ch_river_years']}) | Either route: Model B favors the river by at most {V['ch_river_gain_max']}, and measured TIR was {V['ch_obs_cool']} in cool, high-flow springs; keep spill high for fish left in the river | Barging still favored in Model B, but the margin is smallest here and, under current high-spill operations, the CSS advantage is uncertain (1.25×, 95% CI 0.66–2.40) |")
-    r.append('| Any spring, early migrants (before about May 1) | In-river at least as good as barging in 2019–2023 tag data (barged ÷ in-river 0.52–0.84, ranges include 1) | Barging about 1.5–1.8×, ranges include 1 before late April |')
+    r.append('| Any spring, early migrants (before about May 1) | In-river at least as good as barging in 2019–2023 tag data (barged ÷ in-river 0.52–0.84, ranges include 1) | Barging about 1.5–1.8×, but the ranges include 1 through the end of April |')
     r.append('| Any year, summer river near 70 °F (21.1 °C) | Cold-water releases for adults | Cold-water releases for adults |')
     return '\n'.join(r)
 
@@ -431,7 +431,7 @@ TABLES = {'T2': table2, 'T4': table4, 'T5': table5, 'T7': table7, 'T8': table8, 
 
 # ---------------- extra tokens
 for k in ('ch', 'st'):
-    for key in ('b2426_lo', 'gain2426_lo', 'hotlow_lo'):
+    for key in ('b2426_lo', 'gain2426_lo', 'hotlow_lo', 'best_lo'):
         V[f'{k}_{key}_n'] = V[f'{k}_{key}'].rstrip('%')
 V['ch_years_n_barge'] = V['ch_years_n'] - V['ch_river_n']
 V['fc_2025_css'] = P(FC['check_2025_pitph']['css'])
