@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31 14:13",
+ "generated_utc": "2027-01-01 14:11",
  "target_year": 2027,
  "years": {
   "2025": {
@@ -860,12 +860,12 @@
     "note": "first month (December) not yet posted"
    },
    "lwg_flow": {
-    "value": 87.1052,
+    "value": 87.4121,
     "sd": 25.02,
     "status": "projected",
     "source": "NOAA NWRFC water-supply forecast (ESP), Lower Granite",
-    "as_of": "2026-12-30",
-    "note": "from the Apr\u2013Sep forecast 18,925 kaf (50%), calibrated on 14 years of forecasts issued by 01-01 (\u00b125 kcfs)"
+    "as_of": "2026-12-31",
+    "note": "from the Apr\u2013Sep forecast 19,028 kaf (50%), calibrated on 14 years of forecasts issued by 01-01 (\u00b125 kcfs)"
    },
    "lwg_temp": {
     "value": 11.85,
@@ -904,14 +904,14 @@
  },
  "water_supply_forecast": {
   "2027": {
-   "issued": "2026-12-30",
-   "min": 11595.0,
-   "p90": 13305.4,
-   "p75": 15696.2,
-   "p50": 18925.3,
-   "p25": 22906.6,
-   "p10": 24113.2,
-   "max": 28313.6
+   "issued": "2026-12-31",
+   "min": 11863.2,
+   "p90": 13610.3,
+   "p75": 16038.9,
+   "p50": 19028.2,
+   "p25": 22891.8,
+   "p10": 24181.3,
+   "max": 28639.8
   }
  },
  "errors": [
